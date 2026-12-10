@@ -1,0 +1,255 @@
+﻿
+<!doctype html>
+<html lang="fa" dir="rtl">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+
+  <meta name="description" content="جزئیات، مدرس، سرفصل‌ها و اطلاعات دوره‌های آموزشی دانشکده را بررسی کن.">
+  <meta name="theme-color" content="#102a43">
+  <meta name="color-scheme" content="light">
+
+  <meta property="og:site_name" content="دانشکده | Daneshkadeh">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="جزئیات دوره آموزشی | دانشکده">
+  <meta property="og:description" content="با دوره‌های آموزشی دانشکده مهارت‌های جدید یاد بگیر.">
+
+  <meta name="twitter:card" content="summary_large_image">
+
+  <title>جزئیات دوره آموزشی | دانشکده</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link
+    href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700;800;900&display=swap"
+    rel="stylesheet"
+  >
+
+  <link rel="stylesheet" href="assets/css/global.css">
+  <link rel="stylesheet" href="course-details.css">
+
+  <!-- Shared application scripts -->
+  <script src="assets/js/course-data.js" defer></script>
+  <script src="assets/js/core/i18n.js" defer></script>
+  <script src="assets/js/core/app-config.js" defer></script>
+  <script src="assets/js/core/api-client.js" defer></script>
+  <script src="assets/js/core/storage.js" defer></script>
+  <script src="assets/js/core/course-service.js" defer></script>
+  <script src="assets/js/global.js" defer></script>
+
+  <!-- Page script -->
+  <script src="course-details.js" defer></script>
+
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="stylesheet" href="assets/css/header.css">
+  <script src="assets/js/components.js" defer></script>
+  <script src="assets/js/header.js" defer></script>
+    <link rel="stylesheet" href="assets/css/footer.css">
+<link rel="stylesheet" href="assets/css/dark-mode.css">
+</head>
+
+<body data-page="course-details">
+
+  <a class="skip-link" href="#main">
+    رفتن به محتوای اصلی
+  </a>
+
+  <!-- Header -->
+  <div data-component="header"></div>
+
+  <main id="main">
+
+    <!-- Loading / Error Status -->
+    <div
+      id="course-detail-status"
+      class="container"
+      role="status"
+      aria-live="polite"
+      hidden
+    ></div>
+
+    <!-- Course Hero -->
+    <section class="course-detail-hero">
+
+      <div class="container detail-hero-grid">
+
+        <div class="course-detail-main">
+
+          <nav class="breadcrumbs" aria-label="مسیر صفحه">
+            <a href="index.html">خانه</a>
+            <span aria-hidden="true">/</span>
+            <a href="courses.html">دوره‌ها</a>
+          </nav>
+
+          <span class="pill" id="course-category">
+            دسته‌بندی دوره
+          </span>
+
+          <h1 id="course-title">
+            در حال دریافت اطلاعات دوره...
+          </h1>
+
+          <p id="course-description">
+            اطلاعات دوره پس از بارگذاری نمایش داده می‌شود.
+          </p>
+
+          <div class="detail-stats">
+
+            <span id="course-rating">
+              ★ —
+            </span>
+
+            <span id="course-students">
+              — دانشجو
+            </span>
+
+            <span id="course-level">
+              سطح دوره
+            </span>
+
+            <span id="course-duration">
+              مدت دوره
+            </span>
+
+          </div>
+
+          <div class="teacher-inline">
+
+            <img
+              class="mini-avatar"
+              id="course-instructor-image"
+              alt="تصویر مدرس"
+              hidden
+            >
+
+            <span>
+              <b id="course-instructor-name">—</b>
+              <small id="course-instructor-role">مدرس دوره</small>
+            </span>
+
+          </div>
+
+        </div>
+
+        <!-- Purchase Card -->
+        <aside class="purchase-card">
+
+          <div class="preview-box" id="course-preview">
+            <span aria-hidden="true">▶</span>
+            <small>پیش‌نمایش دوره</small>
+          </div>
+
+          <h2 id="course-price">—</h2>
+
+          <p id="course-access-description">
+            اطلاعات دسترسی دوره
+          </p>
+
+          <a
+            class="btn btn-primary btn-block"
+            id="course-enroll-button"
+            href="register.html"
+          >
+            ثبت‌نام و شروع یادگیری
+          </a>
+
+          <ul id="course-features">
+            <li>محتوای آموزشی</li>
+            <li>تمرین و پروژه عملی</li>
+            <li>منابع آموزشی</li>
+            <li>گواهی پایان دوره طبق شرایط دوره</li>
+          </ul>
+
+          <small class="muted" id="course-purchase-note">
+            اطلاعات خرید و پرداخت در نسخه آزمایشی فعال نیست.
+          </small>
+
+        </aside>
+
+      </div>
+
+    </section>
+
+    <!-- Course Content -->
+    <section class="section container detail-content">
+
+      <div class="detail-content-main">
+
+        <!-- About -->
+        <article class="content-card" id="about-card">
+
+          <h2 id="about-heading">درباره این دوره</h2>
+
+          <p id="course-full-description">
+            توضیحات کامل دوره در این قسمت نمایش داده می‌شود.
+          </p>
+
+        </article>
+
+        <!-- Learning Outcomes -->
+        <article class="content-card" id="outcomes-card">
+
+          <h2 id="outcomes-heading">آنچه یاد می‌گیری</h2>
+
+          <ul class="check-list" id="course-outcomes">
+            <li>اهداف آموزشی دوره</li>
+          </ul>
+
+        </article>
+
+        <!-- Requirements -->
+        <article class="content-card" id="requirements-card">
+
+          <h2 id="requirements-heading">پیش‌نیازهای دوره</h2>
+
+          <ul id="course-requirements">
+            <li>پیش‌نیازهای آموزشی</li>
+          </ul>
+
+        </article>
+
+        <!-- Target Audience -->
+        <article class="content-card" id="audience-card">
+
+          <h2 id="audience-heading">
+            این دوره برای چه کسانی مناسب است؟
+          </h2>
+
+          <ul id="course-audience">
+            <li>مخاطبان دوره</li>
+          </ul>
+
+        </article>
+
+        <!-- Curriculum -->
+        <article class="content-card course-curriculum">
+
+          <h2 id="curriculum-heading">سرفصل‌های دوره</h2>
+
+          <div id="course-curriculum-list">
+            <p>
+              سرفصل‌ها پس از دریافت اطلاعات دوره نمایش داده می‌شوند.
+            </p>
+          </div>
+
+        </article>
+
+      </div>
+
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <div data-component="footer"></div>
+
+</body>
+</html>
+
+
+
+
+
+

@@ -1,0 +1,163 @@
+
+<!doctype html>
+<html lang="fa" dir="rtl">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <title>آزمایش صفحه دوره‌ها | دانشکده</title>
+
+  <link rel="stylesheet" href="assets/css/global.css">
+  <link rel="stylesheet" href="courses.css">
+  <link rel="stylesheet" href="assets/css/header.css">
+  <link rel="stylesheet" href="assets/css/footer.css">
+  <link rel="stylesheet" href="assets/css/dark-mode.css">
+
+  <style>
+    .test-catalog {
+      padding: 48px 0;
+      min-height: 60vh;
+    }
+
+    .test-catalog-header {
+      margin-bottom: 28px;
+    }
+
+    .test-catalog-header h1 {
+      margin-bottom: 10px;
+    }
+
+    .test-catalog-filters {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-bottom: 28px;
+    }
+
+    .test-catalog-filters input,
+    .test-catalog-filters select {
+      min-width: 150px;
+      padding: 11px 14px;
+      border: 1px solid #ccc;
+      border-radius: 8px;
+      font: inherit;
+      background: white;
+      color: #222;
+    }
+
+    .test-course-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 22px;
+    }
+
+    .test-course-card {
+      overflow: hidden;
+      border: 1px solid #e5e7eb;
+      border-radius: 14px;
+      background: white;
+      color: #222;
+    }
+
+    .test-course-card img {
+      display: block;
+      width: 100%;
+      height: 175px;
+      object-fit: cover;
+      background: #eee;
+    }
+
+    .test-course-content {
+      padding: 16px;
+    }
+
+    .test-course-content h3 {
+      margin: 0 0 10px;
+      font-size: 17px;
+    }
+
+    .test-course-content p {
+      margin: 7px 0;
+      font-size: 14px;
+    }
+
+    .test-course-status {
+      padding: 18px;
+      margin-bottom: 20px;
+      border-radius: 8px;
+      background: #f1f5f9;
+    }
+
+    @media (max-width: 600px) {
+      .test-catalog-filters {
+        flex-direction: column;
+      }
+
+      .test-catalog-filters input,
+      .test-catalog-filters select {
+        width: 100%;
+      }
+    }
+  </style>
+
+  <!-- فقط داده‌های محلی و اسکریپت آزمایشی -->
+  <script src="assets/js/course-data.js" defer></script>
+  <script src="assets/js/core/i18n.js" defer></script>
+  <script src="assets/js/components.js" defer></script>
+  <script src="assets/js/header.js" defer></script>
+  <script src="courses-test.js" defer></script>
+</head>
+
+<body data-page="courses">
+
+  <a class="skip-link" href="#main">
+    رفتن به محتوای اصلی
+  </a>
+
+  <div data-component="header"></div>
+
+  <main id="main">
+    <section class="test-catalog container">
+
+      <div class="test-catalog-header">
+        <h1>آزمایش فهرست دوره‌های دانشکده</h1>
+        <p>این صفحه مستقیماً از اطلاعات محلی دوره‌ها استفاده می‌کند.</p>
+      </div>
+
+      <div id="test-course-status" class="test-course-status">
+        در حال بررسی اطلاعات دوره‌ها...
+      </div>
+
+      <div class="test-catalog-filters">
+        <input
+          type="search"
+          id="test-course-search"
+          placeholder="جستجوی دوره..."
+        >
+
+        <select id="test-category-filter">
+          <option value="">همه دسته‌بندی‌ها</option>
+        </select>
+
+        <select id="test-level-filter">
+          <option value="">همه سطوح</option>
+        </select>
+
+        <select id="test-sort">
+          <option value="popular">محبوب‌ترین</option>
+          <option value="rating">بالاترین امتیاز</option>
+          <option value="price-low">ارزان‌ترین</option>
+          <option value="price-high">گران‌ترین</option>
+        </select>
+      </div>
+
+      <div id="test-course-list" class="test-course-grid"></div>
+
+    </section>
+  </main>
+
+  <div data-component="footer"></div>
+
+</body>
+</html>

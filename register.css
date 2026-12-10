@@ -1,0 +1,1014 @@
+
+/* =========================================================
+   DANESHKADЕH — REGISTER PAGE
+   Responsive layout | RTL / LTR
+========================================================= */
+
+/* 1. Page foundation */
+body[data-page="register"] {
+  width: 100%;
+  max-width: 100%;
+  min-width: 320px;
+  overflow-x: clip;
+  background: #f5f8fc;
+}
+
+body[data-page="register"] * {
+  min-width: 0;
+}
+
+body[data-page="register"] .container {
+  width: min(1180px, calc(100% - 48px));
+  margin-inline: auto;
+}
+
+/* 2. Header */
+body[data-page="register"] .site-header {
+  position: relative;
+  z-index: 50;
+  width: 100%;
+  background: rgba(255, 255, 255, 0.97);
+  border-bottom: 1px solid #e8eef4;
+  box-shadow: 0 3px 18px rgba(16, 42, 67, 0.035);
+}
+
+body[data-page="register"] .header-inner {
+  min-height: 78px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 22px;
+}
+
+body[data-page="register"] .brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  flex: 0 0 auto;
+  color: #102a43;
+  font-size: 19px;
+  font-weight: 900;
+  line-height: 1.35;
+}
+
+body[data-page="register"] .brand > span:last-child {
+  display: flex;
+  flex-direction: column;
+}
+
+body[data-page="register"] .brand small {
+  margin-top: 2px;
+  color: #7b8b9b;
+  font-size: 10px;
+  font-weight: 500;
+}
+
+body[data-page="register"] .brand-mark {
+  width: 43px;
+  height: 43px;
+  flex: 0 0 43px;
+  display: grid;
+  place-items: center;
+  color: #fff;
+  background: linear-gradient(145deg, #1769aa, #102a43);
+  border-radius: 13px;
+  font-size: 23px;
+  font-weight: 900;
+  box-shadow: 0 6px 15px rgba(23, 105, 170, 0.2);
+}
+
+body[data-page="register"] .main-nav {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: clamp(13px, 2vw, 26px);
+  flex: 1 1 auto;
+}
+
+body[data-page="register"] .main-nav a {
+  color: #526579;
+  font-size: 13px;
+  font-weight: 600;
+  white-space: nowrap;
+  transition: color 0.2s ease;
+}
+
+body[data-page="register"] .main-nav a:hover {
+  color: #1769aa;
+}
+
+body[data-page="register"] .nav-actions {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 12px;
+  flex: 0 0 auto;
+}
+
+body[data-page="register"] .login-link {
+  color: #1769aa;
+  font-size: 13px;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+body[data-page="register"] .mobile-toggle {
+  display: none;
+  width: 42px;
+  height: 42px;
+  flex: 0 0 42px;
+  align-items: center;
+  justify-content: center;
+  color: #102a43;
+  background: #f1f6fa;
+  border: 1px solid #e1eaf1;
+  border-radius: 11px;
+  font-size: 21px;
+}
+
+/* Language selector injected by global.js */
+body[data-page="register"] .header-language-control,
+body[data-page="register"] #header-language {
+  max-width: 100%;
+}
+
+body[data-page="register"] .header-language-control select,
+body[data-page="register"] .nav-actions select {
+  max-width: 100%;
+}
+
+/* 3. Shared buttons */
+body[data-page="register"] .btn {
+  min-height: 44px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  padding: 10px 20px;
+  border: 1px solid transparent;
+  border-radius: 11px;
+  font-size: 13px;
+  font-weight: 800;
+  line-height: 1.5;
+  text-align: center;
+  transition:
+    transform 0.2s ease,
+    box-shadow 0.2s ease,
+    background 0.2s ease;
+}
+
+body[data-page="register"] .btn:hover {
+  transform: translateY(-2px);
+}
+
+body[data-page="register"] .btn-primary {
+  color: #fff;
+  background: linear-gradient(135deg, #1769aa, #12558c);
+  box-shadow: 0 7px 17px rgba(23, 105, 170, 0.18);
+}
+
+body[data-page="register"] .btn-primary:hover {
+  background: linear-gradient(135deg, #125d9b, #0d4779);
+  box-shadow: 0 10px 22px rgba(23, 105, 170, 0.24);
+}
+
+body[data-page="register"] .btn-sm {
+  min-height: 38px;
+  padding: 8px 15px;
+  font-size: 12px;
+}
+
+body[data-page="register"] .btn-block {
+  width: 100%;
+}
+
+/* 4. Main authentication section */
+body[data-page="register"] .auth-section {
+  width: min(1180px, calc(100% - 48px));
+  min-height: 690px;
+  margin: 48px auto 64px;
+  display: grid;
+  grid-template-columns: minmax(0, 0.88fr) minmax(0, 1.12fr);
+  align-items: stretch;
+  overflow: hidden;
+  background: #fff;
+  border: 1px solid #e8eef4;
+  border-radius: 25px;
+  box-shadow: 0 18px 55px rgba(16, 42, 67, 0.075);
+}
+
+/* 5. Intro panel */
+body[data-page="register"] .auth-aside {
+  position: relative;
+  min-height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: clamp(30px, 5vw, 65px);
+  overflow: hidden;
+  color: #fff;
+  background:
+    radial-gradient(circle at 15% 15%, rgba(55, 183, 173, 0.23), transparent 34%),
+    radial-gradient(circle at 90% 85%, rgba(80, 155, 220, 0.23), transparent 36%),
+    linear-gradient(145deg, #102a43 0%, #124b70 58%, #1769aa 100%);
+}
+
+body[data-page="register"] .auth-aside-content {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+  max-width: 430px;
+}
+
+body[data-page="register"] .auth-mark {
+  width: 66px;
+  height: 66px;
+  display: grid;
+  place-items: center;
+  margin-bottom: 30px;
+  color: #fff;
+  background: rgba(255, 255, 255, 0.13);
+  border: 1px solid rgba(255, 255, 255, 0.22);
+  border-radius: 20px;
+  font-size: 35px;
+  font-weight: 900;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+}
+
+body[data-page="register"] .auth-eyebrow {
+  display: inline-block;
+  margin-bottom: 13px;
+  color: #9de8e0;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 0.2px;
+}
+
+body[data-page="register"] .auth-aside h2 {
+  max-width: 440px;
+  margin: 0 0 18px;
+  color: #fff;
+  font-size: clamp(27px, 3.2vw, 39px);
+  font-weight: 900;
+  line-height: 1.65;
+  overflow-wrap: break-word;
+}
+
+body[data-page="register"] .auth-aside > .auth-aside-content > p {
+  max-width: 400px;
+  margin: 0;
+  color: rgba(255, 255, 255, 0.78);
+  font-size: 14px;
+  line-height: 2.1;
+}
+
+body[data-page="register"] .auth-benefits {
+  display: grid;
+  gap: 15px;
+  margin-top: 38px;
+}
+
+body[data-page="register"] .auth-benefit {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  color: rgba(255, 255, 255, 0.91);
+  font-size: 13px;
+  line-height: 1.8;
+}
+
+body[data-page="register"] .benefit-icon {
+  width: 25px;
+  height: 25px;
+  flex: 0 0 25px;
+  display: grid;
+  place-items: center;
+  color: #102a43;
+  background: #8de0d6;
+  border-radius: 50%;
+  font-size: 13px;
+  font-weight: 900;
+}
+
+body[data-page="register"] .auth-decoration {
+  position: absolute;
+  pointer-events: none;
+  border: 1px solid rgba(255, 255, 255, 0.11);
+  border-radius: 50%;
+}
+
+body[data-page="register"] .auth-decoration-one {
+  width: 250px;
+  height: 250px;
+  inset-inline-end: -130px;
+  top: -105px;
+}
+
+body[data-page="register"] .auth-decoration-two {
+  width: 330px;
+  height: 330px;
+  inset-inline-start: -200px;
+  bottom: -200px;
+}
+
+/* 6. Form panel */
+body[data-page="register"] .auth-main {
+  min-width: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: clamp(24px, 5vw, 65px);
+  background: #fff;
+}
+
+body[data-page="register"] .auth-card {
+  width: 100%;
+  max-width: 440px;
+  min-width: 0;
+  margin: 0 auto;
+}
+
+body[data-page="register"] .text-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 30px;
+  color: #6b7c8f;
+  font-size: 12px;
+  font-weight: 700;
+  transition: color 0.2s ease;
+}
+
+body[data-page="register"] .text-link:hover {
+  color: #1769aa;
+}
+
+body[data-page="register"] .auth-heading {
+  margin-bottom: 27px;
+}
+
+body[data-page="register"] .form-eyebrow {
+  display: inline-block;
+  margin-bottom: 8px;
+  color: #168d91;
+  font-size: 12px;
+  font-weight: 800;
+}
+
+body[data-page="register"] .auth-heading h1 {
+  margin: 0 0 8px;
+  color: #102a43;
+  font-size: clamp(25px, 3vw, 32px);
+  font-weight: 900;
+  line-height: 1.5;
+}
+
+body[data-page="register"] .auth-heading p {
+  margin: 0;
+  color: #7a8998;
+  font-size: 13px;
+  line-height: 1.9;
+}
+
+/* 7. Form fields */
+body[data-page="register"] .form-fields {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 17px;
+}
+
+body[data-page="register"] .form-field {
+  min-width: 0;
+  display: grid;
+  gap: 8px;
+  color: #344b60;
+  font-size: 12px;
+  font-weight: 800;
+}
+
+body[data-page="register"] .form-field input,
+body[data-page="register"] .form-field select {
+  width: 100%;
+  min-width: 0;
+  height: 49px;
+  padding: 0 14px;
+  color: #183044;
+  background: #f8fafc;
+  border: 1px solid #e1e9f0;
+  border-radius: 10px;
+  outline: none;
+  font-size: 13px;
+  font-weight: 500;
+  transition:
+    border-color 0.2s ease,
+    background 0.2s ease,
+    box-shadow 0.2s ease;
+}
+
+body[data-page="register"] .form-field input::placeholder {
+  color: #a0adba;
+  opacity: 1;
+}
+
+body[data-page="register"] .form-field input:focus,
+body[data-page="register"] .form-field select:focus {
+  background: #fff;
+  border-color: #3a91c8;
+  box-shadow: 0 0 0 3px rgba(23, 105, 170, 0.1);
+}
+
+body[data-page="register"] .form-field input[dir="ltr"] {
+  text-align: left;
+}
+
+/* 8. Terms checkbox */
+body[data-page="register"] .check-row {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  margin: 21px 0;
+  color: #68798a;
+  font-size: 11px;
+  font-weight: 500;
+  line-height: 1.9;
+  cursor: pointer;
+}
+
+body[data-page="register"] .check-row input {
+  width: 17px;
+  height: 17px;
+  flex: 0 0 17px;
+  margin: 3px 0 0;
+  accent-color: #1769aa;
+  cursor: pointer;
+}
+
+body[data-page="register"] .check-row span {
+  min-width: 0;
+}
+
+body[data-page="register"] .inline-link {
+  color: #1769aa;
+  font-weight: 800;
+}
+
+body[data-page="register"] .inline-link:hover {
+  text-decoration: underline;
+}
+
+/* 9. Submit and feedback */
+body[data-page="register"] .register-submit {
+  min-height: 51px;
+  justify-content: space-between;
+  padding-inline: 18px;
+  font-size: 13px;
+}
+
+body[data-page="register"] .form-feedback {
+  min-height: 0;
+  margin: 10px 0 0;
+  color: #16836d;
+  font-size: 12px;
+  line-height: 1.8;
+  overflow-wrap: anywhere;
+}
+
+body[data-page="register"] .auth-switch {
+  margin-top: 21px;
+  color: #758596;
+  font-size: 12px;
+  text-align: center;
+}
+
+body[data-page="register"] .auth-switch a {
+  margin-inline-start: 4px;
+  color: #1769aa;
+  font-weight: 900;
+}
+
+body[data-page="register"] .auth-switch a:hover {
+  text-decoration: underline;
+}
+
+body[data-page="register"] .demo-notice {
+  display: flex;
+  align-items: flex-start;
+  gap: 9px;
+  margin-top: 24px;
+  padding: 12px 13px;
+  color: #6b7c8f;
+  background: #f3f7fa;
+  border: 1px solid #e7eef4;
+  border-radius: 10px;
+}
+
+body[data-page="register"] .demo-notice small {
+  font-size: 10px;
+  line-height: 1.9;
+}
+
+body[data-page="register"] .notice-icon {
+  width: 18px;
+  height: 18px;
+  flex: 0 0 18px;
+  display: grid;
+  place-items: center;
+  color: #1769aa;
+  border: 1px solid #9dbbd2;
+  border-radius: 50%;
+  font-size: 11px;
+  font-weight: 800;
+}
+
+/* 10. Footer */
+body[data-page="register"] .site-footer {
+  width: 100%;
+  padding: 52px 0 0;
+  color: rgba(255, 255, 255, 0.78);
+  background: #102a43;
+}
+
+body[data-page="register"] .footer-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.5fr) repeat(3, minmax(0, 1fr));
+  gap: 35px;
+  padding-bottom: 38px;
+}
+
+body[data-page="register"] .footer-about p {
+  max-width: 310px;
+  margin: 17px 0 0;
+  color: #a8b8c7;
+  font-size: 12px;
+  line-height: 2.1;
+}
+
+body[data-page="register"] .brand-light {
+  color: #fff;
+}
+
+body[data-page="register"] .brand-light small {
+  color: #a8b8c7;
+}
+
+body[data-page="register"] .footer-column {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 12px;
+}
+
+body[data-page="register"] .footer-column h4 {
+  margin: 0 0 5px;
+  color: #fff;
+  font-size: 13px;
+  font-weight: 800;
+}
+
+body[data-page="register"] .footer-column a {
+  max-width: 100%;
+  color: #a8b8c7;
+  font-size: 11px;
+  line-height: 1.8;
+  transition: color 0.2s ease;
+}
+
+body[data-page="register"] .footer-column a:hover {
+  color: #70d4cb;
+}
+
+body[data-page="register"] .footer-bottom {
+  min-height: 70px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 18px;
+  padding-top: 15px;
+  padding-bottom: 15px;
+  border-top: 1px solid rgba(255, 255, 255, 0.12);
+  color: #91a5b7;
+  font-size: 10px;
+}
+
+body[data-page="register"] .footer-bottom-links {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  flex-wrap: wrap;
+  gap: 17px;
+}
+
+body[data-page="register"] .footer-bottom-links a {
+  color: #a8b8c7;
+}
+
+body[data-page="register"] .footer-bottom-links a:hover {
+  color: #fff;
+}
+
+body[data-page="register"] .footer-bottom select {
+  width: auto;
+  max-width: 125px;
+  min-height: 34px;
+  padding: 4px 9px;
+  color: #dce7ef;
+  background: #183b57;
+  border: 1px solid #31516a;
+  border-radius: 7px;
+  font-size: 10px;
+}
+
+/* 11. Tablet and small laptop */
+@media (max-width: 1050px) {
+  body[data-page="register"] .header-inner {
+    gap: 14px;
+  }
+
+  body[data-page="register"] .main-nav {
+    gap: 13px;
+  }
+
+  body[data-page="register"] .main-nav a {
+    font-size: 12px;
+  }
+
+  body[data-page="register"] .auth-section {
+    grid-template-columns: minmax(0, 0.85fr) minmax(0, 1.15fr);
+  }
+
+  body[data-page="register"] .auth-main {
+    padding: 38px;
+  }
+
+  body[data-page="register"] .footer-grid {
+    gap: 24px;
+  }
+}
+
+/* 12. Mobile navigation */
+@media (max-width: 850px) {
+  body[data-page="register"] .header-inner {
+    position: relative;
+    min-height: 70px;
+    flex-wrap: wrap;
+  }
+
+  body[data-page="register"] .mobile-toggle {
+    display: inline-flex;
+    order: 3;
+  }
+
+  body[data-page="register"] .brand {
+    order: 1;
+    margin-inline-end: auto;
+  }
+
+  body[data-page="register"] .nav-actions {
+    order: 2;
+    gap: 9px;
+  }
+
+  body[data-page="register"] .main-nav {
+    display: none;
+    width: 100%;
+    flex: 0 0 100%;
+    order: 4;
+    align-items: stretch;
+    flex-direction: column;
+    gap: 0;
+    padding: 8px 0 14px;
+    border-top: 1px solid #edf1f5;
+  }
+
+  body[data-page="register"] .main-nav.is-open {
+    display: flex;
+  }
+
+  body[data-page="register"] .main-nav a {
+    display: block;
+    width: 100%;
+    padding: 11px 8px;
+    white-space: normal;
+    border-radius: 7px;
+  }
+
+  body[data-page="register"] .main-nav a:hover {
+    background: #f3f7fa;
+  }
+
+  body[data-page="register"] .auth-section {
+    grid-template-columns: minmax(0, 1fr);
+    margin-top: 30px;
+    margin-bottom: 42px;
+  }
+
+  body[data-page="register"] .auth-aside {
+    min-height: 350px;
+    padding: 38px;
+  }
+
+  body[data-page="register"] .auth-aside-content {
+    max-width: 600px;
+  }
+
+  body[data-page="register"] .auth-mark {
+    width: 54px;
+    height: 54px;
+    margin-bottom: 19px;
+    border-radius: 16px;
+    font-size: 29px;
+  }
+
+  body[data-page="register"] .auth-aside h2 {
+    max-width: 520px;
+    font-size: 30px;
+  }
+
+  body[data-page="register"] .auth-benefits {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+    margin-top: 25px;
+  }
+
+  body[data-page="register"] .auth-main {
+    padding: 42px 35px;
+  }
+
+  body[data-page="register"] .auth-card {
+    max-width: 520px;
+  }
+
+  body[data-page="register"] .footer-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    row-gap: 30px;
+  }
+}
+
+/* 13. Mobile */
+@media (max-width: 600px) {
+  body[data-page="register"] .container {
+    width: calc(100% - 32px);
+  }
+
+  body[data-page="register"] .auth-section {
+    width: calc(100% - 28px);
+    margin-top: 20px;
+    margin-bottom: 30px;
+    border-radius: 18px;
+  }
+
+  body[data-page="register"] .auth-aside {
+    min-height: auto;
+    padding: 30px 24px;
+  }
+
+  body[data-page="register"] .auth-aside h2 {
+    font-size: 26px;
+    line-height: 1.6;
+  }
+
+  body[data-page="register"] .auth-aside > .auth-aside-content > p {
+    font-size: 13px;
+  }
+
+  body[data-page="register"] .auth-benefits {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 10px;
+    margin-top: 22px;
+  }
+
+  body[data-page="register"] .auth-main {
+    padding: 30px 24px;
+  }
+
+  body[data-page="register"] .text-link {
+    margin-bottom: 22px;
+  }
+
+  body[data-page="register"] .auth-heading {
+    margin-bottom: 22px;
+  }
+
+  body[data-page="register"] .auth-heading h1 {
+    font-size: 26px;
+  }
+
+  body[data-page="register"] .form-fields {
+    gap: 15px;
+  }
+
+  body[data-page="register"] .site-footer {
+    padding-top: 38px;
+  }
+
+  body[data-page="register"] .footer-grid {
+    gap: 26px 18px;
+  }
+
+  body[data-page="register"] .footer-bottom {
+    align-items: flex-start;
+    flex-direction: column;
+    padding-top: 18px;
+    padding-bottom: 18px;
+  }
+
+  body[data-page="register"] .footer-bottom-links {
+    justify-content: flex-start;
+    gap: 13px;
+  }
+}
+
+/* 14. Narrow phones: 393, 375, 360 and below */
+@media (max-width: 420px) {
+  body[data-page="register"] .container {
+    width: calc(100% - 26px);
+  }
+
+  body[data-page="register"] .header-inner {
+    min-height: 64px;
+    gap: 8px;
+  }
+
+  body[data-page="register"] .brand {
+    gap: 7px;
+    font-size: 16px;
+  }
+
+  body[data-page="register"] .brand-mark {
+    width: 37px;
+    height: 37px;
+    flex-basis: 37px;
+    border-radius: 11px;
+    font-size: 20px;
+  }
+
+  body[data-page="register"] .brand small {
+    font-size: 9px;
+  }
+
+  body[data-page="register"] .nav-actions {
+    gap: 7px;
+  }
+
+  body[data-page="register"] .login-link {
+    font-size: 11px;
+  }
+
+  body[data-page="register"] .nav-actions .btn {
+    min-height: 35px;
+    padding: 7px 10px;
+    font-size: 10px;
+  }
+
+  body[data-page="register"] .mobile-toggle {
+    width: 37px;
+    height: 37px;
+    flex-basis: 37px;
+    font-size: 19px;
+  }
+
+  body[data-page="register"] .auth-section {
+    width: calc(100% - 20px);
+    margin-top: 14px;
+    border-radius: 15px;
+  }
+
+  body[data-page="register"] .auth-aside {
+    padding: 25px 19px;
+  }
+
+  body[data-page="register"] .auth-aside h2 {
+    font-size: 23px;
+  }
+
+  body[data-page="register"] .auth-main {
+    padding: 26px 18px;
+  }
+
+  body[data-page="register"] .auth-heading h1 {
+    font-size: 23px;
+  }
+
+  body[data-page="register"] .form-field input,
+  body[data-page="register"] .form-field select {
+    height: 47px;
+    padding-inline: 11px;
+    font-size: 12px;
+  }
+
+  body[data-page="register"] .footer-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 24px 13px;
+  }
+
+  body[data-page="register"] .footer-about {
+    grid-column: 1 / -1;
+  }
+
+  body[data-page="register"] .footer-bottom-links {
+    gap: 10px;
+  }
+}
+
+/* 15. Very narrow phones */
+@media (max-width: 360px) {
+  body[data-page="register"] .container {
+    width: calc(100% - 24px);
+  }
+
+  body[data-page="register"] .header-inner {
+    gap: 6px;
+  }
+
+  body[data-page="register"] .brand {
+    font-size: 14px;
+  }
+
+  body[data-page="register"] .brand small {
+    font-size: 8px;
+  }
+
+  body[data-page="register"] .brand-mark {
+    width: 34px;
+    height: 34px;
+    flex-basis: 34px;
+  }
+
+  body[data-page="register"] .nav-actions {
+    gap: 5px;
+  }
+
+  body[data-page="register"] .nav-actions .btn {
+    padding-inline: 8px;
+    font-size: 9px;
+  }
+
+  body[data-page="register"] .login-link {
+    font-size: 10px;
+  }
+
+  body[data-page="register"] .mobile-toggle {
+    width: 34px;
+    height: 34px;
+    flex-basis: 34px;
+  }
+
+  body[data-page="register"] .auth-section {
+    width: calc(100% - 16px);
+  }
+
+  body[data-page="register"] .auth-main {
+    padding-inline: 15px;
+  }
+
+  body[data-page="register"] .auth-aside {
+    padding-inline: 17px;
+  }
+
+  body[data-page="register"] .auth-aside h2 {
+    font-size: 21px;
+  }
+
+  body[data-page="register"] .auth-heading h1 {
+    font-size: 21px;
+  }
+}
+
+/* 16. LTR adjustments */
+html[dir="ltr"] body[data-page="register"] .auth-aside h2,
+html[dir="ltr"] body[data-page="register"] .auth-aside p {
+  text-align: left;
+}
+
+html[dir="ltr"] body[data-page="register"] .auth-benefit {
+  text-align: left;
+}
+
+html[dir="ltr"] body[data-page="register"] .auth-heading,
+html[dir="ltr"] body[data-page="register"] .form-field,
+html[dir="ltr"] body[data-page="register"] .check-row {
+  text-align: left;
+}
+
+html[dir="ltr"] body[data-page="register"] .text-link {
+  direction: ltr;
+}
+
+html[dir="ltr"] body[data-page="register"] .register-submit {
+  direction: ltr;
+}
+
+html[dir="ltr"] body[data-page="register"] .footer-column {
+  align-items: flex-start;
+}
+
+/* 17. Reduced motion */
+@media (prefers-reduced-motion: reduce) {
+  body[data-page="register"] *,
+  body[data-page="register"] *::before,
+  body[data-page="register"] *::after {
+    animation: none !important;
+    transition: none !important;
+    scroll-behavior: auto !important;
+  }
+}

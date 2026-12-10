@@ -1,0 +1,117 @@
+
+{
+  "fa": {
+    "meta": {
+      "title": "پیشخوان یادگیری | دانشکده",
+      "description": "از پیشخوان دانشکده مسیر یادگیری، دوره‌های ثبت‌نام‌شده و فعالیت‌های آموزشی خود را مدیریت کن."
+    },
+    "accessibility": {
+      "skip": "رفتن به محتوای اصلی"
+    },
+    "welcome": {
+      "eyebrow": "فضای یادگیری",
+      "title": "سلام، یادگیرنده عزیز 👋",
+      "description": "به مسیرت ادامه بده؛ هر قدم کوچک، یک پیشرفت است.",
+      "button": "یافتن دوره جدید"
+    },
+    "stats": {
+      "myCourses": "دوره‌های من",
+      "learningTimeValue": "۱۲ ساعت",
+      "learningTime": "زمان یادگیری",
+      "averageProgress": "میانگین پیشرفت",
+      "certificates": "گواهی دریافت‌شده"
+    },
+    "learning": {
+      "title": "ادامه یادگیری",
+      "allCourses": "همه دوره‌ها",
+      "webCourse": "توسعه وب از صفر",
+      "webLesson": "درس ۱۲ از ۳۲",
+      "pythonCourse": "پایتون کاربردی",
+      "pythonLesson": "درس ۵ از ۲۸"
+    },
+    "shortcuts": {
+      "title": "میان‌برها",
+      "courses": "🔎 کاوش دوره‌ها",
+      "instructorProfile": "👤 پروفایل مدرس",
+      "support": "❔ راهنمایی و پشتیبانی",
+      "becomeInstructor": "🎓 درخواست مدرس شدن"
+    },
+    "notice": "این پیشخوان با داده‌های نمونه نمایش داده می‌شود و به حساب کاربری واقعی متصل نیست."
+  },
+  "ps": {
+    "meta": {
+      "title": "د زده‌کړې ډشبورډ | دانشکده",
+      "description": "د دانشکده له ډشبورډ څخه د زده‌کړې بهیر، ثبت شوي کورسونه او تعلیمي فعالیتونه مدیریت کړئ."
+    },
+    "accessibility": {
+      "skip": "اصلي منځپانګې ته لاړ شئ"
+    },
+    "welcome": {
+      "eyebrow": "د زده‌کړې چاپېریال",
+      "title": "سلام، ګرانه زده‌کوونکې! 👋",
+      "description": "خپلې زده‌کړې ته دوام ورکړئ؛ هر کوچنی ګام یو پرمختګ دی.",
+      "button": "نوی کورس ومومئ"
+    },
+    "stats": {
+      "myCourses": "زما کورسونه",
+      "learningTimeValue": "۱۲ ساعته",
+      "learningTime": "د زده‌کړې وخت",
+      "averageProgress": "د پرمختګ منځنۍ کچه",
+      "certificates": "ترلاسه شوی سند"
+    },
+    "learning": {
+      "title": "زده‌کړې ته دوام ورکړئ",
+      "allCourses": "ټول کورسونه",
+      "webCourse": "له صفر څخه د وېب پراختیا",
+      "webLesson": "۱۲م درس له ۳۲ څخه",
+      "pythonCourse": "عملي پایتون",
+      "pythonLesson": "۵م درس له ۲۸ څخه"
+    },
+    "shortcuts": {
+      "title": "چټک لینکونه",
+      "courses": "🔎 د کورسونو لټون",
+      "instructorProfile": "👤 د ښوونکي پېژندپاڼه",
+      "support": "❔ لارښوونه او ملاتړ",
+      "becomeInstructor": "🎓 د ښوونکي کېدو غوښتنه"
+    },
+    "notice": "دا ډشبورډ د بېلګې معلومات ښيي او له واقعي کارن حساب سره نه دی نښلول شوی."
+  },
+  "en": {
+    "meta": {
+      "title": "Learning Dashboard | Daneshkadeh",
+      "description": "Manage your learning journey, enrolled courses, and educational activities from your Daneshkadeh dashboard."
+    },
+    "accessibility": {
+      "skip": "Skip to main content"
+    },
+    "welcome": {
+      "eyebrow": "Learning Space",
+      "title": "Hello, Dear Learner! 👋",
+      "description": "Keep moving forward; every small step is progress.",
+      "button": "Find a New Course"
+    },
+    "stats": {
+      "myCourses": "My Courses",
+      "learningTimeValue": "12 Hours",
+      "learningTime": "Learning Time",
+      "averageProgress": "Average Progress",
+      "certificates": "Certificate Earned"
+    },
+    "learning": {
+      "title": "Continue Learning",
+      "allCourses": "All Courses",
+      "webCourse": "Web Development from Scratch",
+      "webLesson": "Lesson 12 of 32",
+      "pythonCourse": "Practical Python",
+      "pythonLesson": "Lesson 5 of 28"
+    },
+    "shortcuts": {
+      "title": "Quick Links",
+      "courses": "🔎 Explore Courses",
+      "instructorProfile": "👤 Instructor Profile",
+      "support": "❔ Help and Support",
+      "becomeInstructor": "🎓 Apply to Become an Instructor"
+    },
+    "notice": "This dashboard displays sample data and is not connected to a real user account."
+  }
+}

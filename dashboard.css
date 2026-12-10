@@ -1,0 +1,1011 @@
+
+/* =========================================================
+   DANESHKadeh — Dashboard Page
+   File: dashboard.css
+   Scope: body[data-page="dashboard"]
+   ========================================================= */
+
+/* -------------------------
+   1. Dashboard Design Tokens
+-------------------------- */
+
+body[data-page="dashboard"] {
+  --dash-primary: #0877b9;
+  --dash-primary-dark: #075b91;
+  --dash-navy: #102a43;
+  --dash-navy-light: #183b5b;
+  --dash-ink: #243b53;
+  --dash-muted: #718096;
+  --dash-line: #e5edf5;
+  --dash-bg: #f4f8fc;
+  --dash-white: #ffffff;
+  --dash-soft-blue: #eaf5fc;
+  --dash-shadow: 0 12px 35px rgba(16, 42, 67, 0.07);
+  --dash-shadow-hover: 0 18px 45px rgba(16, 42, 67, 0.12);
+
+  color: var(--dash-ink);
+  background: var(--dash-bg);
+  font-family: "Vazirmatn", sans-serif;
+  overflow-x: hidden;
+}
+
+body[data-page="dashboard"] * {
+  box-sizing: border-box;
+}
+
+body[data-page="dashboard"] a {
+  text-decoration: none;
+}
+
+body[data-page="dashboard"] button,
+body[data-page="dashboard"] input,
+body[data-page="dashboard"] select {
+  font: inherit;
+}
+
+body[data-page="dashboard"] .container {
+  width: min(1160px, calc(100% - 40px));
+  margin-inline: auto;
+}
+
+/* -------------------------
+   2. Header
+-------------------------- */
+
+body[data-page="dashboard"] .site-header {
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  width: 100%;
+  background: rgba(255, 255, 255, 0.94);
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+  border-bottom: 1px solid rgba(226, 235, 244, 0.9);
+  box-shadow: 0 3px 18px rgba(16, 42, 67, 0.035);
+}
+
+body[data-page="dashboard"] .header-inner {
+  min-height: 78px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 25px;
+}
+
+body[data-page="dashboard"] .brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 11px;
+  flex-shrink: 0;
+  color: var(--dash-navy);
+  font-size: 19px;
+  font-weight: 900;
+  line-height: 1.5;
+}
+
+body[data-page="dashboard"] .brand > span:last-child {
+  display: flex;
+  flex-direction: column;
+}
+
+body[data-page="dashboard"] .brand small {
+  color: var(--dash-muted);
+  font-size: 10px;
+  font-weight: 500;
+  margin-top: 1px;
+}
+
+body[data-page="dashboard"] .brand-mark {
+  width: 43px;
+  height: 43px;
+  display: grid;
+  place-items: center;
+  border-radius: 14px;
+  color: #ffffff;
+  background: linear-gradient(145deg, #078bd0, #075b91);
+  box-shadow: 0 7px 17px rgba(8, 119, 185, 0.23);
+  font-size: 23px;
+  font-weight: 900;
+}
+
+body[data-page="dashboard"] .main-nav {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 25px;
+  flex: 1;
+}
+
+body[data-page="dashboard"] .main-nav a {
+  position: relative;
+  color: #526579;
+  font-size: 13px;
+  font-weight: 600;
+  padding: 29px 0;
+  transition: color 0.2s ease;
+}
+
+body[data-page="dashboard"] .main-nav a::after {
+  content: "";
+  position: absolute;
+  right: 0;
+  bottom: 20px;
+  width: 0;
+  height: 2px;
+  border-radius: 5px;
+  background: var(--dash-primary);
+  transition: width 0.25s ease;
+}
+
+body[data-page="dashboard"] .main-nav a:hover {
+  color: var(--dash-primary);
+}
+
+body[data-page="dashboard"] .main-nav a:hover::after {
+  width: 100%;
+}
+
+body[data-page="dashboard"] .nav-actions {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 12px;
+  flex-shrink: 0;
+}
+
+body[data-page="dashboard"] .login-link {
+  color: var(--dash-navy);
+  font-size: 13px;
+  font-weight: 700;
+  transition: color 0.2s ease;
+}
+
+body[data-page="dashboard"] .login-link:hover {
+  color: var(--dash-primary);
+}
+
+body[data-page="dashboard"] .header-language-control {
+  display: flex;
+  align-items: center;
+}
+
+body[data-page="dashboard"] #header-language,
+body[data-page="dashboard"] .header-language-control select {
+  min-height: 36px;
+  max-width: 115px;
+  padding: 5px 9px;
+  border: 1px solid var(--dash-line);
+  border-radius: 9px;
+  color: var(--dash-ink);
+  background: #ffffff;
+  font-size: 12px;
+  outline: none;
+  cursor: pointer;
+}
+
+body[data-page="dashboard"] .mobile-toggle {
+  display: none;
+  width: 42px;
+  height: 42px;
+  border: 1px solid var(--dash-line);
+  border-radius: 11px;
+  background: #ffffff;
+  color: var(--dash-navy);
+  font-size: 22px;
+  cursor: pointer;
+}
+
+/* -------------------------
+   3. Buttons
+-------------------------- */
+
+body[data-page="dashboard"] .btn {
+  min-height: 44px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 10px 20px;
+  border: 1px solid transparent;
+  border-radius: 11px;
+  font-size: 13px;
+  font-weight: 800;
+  cursor: pointer;
+  transition:
+    transform 0.2s ease,
+    box-shadow 0.2s ease,
+    background 0.2s ease;
+}
+
+body[data-page="dashboard"] .btn:hover {
+  transform: translateY(-2px);
+}
+
+body[data-page="dashboard"] .btn-primary {
+  color: #ffffff;
+  background: linear-gradient(135deg, #078bd0, #08649f);
+  box-shadow: 0 7px 18px rgba(8, 119, 185, 0.2);
+}
+
+body[data-page="dashboard"] .btn-primary:hover {
+  background: linear-gradient(135deg, #0879b8, #064f80);
+  box-shadow: 0 10px 23px rgba(8, 119, 185, 0.27);
+}
+
+body[data-page="dashboard"] .btn-sm {
+  min-height: 37px;
+  padding: 8px 15px;
+  border-radius: 9px;
+  font-size: 12px;
+}
+
+/* -------------------------
+   4. Main Dashboard Section
+-------------------------- */
+
+body[data-page="dashboard"] main {
+  min-height: 65vh;
+}
+
+body[data-page="dashboard"] .dashboard-section {
+  padding-top: 48px;
+  padding-bottom: 75px;
+}
+
+/* -------------------------
+   5. Welcome Section
+-------------------------- */
+
+body[data-page="dashboard"] .dashboard-welcome {
+  position: relative;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 25px;
+  padding: 38px 42px;
+  margin-bottom: 28px;
+  border-radius: 22px;
+  background:
+    radial-gradient(
+      circle at 10% 10%,
+      rgba(65, 177, 235, 0.23),
+      transparent 32%
+    ),
+    linear-gradient(120deg, #102a43 0%, #174c73 58%, #0877b9 100%);
+  box-shadow: 0 15px 35px rgba(16, 42, 67, 0.13);
+  color: #ffffff;
+}
+
+body[data-page="dashboard"] .dashboard-welcome::before {
+  content: "";
+  position: absolute;
+  left: -70px;
+  bottom: -150px;
+  width: 300px;
+  height: 300px;
+  border: 1px solid rgba(255, 255, 255, 0.11);
+  border-radius: 50%;
+  box-shadow:
+    0 0 0 30px rgba(255, 255, 255, 0.025),
+    0 0 0 65px rgba(255, 255, 255, 0.02);
+  pointer-events: none;
+}
+
+body[data-page="dashboard"] .dashboard-welcome > div,
+body[data-page="dashboard"] .dashboard-welcome > a {
+  position: relative;
+  z-index: 1;
+}
+
+body[data-page="dashboard"] .dashboard-welcome .eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  margin-bottom: 12px;
+  color: #9cddff;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+body[data-page="dashboard"] .dashboard-welcome h1 {
+  margin: 0 0 10px;
+  color: #ffffff;
+  font-size: clamp(23px, 3vw, 32px);
+  font-weight: 900;
+  line-height: 1.6;
+}
+
+body[data-page="dashboard"] .dashboard-welcome p {
+  margin: 0;
+  color: rgba(255, 255, 255, 0.77);
+  font-size: 14px;
+  line-height: 2;
+}
+
+body[data-page="dashboard"] .dashboard-welcome .btn {
+  min-width: 155px;
+  color: var(--dash-navy);
+  background: #ffffff;
+  box-shadow: 0 7px 18px rgba(0, 0, 0, 0.1);
+}
+
+body[data-page="dashboard"] .dashboard-welcome .btn:hover {
+  background: #eaf6ff;
+}
+
+/* -------------------------
+   6. Statistics Cards
+-------------------------- */
+
+body[data-page="dashboard"] .dashboard-stats {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 18px;
+  margin-bottom: 30px;
+}
+
+body[data-page="dashboard"] .dashboard-stats article {
+  min-height: 150px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+  padding: 22px;
+  border: 1px solid var(--dash-line);
+  border-radius: 17px;
+  background: var(--dash-white);
+  box-shadow: 0 5px 18px rgba(16, 42, 67, 0.035);
+  transition:
+    transform 0.25s ease,
+    box-shadow 0.25s ease,
+    border-color 0.25s ease;
+}
+
+body[data-page="dashboard"] .dashboard-stats article:hover {
+  transform: translateY(-5px);
+  border-color: #c7e4f6;
+  box-shadow: var(--dash-shadow);
+}
+
+body[data-page="dashboard"] .dashboard-stats article > span {
+  width: 42px;
+  height: 42px;
+  display: grid;
+  place-items: center;
+  margin-bottom: 12px;
+  border-radius: 12px;
+  background: var(--dash-soft-blue);
+  font-size: 21px;
+}
+
+body[data-page="dashboard"] .dashboard-stats article b {
+  color: var(--dash-navy);
+  font-size: 25px;
+  font-weight: 900;
+  line-height: 1.5;
+}
+
+body[data-page="dashboard"] .dashboard-stats article small {
+  margin-top: 3px;
+  color: var(--dash-muted);
+  font-size: 12px;
+  font-weight: 600;
+}
+
+/* -------------------------
+   7. Dashboard Columns
+-------------------------- */
+
+body[data-page="dashboard"] .dashboard-columns {
+  display: grid;
+  grid-template-columns: minmax(0, 1.6fr) minmax(260px, 0.9fr);
+  gap: 23px;
+  align-items: start;
+}
+
+body[data-page="dashboard"] .content-card {
+  min-width: 0;
+  padding: 27px;
+  border: 1px solid var(--dash-line);
+  border-radius: 18px;
+  background: var(--dash-white);
+  box-shadow: 0 5px 20px rgba(16, 42, 67, 0.035);
+}
+
+body[data-page="dashboard"] .content-card h2 {
+  margin: 0 0 22px;
+  color: var(--dash-navy);
+  font-size: 19px;
+  font-weight: 900;
+}
+
+body[data-page="dashboard"] .section-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+  margin-bottom: 20px;
+}
+
+body[data-page="dashboard"] .section-heading h2 {
+  margin: 0;
+}
+
+body[data-page="dashboard"] .section-heading > a {
+  color: var(--dash-primary);
+  font-size: 12px;
+  font-weight: 800;
+  transition: color 0.2s ease;
+}
+
+body[data-page="dashboard"] .section-heading > a:hover {
+  color: var(--dash-primary-dark);
+}
+
+/* -------------------------
+   8. Learning Progress Rows
+-------------------------- */
+
+body[data-page="dashboard"] .learning-row {
+  display: grid;
+  grid-template-columns: 49px minmax(0, 1fr) 48px;
+  align-items: center;
+  gap: 15px;
+  padding: 17px 0;
+  border-bottom: 1px solid #edf1f6;
+}
+
+body[data-page="dashboard"] .learning-row:last-child {
+  border-bottom: 0;
+  padding-bottom: 0;
+}
+
+body[data-page="dashboard"] .learning-row:first-of-type {
+  padding-top: 0;
+}
+
+body[data-page="dashboard"] .learning-icon {
+  width: 49px;
+  height: 49px;
+  display: grid;
+  place-items: center;
+  border-radius: 14px;
+  background: linear-gradient(145deg, #eaf6ff, #dceffc);
+  font-size: 23px;
+}
+
+body[data-page="dashboard"] .learning-row > div:nth-child(2) {
+  min-width: 0;
+}
+
+body[data-page="dashboard"] .learning-row b {
+  display: block;
+  margin-bottom: 5px;
+  color: var(--dash-navy);
+  font-size: 14px;
+  font-weight: 800;
+}
+
+body[data-page="dashboard"] .learning-row small {
+  display: block;
+  margin-bottom: 10px;
+  color: var(--dash-muted);
+  font-size: 11px;
+}
+
+body[data-page="dashboard"] .learning-row > strong {
+  color: var(--dash-primary);
+  font-size: 13px;
+  font-weight: 900;
+  text-align: left;
+}
+
+body[data-page="dashboard"] .progress-line {
+  width: 100%;
+  height: 7px;
+  overflow: hidden;
+  border-radius: 20px;
+  background: #eaf0f6;
+}
+
+body[data-page="dashboard"] .progress-line i {
+  display: block;
+  height: 100%;
+  border-radius: inherit;
+  background: linear-gradient(90deg, #13a5df, #0877b9);
+  transition: width 0.5s ease;
+}
+
+/* -------------------------
+   9. Quick Links
+-------------------------- */
+
+body[data-page="dashboard"] .quick-link {
+  min-height: 53px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 10px;
+  padding: 12px 14px;
+  border: 1px solid #edf1f6;
+  border-radius: 12px;
+  background: #ffffff;
+  color: #526579;
+  font-size: 13px;
+  font-weight: 700;
+  transition:
+    color 0.2s ease,
+    border-color 0.2s ease,
+    background 0.2s ease,
+    transform 0.2s ease;
+}
+
+body[data-page="dashboard"] .quick-link:last-child {
+  margin-bottom: 0;
+}
+
+body[data-page="dashboard"] .quick-link:hover {
+  transform: translateX(-4px);
+  border-color: #c5e3f5;
+  background: #f1f9fe;
+  color: var(--dash-primary);
+}
+
+/* -------------------------
+   10. Sample Data Notice
+-------------------------- */
+
+body[data-page="dashboard"] .notice {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  margin: 24px 0 0;
+  padding: 15px 18px;
+  border: 1px solid #dceaf5;
+  border-radius: 12px;
+  background: #edf6fc;
+  color: #557187;
+  font-size: 12px;
+  line-height: 2;
+}
+
+body[data-page="dashboard"] .notice::before {
+  content: "ⓘ";
+  flex-shrink: 0;
+  color: var(--dash-primary);
+  font-size: 17px;
+  font-weight: 900;
+}
+
+/* -------------------------
+   11. Footer
+-------------------------- */
+
+body[data-page="dashboard"] .site-footer {
+  padding-top: 55px;
+  color: #d7e3ed;
+  background: linear-gradient(135deg, #102a43, #0b2035);
+}
+
+body[data-page="dashboard"] .footer-grid {
+  display: grid;
+  grid-template-columns: 1.5fr 1fr 1fr 1fr;
+  gap: 35px;
+  padding-bottom: 42px;
+}
+
+body[data-page="dashboard"] .brand-light {
+  color: #ffffff;
+}
+
+body[data-page="dashboard"] .brand-light small {
+  color: #a7bdce;
+}
+
+body[data-page="dashboard"] .brand-light .brand-mark {
+  background: linear-gradient(145deg, #159bd5, #0877b9);
+}
+
+body[data-page="dashboard"] .footer-grid > div:first-child p {
+  max-width: 280px;
+  margin: 17px 0 0;
+  color: #a9bdcd;
+  font-size: 12px;
+  line-height: 2.2;
+}
+
+body[data-page="dashboard"] .footer-grid h4 {
+  margin: 5px 0 17px;
+  color: #ffffff;
+  font-size: 14px;
+  font-weight: 800;
+}
+
+body[data-page="dashboard"] .footer-grid > div:not(:first-child) {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+body[data-page="dashboard"] .footer-grid > div > a:not(.brand) {
+  margin-bottom: 12px;
+  color: #a9bdcd;
+  font-size: 12px;
+  transition: color 0.2s ease;
+}
+
+body[data-page="dashboard"] .footer-grid > div > a:not(.brand):hover {
+  color: #ffffff;
+}
+
+body[data-page="dashboard"] .footer-bottom {
+  min-height: 70px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  border-top: 1px solid rgba(255, 255, 255, 0.12);
+  color: #9bb0c2;
+  font-size: 11px;
+}
+
+body[data-page="dashboard"] .footer-bottom > div {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+body[data-page="dashboard"] .footer-bottom a {
+  color: #b7c8d6;
+  transition: color 0.2s ease;
+}
+
+body[data-page="dashboard"] .footer-bottom a:hover {
+  color: #ffffff;
+}
+
+body[data-page="dashboard"] #footer-language {
+  max-width: 125px;
+  min-height: 34px;
+  padding: 5px 9px;
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  border-radius: 8px;
+  outline: none;
+  background: rgba(255, 255, 255, 0.08);
+  color: #ffffff;
+  font-size: 11px;
+  cursor: pointer;
+}
+
+body[data-page="dashboard"] #footer-language option {
+  color: #102a43;
+  background: #ffffff;
+}
+
+/* -------------------------
+   12. LTR Support
+-------------------------- */
+
+html[dir="ltr"] body[data-page="dashboard"] {
+  font-family: Arial, sans-serif;
+}
+
+html[dir="ltr"] body[data-page="dashboard"] .main-nav a::after {
+  right: auto;
+  left: 0;
+}
+
+html[dir="ltr"] body[data-page="dashboard"] .learning-row > strong {
+  text-align: right;
+}
+
+html[dir="ltr"] body[data-page="dashboard"] .quick-link:hover {
+  transform: translateX(4px);
+}
+
+html[dir="ltr"] body[data-page="dashboard"] .notice {
+  text-align: left;
+}
+
+/* -------------------------
+   13. Tablet Responsive
+-------------------------- */
+
+@media (max-width: 1050px) {
+  body[data-page="dashboard"] .main-nav {
+    gap: 15px;
+  }
+
+  body[data-page="dashboard"] .main-nav a {
+    font-size: 12px;
+  }
+
+  body[data-page="dashboard"] .dashboard-columns {
+    grid-template-columns: minmax(0, 1.4fr) minmax(240px, 0.9fr);
+  }
+
+  body[data-page="dashboard"] .dashboard-stats {
+    gap: 13px;
+  }
+
+  body[data-page="dashboard"] .dashboard-stats article {
+    padding: 18px;
+  }
+}
+
+@media (max-width: 850px) {
+  body[data-page="dashboard"] .header-inner {
+    min-height: 72px;
+    flex-wrap: wrap;
+    gap: 12px;
+  }
+
+  body[data-page="dashboard"] .mobile-toggle {
+    display: grid;
+    place-items: center;
+    order: 3;
+  }
+
+  body[data-page="dashboard"] .main-nav {
+    display: none;
+    order: 4;
+    flex: 0 0 100%;
+    width: 100%;
+    padding: 8px 0 17px;
+    border-top: 1px solid var(--dash-line);
+  }
+
+  body[data-page="dashboard"] .main-nav.active {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 0;
+  }
+
+  body[data-page="dashboard"] .main-nav a {
+    padding: 12px 8px;
+    border-radius: 8px;
+  }
+
+  body[data-page="dashboard"] .main-nav a:hover {
+    background: #f0f7fc;
+  }
+
+  body[data-page="dashboard"] .main-nav a::after {
+    display: none;
+  }
+
+  body[data-page="dashboard"] .nav-actions {
+    margin-inline-start: auto;
+  }
+
+  body[data-page="dashboard"] .dashboard-stats {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  body[data-page="dashboard"] .dashboard-columns {
+    grid-template-columns: 1fr;
+  }
+
+  body[data-page="dashboard"] .footer-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+/* -------------------------
+   14. Mobile Responsive
+-------------------------- */
+
+@media (max-width: 600px) {
+  body[data-page="dashboard"] .container {
+    width: min(100% - 28px, 1160px);
+  }
+
+  body[data-page="dashboard"] .header-inner {
+    min-height: 66px;
+  }
+
+  body[data-page="dashboard"] .brand {
+    font-size: 17px;
+  }
+
+  body[data-page="dashboard"] .brand-mark {
+    width: 39px;
+    height: 39px;
+    font-size: 21px;
+  }
+
+  body[data-page="dashboard"] .nav-actions {
+    gap: 8px;
+  }
+
+  body[data-page="dashboard"] .login-link {
+    font-size: 12px;
+  }
+
+  body[data-page="dashboard"] .nav-actions .btn-sm {
+    min-height: 34px;
+    padding: 7px 10px;
+    font-size: 11px;
+  }
+
+  body[data-page="dashboard"] .header-language-control select,
+  body[data-page="dashboard"] #header-language {
+    max-width: 88px;
+    min-height: 33px;
+    font-size: 10px;
+  }
+
+  body[data-page="dashboard"] .dashboard-section {
+    padding-top: 27px;
+    padding-bottom: 45px;
+  }
+
+  body[data-page="dashboard"] .dashboard-welcome {
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 27px 23px;
+    border-radius: 17px;
+  }
+
+  body[data-page="dashboard"] .dashboard-welcome h1 {
+    font-size: 23px;
+  }
+
+  body[data-page="dashboard"] .dashboard-welcome p {
+    font-size: 12px;
+  }
+
+  body[data-page="dashboard"] .dashboard-welcome .btn {
+    width: 100%;
+  }
+
+  body[data-page="dashboard"] .dashboard-stats {
+    gap: 11px;
+  }
+
+  body[data-page="dashboard"] .dashboard-stats article {
+    min-height: 132px;
+    padding: 15px;
+    border-radius: 14px;
+  }
+
+  body[data-page="dashboard"] .dashboard-stats article > span {
+    width: 37px;
+    height: 37px;
+    font-size: 19px;
+  }
+
+  body[data-page="dashboard"] .dashboard-stats article b {
+    font-size: 21px;
+  }
+
+  body[data-page="dashboard"] .dashboard-stats article small {
+    font-size: 10px;
+  }
+
+  body[data-page="dashboard"] .content-card {
+    padding: 20px 16px;
+    border-radius: 15px;
+  }
+
+  body[data-page="dashboard"] .content-card h2 {
+    font-size: 17px;
+  }
+
+  body[data-page="dashboard"] .learning-row {
+    grid-template-columns: 42px minmax(0, 1fr) 42px;
+    gap: 10px;
+  }
+
+  body[data-page="dashboard"] .learning-icon {
+    width: 42px;
+    height: 42px;
+    font-size: 20px;
+  }
+
+  body[data-page="dashboard"] .learning-row b {
+    font-size: 12px;
+  }
+
+  body[data-page="dashboard"] .learning-row small {
+    font-size: 10px;
+  }
+
+  body[data-page="dashboard"] .learning-row > strong {
+    font-size: 11px;
+  }
+
+  body[data-page="dashboard"] .quick-link {
+    min-height: 49px;
+    font-size: 12px;
+  }
+
+  body[data-page="dashboard"] .footer-grid {
+    gap: 28px 20px;
+  }
+
+  body[data-page="dashboard"] .footer-bottom {
+    padding-top: 17px;
+    padding-bottom: 17px;
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  body[data-page="dashboard"] .footer-bottom > div {
+    flex-wrap: wrap;
+    gap: 14px;
+  }
+}
+
+/* -------------------------
+   15. Small Mobile
+-------------------------- */
+
+@media (max-width: 380px) {
+  body[data-page="dashboard"] .brand {
+    gap: 7px;
+    font-size: 15px;
+  }
+
+  body[data-page="dashboard"] .brand small {
+    font-size: 9px;
+  }
+
+  body[data-page="dashboard"] .nav-actions {
+    gap: 6px;
+  }
+
+  body[data-page="dashboard"] .nav-actions .btn-sm {
+    padding-inline: 8px;
+  }
+
+  body[data-page="dashboard"] .dashboard-stats {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  body[data-page="dashboard"] .learning-row {
+    grid-template-columns: 36px minmax(0, 1fr);
+  }
+
+  body[data-page="dashboard"] .learning-icon {
+    width: 36px;
+    height: 36px;
+  }
+
+  body[data-page="dashboard"] .learning-row > strong {
+    grid-column: 2;
+    text-align: right;
+  }
+
+  html[dir="ltr"] body[data-page="dashboard"] .learning-row > strong {
+    text-align: left;
+  }
+
+  body[data-page="dashboard"] .footer-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+/* -------------------------
+   16. Accessibility
+-------------------------- */
+
+body[data-page="dashboard"] a:focus-visible,
+body[data-page="dashboard"] button:focus-visible,
+body[data-page="dashboard"] select:focus-visible {
+  outline: 3px solid rgba(8, 119, 185, 0.35);
+  outline-offset: 3px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  body[data-page="dashboard"] *,
+  body[data-page="dashboard"] *::before,
+  body[data-page="dashboard"] *::after {
+    scroll-behavior: auto !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

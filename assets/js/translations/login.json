@@ -1,0 +1,108 @@
+
+{
+  "fa": {
+    "meta": {
+      "title": "ورود به حساب کاربری | دانشکده",
+      "description": "به حساب کاربری دانشکده وارد شو و به دوره‌ها، مسیر یادگیری و امکانات حساب خود دسترسی پیدا کن."
+    },
+    "accessibility": {
+      "skip": "رفتن به محتوای اصلی"
+    },
+    "intro": {
+      "eyebrow": "به جامعه دانشکده خوش آمدی",
+      "title": "به مسیر یادگیری‌ات برگرد.",
+      "description": "با ورود به حساب خود، دوره‌ها، فعالیت‌ها و پیشرفت آموزشی‌ات را در یک فضای یکپارچه دنبال کن.",
+      "benefitCourses": "دسترسی به دوره‌های ثبت‌نام‌شده",
+      "benefitProgress": "پیگیری پیشرفت و مسیر یادگیری",
+      "benefitCommunity": "ارتباط با مدرس‌ها و جامعه آموزشی"
+    },
+    "form": {
+      "backHome": "بازگشت به خانه",
+      "eyebrow": "ورود به حساب کاربری",
+      "title": "به دانشکده خوش آمدید!",
+      "description": "برای ادامه یادگیری، اطلاعات حساب خود را وارد کن.",
+      "submit": "ورود به حساب",
+      "divider": "هنوز عضو دانشکده نیستی؟",
+      "noAccount": "حساب کاربری نداری؟",
+      "register": "همین حالا ثبت‌نام کن",
+      "demoNotice": "این نسخه نمایشی است؛ احراز هویت واقعی هنوز فعال نیست."
+    },
+    "fields": {
+      "email": "آدرس ایمیل",
+      "password": "گذرواژه",
+      "passwordPlaceholder": "گذرواژه خود را وارد کن",
+      "remember": "مرا به خاطر بسپار",
+      "forgot": "فراموشی گذرواژه؟"
+    }
+  },
+  "ps": {
+    "meta": {
+      "title": "حساب ته ننوتل | دانشکده",
+      "description": "خپل دانشکده حساب ته ننوځئ او خپلو کورسونو، د زده‌کړې بهیر او د حساب امکاناتو ته لاسرسی ومومئ."
+    },
+    "accessibility": {
+      "skip": "اصلي منځپانګې ته لاړ شئ"
+    },
+    "intro": {
+      "eyebrow": "د دانشکده ټولنې ته ښه راغلاست",
+      "title": "د خپلې زده‌کړې لارې ته بېرته وګرځئ.",
+      "description": "خپل حساب ته په ننوتلو سره، کورسونه، فعالیتونه او خپل تعلیمي پرمختګ په یوه ګډ چاپېریال کې تعقیب کړئ.",
+      "benefitCourses": "په نوم‌لیکل شویو کورسونو کې ګډون",
+      "benefitProgress": "د پرمختګ او زده‌کړې د بهیر څارنه",
+      "benefitCommunity": "له ښوونکو او تعلیمي ټولنې سره اړیکه"
+    },
+    "form": {
+      "backHome": "کورپاڼې ته بېرته ستنېدل",
+      "eyebrow": "حساب ته ننوتل",
+      "title": "دانشکده ته ښه راغلاست!",
+      "description": "د زده‌کړې د دوام لپاره د خپل حساب معلومات ولیکئ.",
+      "submit": "حساب ته ننوتل",
+      "divider": "لا هم د دانشکده غړی نه یاست؟",
+      "noAccount": "حساب نه لرئ؟",
+      "register": "همدا اوس نوم‌لیکنه وکړئ",
+      "demoNotice": "دا یوه ازمایښتي نسخه ده؛ اصلي هویت‌تایید لا فعال شوی نه دی."
+    },
+    "fields": {
+      "email": "د برېښنالیک پته",
+      "password": "پټنوم",
+      "passwordPlaceholder": "خپل پټنوم ولیکئ",
+      "remember": "ما په یاد وساته",
+      "forgot": "پټنوم مو هېر شوی؟"
+    }
+  },
+  "en": {
+    "meta": {
+      "title": "Log In | Daneshkadeh",
+      "description": "Log in to your Daneshkadeh account to access your courses, learning journey, and account features."
+    },
+    "accessibility": {
+      "skip": "Skip to main content"
+    },
+    "intro": {
+      "eyebrow": "Welcome to the Daneshkadeh Community",
+      "title": "Return to Your Learning Journey.",
+      "description": "Log in to your account to keep track of your courses, activities, and learning progress in one place.",
+      "benefitCourses": "Access your enrolled courses",
+      "benefitProgress": "Track your learning progress and journey",
+      "benefitCommunity": "Connect with instructors and the learning community"
+    },
+    "form": {
+      "backHome": "Back to Home",
+      "eyebrow": "Account Login",
+      "title": "Welcome to Daneshkadeh!",
+      "description": "Enter your account details to continue learning.",
+      "submit": "Log In",
+      "divider": "Not a member of Daneshkadeh yet?",
+      "noAccount": "Don't have an account?",
+      "register": "Sign up now",
+      "demoNotice": "This is a demo version; real authentication is not yet available."
+    },
+    "fields": {
+      "email": "Email Address",
+      "password": "Password",
+      "passwordPlaceholder": "Enter your password",
+      "remember": "Remember me",
+      "forgot": "Forgot password?"
+    }
+  }
+}

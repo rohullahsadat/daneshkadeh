@@ -1,0 +1,211 @@
+﻿
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+
+  <meta name="description"
+        data-i18n-content="meta.description"
+        content="از پیشخوان دانشکده مسیر یادگیری، دوره‌های ثبت‌نام‌شده و فعالیت‌های آموزشی خود را مدیریت کن.">
+
+  <meta name="theme-color" content="#102a43">
+  <meta name="color-scheme" content="light">
+
+  <meta property="og:site_name" content="دانشکده | Daneshkadeh">
+  <meta property="og:type" content="website">
+
+  <meta property="og:title"
+        data-i18n-content="meta.title"
+        content="پیشخوان یادگیری | دانشکده">
+
+  <meta property="og:description"
+        data-i18n-content="meta.description"
+        content="از پیشخوان دانشکده مسیر یادگیری، دوره‌های ثبت‌نام‌شده و فعالیت‌های آموزشی خود را مدیریت کن.">
+
+  <meta name="twitter:card" content="summary_large_image">
+
+  <title data-i18n="meta.title">پیشخوان یادگیری | دانشکده</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="assets/css/global.css">
+  <link rel="stylesheet" href="dashboard.css">
+
+  <link rel="manifest" href="manifest.webmanifest">
+
+  <script src="assets/js/course-data.js" defer></script>
+  <script src="assets/js/core/i18n.js" defer></script>
+  <script src="assets/js/core/app-config.js" defer></script>
+  <script src="assets/js/core/api-client.js" defer></script>
+  <script src="assets/js/core/storage.js" defer></script>
+  <script src="assets/js/core/course-service.js" defer></script>
+  <script src="assets/js/global.js" defer></script>
+
+  <link rel="stylesheet" href="assets/css/header.css">
+
+  <script src="assets/js/components.js" defer></script>
+  <script src="assets/js/header.js" defer></script>
+
+  <link rel="stylesheet" href="assets/css/footer.css">
+  <link rel="stylesheet" href="assets/css/dark-mode.css">
+</head>
+
+<body data-page="dashboard">
+
+  <a class="skip-link" href="#main" data-i18n="accessibility.skip">
+    رفتن به محتوای اصلی
+  </a>
+
+  <!-- Header -->
+  <div data-component="header"></div>
+
+  <!-- Main Content -->
+  <main id="main">
+
+    <section class="section container dashboard-section">
+
+      <!-- Welcome -->
+      <div class="dashboard-welcome">
+
+        <div>
+          <span class="eyebrow" data-i18n="welcome.eyebrow">
+            فضای یادگیری
+          </span>
+
+          <h1 data-i18n="welcome.title">
+            سلام، یادگیرنده عزیز 👋
+          </h1>
+
+          <p data-i18n="welcome.description">
+            به مسیرت ادامه بده؛ هر قدم کوچک، یک پیشرفت است.
+          </p>
+        </div>
+
+        <a class="btn btn-primary" href="courses.html" data-i18n="welcome.button">
+          یافتن دوره جدید
+        </a>
+
+      </div>
+
+      <!-- Statistics -->
+      <div class="dashboard-stats">
+
+        <article>
+          <span>📚</span>
+          <b>۳</b>
+          <small data-i18n="stats.myCourses">دوره‌های من</small>
+        </article>
+
+        <article>
+          <span>⏱️</span>
+          <b data-i18n="stats.learningTimeValue">۱۲ ساعت</b>
+          <small data-i18n="stats.learningTime">زمان یادگیری</small>
+        </article>
+
+        <article>
+          <span>🎯</span>
+          <b>۶۸٪</b>
+          <small data-i18n="stats.averageProgress">میانگین پیشرفت</small>
+        </article>
+
+        <article>
+          <span>🏅</span>
+          <b>۱</b>
+          <small data-i18n="stats.certificates">گواهی دریافت‌شده</small>
+        </article>
+
+      </div>
+
+      <!-- Dashboard Columns -->
+      <div class="dashboard-columns">
+
+        <!-- Continue Learning -->
+        <div class="content-card">
+
+          <div class="section-heading">
+            <h2 data-i18n="learning.title">ادامه یادگیری</h2>
+            <a href="courses.html" data-i18n="learning.allCourses">
+              همه دوره‌ها
+            </a>
+          </div>
+
+          <div class="learning-row">
+
+            <div class="learning-icon">🌐</div>
+
+            <div>
+              <b data-i18n="learning.webCourse">توسعه وب از صفر</b>
+
+              <small data-i18n="learning.webLesson">درس ۱۲ از ۳۲</small>
+
+              <div class="progress-line">
+                <i style="width: 68%"></i>
+              </div>
+            </div>
+
+            <strong>۶۸٪</strong>
+
+          </div>
+
+          <div class="learning-row">
+
+            <div class="learning-icon">🐍</div>
+
+            <div>
+              <b data-i18n="learning.pythonCourse">پایتون کاربردی</b>
+
+              <small data-i18n="learning.pythonLesson">درس ۵ از ۲۸</small>
+
+              <div class="progress-line">
+                <i style="width: 24%"></i>
+              </div>
+            </div>
+
+            <strong>۲۴٪</strong>
+
+          </div>
+
+        </div>
+
+        <!-- Quick Links -->
+        <div class="content-card">
+
+          <h2 data-i18n="shortcuts.title">میان‌برها</h2>
+
+          <a class="quick-link" href="courses.html" data-i18n="shortcuts.courses">
+            🔎 کاوش دوره‌ها
+          </a>
+
+          <a class="quick-link" href="instructor-profile.html" data-i18n="shortcuts.instructorProfile">
+            👤 پروفایل مدرس
+          </a>
+
+          <a class="quick-link" href="help.html" data-i18n="shortcuts.support">
+            ❔ راهنمایی و پشتیبانی
+          </a>
+
+          <a class="quick-link" href="become-instructor.html" data-i18n="shortcuts.becomeInstructor">
+            🎓 درخواست مدرس شدن
+          </a>
+
+        </div>
+
+      </div>
+
+      <p class="notice" data-i18n="notice">
+        این پیشخوان با داده‌های نمونه نمایش داده می‌شود و به حساب کاربری واقعی متصل نیست.
+      </p>
+
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <div data-component="footer"></div>
+
+</body>
+</html>

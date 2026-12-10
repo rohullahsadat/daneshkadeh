@@ -1,0 +1,137 @@
+﻿<link rel="stylesheet" href="css/all.css">
+      <link rel="stylesheet" href="https://unpkg.com/@fortawesome/fontawesome-free@6.5.1/css/all.min.css">
+      <footer class="site-footer">
+
+    <div class="footer-container">
+
+        <div class="footer-grid">
+
+            <!-- Brand -->
+            <div class="footer-about">
+                <a href="index.html" class="footer-brand">
+                    <span class="footer-brand-icon">
+                        <i class="fa-solid fa-graduation-cap"></i>
+                    </span>
+                    <span>دانشکده</span>
+                </a>
+
+                <p class="footer-description"
+                   data-i18n="footer.description">
+                    یادگیری هر چیزی، آموزش همه چیز و ساختن آینده‌ای بهتر.
+                </p>
+
+                <div class="footer-socials">
+                    <a href="#" class="social-btn" aria-label="Facebook">
+                        <i class="fa-brands fa-facebook-f"></i>
+                    </a>
+                    <a href="#" class="social-btn" aria-label="Instagram">
+                        <i class="fa-brands fa-instagram"></i>
+                    </a>
+                    <a href="#" class="social-btn" aria-label="LinkedIn">
+                        <i class="fa-brands fa-linkedin-in"></i>
+                    </a>
+                    <a href="#" class="social-btn" aria-label="YouTube">
+                        <i class="fa-brands fa-youtube"></i>
+                    </a>
+                    <a href="#" class="social-btn" aria-label="Telegram">
+                        <i class="fa-brands fa-telegram"></i>
+                    </a>
+                    <a href="#" class="social-btn" aria-label="WhatsApp">
+                        <i class="fa-brands fa-whatsapp"></i>
+                    </a>
+                </div>
+            </div>
+
+            <!-- Learning -->
+            <div class="footer-column">
+                <h3 data-i18n="footer.learning">یادگیری</h3>
+                <ul>
+                    <li><a href="courses.html" data-i18n="footer.allCourses">تمام دوره‌ها</a></li>
+                    <li><a href="categories.html" data-i18n="footer.categories">دسته‌بندی‌ها</a></li>
+                    <li><a href="instructors.html" data-i18n="footer.instructors">مدرسان</a></li>
+                    <li><a href="certificates.html" data-i18n="footer.certificates">گواهینامه‌ها</a></li>
+                </ul>
+            </div>
+
+            <!-- Teaching -->
+            <div class="footer-column">
+                <h3 data-i18n="footer.teaching">همکاری با ما</h3>
+                <ul>
+                    <li><a href="become-instructor.html" data-i18n="footer.becomeInstructor">مدرس شوید</a></li>
+                    <li><a href="partnership.html" data-i18n="footer.partnership">همکاری سازمانی</a></li>
+                    <li><a href="about.html" data-i18n="footer.about">درباره ما</a></li>
+                    <li><a href="careers.html" data-i18n="footer.careers">فرصت‌های شغلی</a></li>
+                </ul>
+            </div>
+
+            <!-- Support -->
+            <div class="footer-column">
+                <h3 data-i18n="footer.support">پشتیبانی</h3>
+                <ul>
+                    <li><a href="help.html" data-i18n="footer.help">مرکز راهنما</a></li>
+                    <li><a href="contact.html" data-i18n="footer.contact">تماس با ما</a></li>
+                    <li><a href="faq.html" data-i18n="footer.faq">سؤالات متداول</a></li>
+                    <li><a href="privacy.html" data-i18n="footer.privacy">حریم خصوصی</a></li>
+                    <li><a href="terms.html" data-i18n="footer.terms">شرایط استفاده</a></li>
+                </ul>
+            </div>
+
+        </div>
+
+        <!-- Newsletter -->
+        <div class="footer-newsletter">
+            <div>
+                <h3 data-i18n="footer.newsletterTitle">
+                    همیشه یک قدم جلوتر باشید
+                </h3>
+                <p data-i18n="footer.newsletterText">
+                    از دوره‌های جدید و فرصت‌های یادگیری باخبر شوید.
+                </p>
+            </div>
+
+            <form class="footer-newsletter-form"
+                  action="#"
+                  onsubmit="return false;">
+                <input type="email"
+                       placeholder="ایمیل شما"
+                       aria-label="Email">
+                <button type="submit" data-i18n="footer.subscribe">
+                    عضویت
+                    <i class="fa-solid fa-arrow-left"></i>
+                </button>
+            </form>
+        </div>
+
+        <!-- Bottom -->
+        <div class="footer-bottom">
+            <p>
+                © <span id="footer-year"></span>
+                <span data-i18n="footer.copyright">
+                    دانشکده. تمامی حقوق محفوظ است.
+                </span>
+            </p>
+
+            <div class="footer-bottom-links">
+                <a href="privacy.html" data-i18n="footer.privacy">حریم خصوصی</a>
+                <a href="terms.html" data-i18n="footer.terms">شرایط استفاده</a>
+            </div>
+
+            <div class="footer-language">
+                <i class="fa-solid fa-globe"></i>
+                <select id="footer-language" aria-label="Select language">
+                    <option value="fa">دری</option>
+                    <option value="ps">پښتو</option>
+                    <option value="en">English</option>
+                </select>
+            </div>
+        </div>
+
+    </div>
+</footer>
+
+<script>
+    (() => {
+        const year = document.getElementById('footer-year');
+        if (year) year.textContent = new Date().getFullYear();
+    })();
+</script>

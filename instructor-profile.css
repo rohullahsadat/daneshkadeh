@@ -1,0 +1,1051 @@
+
+/* =========================================================
+   DANESHKadeh — Instructor Profile
+   Responsive / No Horizontal Overflow
+   ========================================================= */
+
+/* ---------- Global overflow protection ---------- */
+
+html {
+  width: 100%;
+  max-width: 100%;
+  overflow-x: clip;
+  overscroll-behavior-x: none;
+}
+
+body[data-page="instructor-profile"] {
+  --ip-primary: #0877b9;
+  --ip-primary-dark: #075985;
+  --ip-navy: #102a43;
+  --ip-teal: #12b8a6;
+  --ip-text: #243b53;
+  --ip-muted: #718096;
+  --ip-bg: #f4f8fc;
+  --ip-white: #ffffff;
+  --ip-border: #e5edf5;
+  --ip-shadow: 0 16px 45px rgba(16, 42, 67, 0.08);
+  --ip-shadow-hover: 0 22px 45px rgba(16, 42, 67, 0.13);
+
+  width: 100%;
+  max-width: 100%;
+  min-width: 0;
+  margin: 0;
+  overflow-x: clip;
+  overscroll-behavior-x: none;
+  background: var(--ip-bg);
+  color: var(--ip-text);
+  font-family: "Vazirmatn", sans-serif;
+  line-height: 1.8;
+}
+
+body[data-page="instructor-profile"] *,
+body[data-page="instructor-profile"] *::before,
+body[data-page="instructor-profile"] *::after {
+  box-sizing: border-box;
+  min-width: 0;
+}
+
+body[data-page="instructor-profile"] img {
+  display: block;
+  max-width: 100%;
+}
+
+body[data-page="instructor-profile"] a {
+  color: inherit;
+  text-decoration: none;
+}
+
+body[data-page="instructor-profile"] button,
+body[data-page="instructor-profile"] select {
+  max-width: 100%;
+  font: inherit;
+}
+
+body[data-page="instructor-profile"] .container {
+  width: calc(100% - 40px);
+  max-width: 1160px;
+  min-width: 0;
+  margin-inline: auto;
+}
+
+/* ---------- Header ---------- */
+
+body[data-page="instructor-profile"] .site-header {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  width: 100%;
+  max-width: 100%;
+  background: rgba(255, 255, 255, 0.96);
+  border-bottom: 1px solid var(--ip-border);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+}
+
+body[data-page="instructor-profile"] .header-inner {
+  position: relative;
+  min-height: 76px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 18px;
+}
+
+body[data-page="instructor-profile"] .brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  flex-shrink: 0;
+  color: var(--ip-navy);
+  font-size: 18px;
+  font-weight: 900;
+  line-height: 1.4;
+}
+
+body[data-page="instructor-profile"] .brand-mark {
+  width: 42px;
+  height: 42px;
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+  border-radius: 13px;
+  color: #fff;
+  background: linear-gradient(135deg, #0877b9, #12b8a6);
+  font-size: 21px;
+  font-weight: 900;
+}
+
+body[data-page="instructor-profile"] .brand small {
+  display: block;
+  margin-top: 2px;
+  color: var(--ip-muted);
+  font-size: 10px;
+  font-weight: 500;
+}
+
+body[data-page="instructor-profile"] .main-nav {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 22px;
+}
+
+body[data-page="instructor-profile"] .main-nav a {
+  position: relative;
+  padding: 9px 0;
+  color: #526579;
+  font-size: 12px;
+  font-weight: 700;
+  white-space: nowrap;
+  transition: color 0.2s ease;
+}
+
+body[data-page="instructor-profile"] .main-nav a:hover {
+  color: var(--ip-primary);
+}
+
+body[data-page="instructor-profile"] .main-nav a::after {
+  position: absolute;
+  right: 0;
+  bottom: 1px;
+  width: 0;
+  height: 2px;
+  content: "";
+  background: var(--ip-primary);
+  transition: width 0.2s ease;
+}
+
+body[data-page="instructor-profile"] .main-nav a:hover::after {
+  width: 100%;
+}
+
+body[data-page="instructor-profile"] .nav-actions {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  flex-shrink: 0;
+  gap: 12px;
+}
+
+body[data-page="instructor-profile"] .login-link {
+  color: var(--ip-navy);
+  font-size: 12px;
+  font-weight: 800;
+  white-space: nowrap;
+}
+
+body[data-page="instructor-profile"] .login-link:hover {
+  color: var(--ip-primary);
+}
+
+body[data-page="instructor-profile"] .btn {
+  min-height: 44px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0 20px;
+  border: 0;
+  border-radius: 11px;
+  cursor: pointer;
+  font-size: 12px;
+  font-weight: 800;
+  text-align: center;
+  transition:
+    transform 0.2s ease,
+    box-shadow 0.2s ease,
+    background 0.2s ease;
+}
+
+body[data-page="instructor-profile"] .btn-primary {
+  color: #fff;
+  background: linear-gradient(135deg, #0877b9, #0795c5);
+  box-shadow: 0 7px 18px rgba(8, 119, 185, 0.2);
+}
+
+body[data-page="instructor-profile"] .btn-primary:hover {
+  transform: translateY(-2px);
+  background: linear-gradient(135deg, #075985, #0877b9);
+  box-shadow: 0 10px 22px rgba(8, 119, 185, 0.25);
+}
+
+body[data-page="instructor-profile"] .btn-sm {
+  min-height: 38px;
+  padding-inline: 15px;
+  font-size: 11px;
+}
+
+body[data-page="instructor-profile"] .mobile-toggle {
+  display: none;
+  width: 42px;
+  height: 42px;
+  flex-shrink: 0;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid var(--ip-border);
+  border-radius: 10px;
+  color: var(--ip-navy);
+  background: #fff;
+  cursor: pointer;
+  font-size: 21px;
+}
+
+/* Language selector */
+
+body[data-page="instructor-profile"] .header-language-control {
+  display: inline-flex;
+  align-items: center;
+  max-width: 100%;
+}
+
+body[data-page="instructor-profile"] #header-language,
+body[data-page="instructor-profile"] .header-language-control select {
+  width: auto;
+  max-width: 100px;
+  min-height: 35px;
+  padding: 0 8px;
+  border: 1px solid var(--ip-border);
+  border-radius: 8px;
+  color: var(--ip-navy);
+  background: #fff;
+  font-size: 11px;
+}
+
+/* ---------- Profile section ---------- */
+
+body[data-page="instructor-profile"] .profile-section {
+  width: 100%;
+  max-width: 100%;
+  padding-block: 55px 85px;
+}
+
+body[data-page="instructor-profile"] .profile-card {
+  position: relative;
+  width: 100%;
+  max-width: 100%;
+  display: grid;
+  grid-template-columns: 200px minmax(0, 1fr);
+  align-items: center;
+  gap: 35px;
+  padding: 38px;
+  overflow: hidden;
+  border: 1px solid var(--ip-border);
+  border-radius: 25px;
+  background: #fff;
+  box-shadow: var(--ip-shadow);
+}
+
+body[data-page="instructor-profile"] .profile-card::before {
+  position: absolute;
+  top: -130px;
+  left: -100px;
+  width: 280px;
+  height: 280px;
+  content: "";
+  border-radius: 50%;
+  background: radial-gradient(
+    circle,
+    rgba(18, 184, 166, 0.12),
+    transparent 70%
+  );
+  pointer-events: none;
+}
+
+body[data-page="instructor-profile"] .profile-avatar-wrap {
+  position: relative;
+  width: 190px;
+  max-width: 100%;
+  aspect-ratio: 1;
+  margin-inline: auto;
+}
+
+body[data-page="instructor-profile"] .profile-avatar {
+  width: 100%;
+  height: 100%;
+  border: 6px solid #fff;
+  border-radius: 50%;
+  object-fit: cover;
+  box-shadow: 0 12px 30px rgba(16, 42, 67, 0.15);
+}
+
+body[data-page="instructor-profile"] .profile-online-indicator {
+  position: absolute;
+  right: 12px;
+  bottom: 12px;
+  width: 19px;
+  height: 19px;
+  border: 4px solid #fff;
+  border-radius: 50%;
+  background: #16b978;
+}
+
+body[data-page="instructor-profile"] .profile-content {
+  position: relative;
+  z-index: 1;
+  width: 100%;
+}
+
+body[data-page="instructor-profile"] .profile-labels {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 9px;
+  margin-bottom: 12px;
+}
+
+body[data-page="instructor-profile"] .pill {
+  display: inline-flex;
+  align-items: center;
+  max-width: 100%;
+  min-height: 28px;
+  padding: 4px 11px;
+  border-radius: 30px;
+  color: var(--ip-primary);
+  background: #edf7fd;
+  font-size: 10px;
+  font-weight: 800;
+}
+
+body[data-page="instructor-profile"] .profile-specialty {
+  color: var(--ip-muted);
+  font-size: 11px;
+}
+
+body[data-page="instructor-profile"] .profile-content h1 {
+  margin: 0 0 6px;
+  color: var(--ip-navy);
+  font-size: clamp(24px, 3vw, 35px);
+  font-weight: 900;
+  line-height: 1.6;
+  overflow-wrap: anywhere;
+}
+
+body[data-page="instructor-profile"] .profile-subtitle {
+  margin: 0;
+  color: #61758a;
+  font-size: 14px;
+}
+
+body[data-page="instructor-profile"] .detail-stats {
+  width: 100%;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  margin-block: 22px;
+}
+
+body[data-page="instructor-profile"] .detail-stat {
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 3px;
+  padding-inline: 17px;
+  border-left: 1px solid var(--ip-border);
+}
+
+body[data-page="instructor-profile"] .detail-stat:first-child {
+  padding-right: 0;
+}
+
+body[data-page="instructor-profile"] .detail-stat:last-child {
+  border-left: 0;
+}
+
+body[data-page="instructor-profile"] .detail-stat strong {
+  color: var(--ip-navy);
+  font-size: 20px;
+  font-weight: 900;
+}
+
+body[data-page="instructor-profile"] .detail-stat span {
+  color: var(--ip-muted);
+  font-size: 10px;
+  line-height: 1.8;
+}
+
+body[data-page="instructor-profile"] .profile-description {
+  max-width: 100%;
+  margin: 0;
+  color: #61758a;
+  font-size: 12px;
+  line-height: 2.2;
+  overflow-wrap: anywhere;
+}
+
+body[data-page="instructor-profile"] .profile-actions {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 18px;
+  margin-top: 22px;
+}
+
+body[data-page="instructor-profile"] .profile-secondary-link {
+  color: var(--ip-primary);
+  font-size: 12px;
+  font-weight: 800;
+}
+
+/* ---------- Courses heading ---------- */
+
+body[data-page="instructor-profile"] .instructor-courses {
+  width: 100%;
+  max-width: 100%;
+  margin-top: 70px;
+}
+
+body[data-page="instructor-profile"] .section-heading {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 20px;
+  margin-bottom: 27px;
+}
+
+body[data-page="instructor-profile"] .section-eyebrow {
+  display: inline-block;
+  margin-bottom: 7px;
+  color: var(--ip-primary);
+  font-size: 11px;
+  font-weight: 800;
+}
+
+body[data-page="instructor-profile"] .section-title {
+  margin: 0;
+  color: var(--ip-navy);
+  font-size: clamp(21px, 2.5vw, 28px);
+  font-weight: 900;
+  line-height: 1.6;
+}
+
+body[data-page="instructor-profile"] .section-heading p {
+  margin: 5px 0 0;
+  color: var(--ip-muted);
+  font-size: 12px;
+}
+
+body[data-page="instructor-profile"] .view-all-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  flex-shrink: 0;
+  color: var(--ip-primary);
+  font-size: 11px;
+  font-weight: 800;
+}
+
+/* ---------- Course cards ---------- */
+
+body[data-page="instructor-profile"] .course-grid {
+  width: 100%;
+  max-width: 100%;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 22px;
+}
+
+body[data-page="instructor-profile"] .course-card {
+  width: 100%;
+  max-width: 100%;
+  min-width: 0;
+  overflow: hidden;
+  border: 1px solid var(--ip-border);
+  border-radius: 18px;
+  background: #fff;
+  box-shadow: 0 6px 22px rgba(16, 42, 67, 0.045);
+  transition:
+    transform 0.25s ease,
+    box-shadow 0.25s ease;
+}
+
+body[data-page="instructor-profile"] .course-card:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--ip-shadow-hover);
+}
+
+body[data-page="instructor-profile"] .course-art {
+  position: relative;
+  width: 100%;
+  height: 185px;
+  overflow: hidden;
+  background: #e8f1f8;
+}
+
+body[data-page="instructor-profile"] .course-art img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.4s ease;
+}
+
+body[data-page="instructor-profile"] .course-card:hover .course-art img {
+  transform: scale(1.04);
+}
+
+body[data-page="instructor-profile"] .course-brand,
+body[data-page="instructor-profile"] .course-level {
+  position: absolute;
+  z-index: 2;
+  top: 12px;
+  max-width: calc(100% - 24px);
+  padding: 5px 9px;
+  border-radius: 7px;
+  font-size: 9px;
+  font-weight: 800;
+}
+
+body[data-page="instructor-profile"] .course-brand {
+  right: 12px;
+  color: #fff;
+  background: rgba(16, 42, 67, 0.85);
+}
+
+body[data-page="instructor-profile"] .course-level {
+  left: 12px;
+  color: var(--ip-navy);
+  background: rgba(255, 255, 255, 0.94);
+}
+
+body[data-page="instructor-profile"] .course-body {
+  width: 100%;
+  padding: 17px;
+}
+
+body[data-page="instructor-profile"] .course-meta {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 7px;
+  margin-bottom: 10px;
+  color: var(--ip-muted);
+  font-size: 10px;
+}
+
+body[data-page="instructor-profile"] .course-meta span:first-child {
+  color: #d89a19;
+  font-weight: 800;
+}
+
+body[data-page="instructor-profile"] .course-body h3 {
+  min-height: 50px;
+  margin: 0 0 8px;
+  color: var(--ip-navy);
+  font-size: 14px;
+  font-weight: 900;
+  line-height: 1.9;
+  overflow-wrap: anywhere;
+}
+
+body[data-page="instructor-profile"] .course-body h3 a:hover {
+  color: var(--ip-primary);
+}
+
+body[data-page="instructor-profile"] .course-body .muted {
+  margin: 0;
+  color: var(--ip-muted);
+  font-size: 10px;
+}
+
+body[data-page="instructor-profile"] .course-bottom {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 15px;
+  padding-top: 13px;
+  border-top: 1px solid var(--ip-border);
+}
+
+body[data-page="instructor-profile"] .course-bottom strong {
+  color: var(--ip-primary-dark);
+  font-size: 13px;
+  font-weight: 900;
+}
+
+body[data-page="instructor-profile"] .course-bottom span {
+  color: var(--ip-muted);
+  font-size: 9px;
+}
+
+/* ---------- Footer ---------- */
+
+body[data-page="instructor-profile"] .site-footer {
+  width: 100%;
+  max-width: 100%;
+  padding-top: 60px;
+  overflow: hidden;
+  color: rgba(255, 255, 255, 0.76);
+  background: linear-gradient(135deg, #102a43, #0b2035);
+}
+
+body[data-page="instructor-profile"] .footer-grid {
+  width: 100%;
+  display: grid;
+  grid-template-columns: 1.5fr 1fr 1fr 1fr;
+  gap: 30px;
+  padding-bottom: 40px;
+}
+
+body[data-page="instructor-profile"] .brand-light {
+  color: #fff;
+}
+
+body[data-page="instructor-profile"] .brand-light small {
+  color: rgba(255, 255, 255, 0.6);
+}
+
+body[data-page="instructor-profile"] .footer-about p {
+  max-width: 300px;
+  margin: 16px 0 0;
+  color: rgba(255, 255, 255, 0.65);
+  font-size: 11px;
+  line-height: 2.2;
+}
+
+body[data-page="instructor-profile"] .footer-column {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 12px;
+}
+
+body[data-page="instructor-profile"] .footer-column h4 {
+  margin: 3px 0 7px;
+  color: #fff;
+  font-size: 13px;
+  font-weight: 800;
+}
+
+body[data-page="instructor-profile"] .footer-column a {
+  max-width: 100%;
+  color: rgba(255, 255, 255, 0.65);
+  font-size: 11px;
+  overflow-wrap: anywhere;
+}
+
+body[data-page="instructor-profile"] .footer-column a:hover {
+  color: #5dd8d0;
+}
+
+body[data-page="instructor-profile"] .footer-bottom {
+  min-height: 72px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 14px;
+  border-top: 1px solid rgba(255, 255, 255, 0.13);
+  color: rgba(255, 255, 255, 0.58);
+  font-size: 10px;
+}
+
+body[data-page="instructor-profile"] .footer-bottom-links {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+
+body[data-page="instructor-profile"] .footer-bottom-links a {
+  color: rgba(255, 255, 255, 0.7);
+}
+
+body[data-page="instructor-profile"] #footer-language {
+  width: auto;
+  max-width: 100px;
+  min-height: 33px;
+  padding: 0 8px;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: 7px;
+  color: #fff;
+  background: rgba(255, 255, 255, 0.08);
+  font-size: 10px;
+}
+
+body[data-page="instructor-profile"] #footer-language option {
+  color: var(--ip-navy);
+  background: #fff;
+}
+
+/* ---------- Medium screens ---------- */
+
+@media (max-width: 1050px) {
+  body[data-page="instructor-profile"] .main-nav {
+    gap: 13px;
+  }
+
+  body[data-page="instructor-profile"] .header-inner {
+    gap: 12px;
+  }
+
+  body[data-page="instructor-profile"] .course-grid {
+    gap: 17px;
+  }
+
+  body[data-page="instructor-profile"] .footer-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  body[data-page="instructor-profile"] .footer-about {
+    grid-column: 1 / -1;
+  }
+}
+
+/* ---------- Tablet and mobile navigation ---------- */
+
+@media (max-width: 850px) {
+  body[data-page="instructor-profile"] .header-inner {
+    min-height: 70px;
+    justify-content: space-between;
+  }
+
+  body[data-page="instructor-profile"] .mobile-toggle {
+    display: inline-flex;
+    order: 3;
+  }
+
+  body[data-page="instructor-profile"] .nav-actions {
+    margin-inline-start: auto;
+  }
+
+  body[data-page="instructor-profile"] .main-nav {
+    position: absolute;
+    top: 100%;
+    right: 0;
+    left: 0;
+    width: 100%;
+    max-width: 100%;
+    display: none;
+    align-items: stretch;
+    flex-direction: column;
+    gap: 0;
+    padding: 10px 20px 16px;
+    overflow: hidden;
+    border-bottom: 1px solid var(--ip-border);
+    background: #fff;
+    box-shadow: 0 15px 25px rgba(16, 42, 67, 0.09);
+  }
+
+  body[data-page="instructor-profile"] .main-nav.active {
+    display: flex;
+  }
+
+  body[data-page="instructor-profile"] .main-nav a {
+    width: 100%;
+    padding: 12px 4px;
+    border-bottom: 1px solid #f0f3f7;
+    white-space: normal;
+  }
+
+  body[data-page="instructor-profile"] .main-nav a:last-child {
+    border-bottom: 0;
+  }
+
+  body[data-page="instructor-profile"] .main-nav a::after {
+    display: none;
+  }
+
+  body[data-page="instructor-profile"] .profile-card {
+    grid-template-columns: 165px minmax(0, 1fr);
+    gap: 23px;
+    padding: 28px;
+  }
+
+  body[data-page="instructor-profile"] .profile-avatar-wrap {
+    width: 155px;
+  }
+
+  body[data-page="instructor-profile"] .course-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+/* ---------- Mobile ---------- */
+
+@media (max-width: 600px) {
+  body[data-page="instructor-profile"] .container {
+    width: calc(100% - 30px);
+  }
+
+  body[data-page="instructor-profile"] .profile-section {
+    padding-block: 28px 55px;
+  }
+
+  body[data-page="instructor-profile"] .profile-card {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 20px;
+    padding: 24px 18px;
+    border-radius: 20px;
+    text-align: center;
+  }
+
+  body[data-page="instructor-profile"] .profile-avatar-wrap {
+    width: 130px;
+  }
+
+  body[data-page="instructor-profile"] .profile-labels {
+    justify-content: center;
+  }
+
+  body[data-page="instructor-profile"] .profile-content h1 {
+    font-size: 25px;
+  }
+
+  body[data-page="instructor-profile"] .profile-subtitle {
+    font-size: 12px;
+  }
+
+  body[data-page="instructor-profile"] .detail-stats {
+    gap: 0;
+  }
+
+  body[data-page="instructor-profile"] .detail-stat {
+    align-items: center;
+    padding-inline: 5px;
+  }
+
+  body[data-page="instructor-profile"] .detail-stat strong {
+    font-size: 17px;
+  }
+
+  body[data-page="instructor-profile"] .detail-stat span {
+    font-size: 9px;
+    text-align: center;
+  }
+
+  body[data-page="instructor-profile"] .profile-description {
+    font-size: 11px;
+  }
+
+  body[data-page="instructor-profile"] .profile-actions {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 12px;
+  }
+
+  body[data-page="instructor-profile"] .profile-actions .btn {
+    width: 100%;
+  }
+
+  body[data-page="instructor-profile"] .instructor-courses {
+    margin-top: 48px;
+  }
+
+  body[data-page="instructor-profile"] .section-heading {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  body[data-page="instructor-profile"] .course-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+  }
+
+  body[data-page="instructor-profile"] .course-art {
+    height: 135px;
+  }
+
+  body[data-page="instructor-profile"] .course-body {
+    padding: 12px;
+  }
+
+  body[data-page="instructor-profile"] .course-body h3 {
+    min-height: 0;
+    font-size: 12px;
+  }
+
+  body[data-page="instructor-profile"] .course-meta {
+    font-size: 9px;
+  }
+
+  body[data-page="instructor-profile"] .course-bottom {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 5px;
+  }
+
+  body[data-page="instructor-profile"] .footer-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 25px 16px;
+  }
+
+  body[data-page="instructor-profile"] .footer-bottom {
+    align-items: flex-start;
+    flex-direction: column;
+    padding-block: 18px;
+  }
+
+  body[data-page="instructor-profile"] .footer-bottom-links {
+    justify-content: flex-start;
+  }
+}
+
+/* ---------- Very small mobile ---------- */
+
+@media (max-width: 380px) {
+  body[data-page="instructor-profile"] .container {
+    width: calc(100% - 24px);
+  }
+
+  body[data-page="instructor-profile"] .brand {
+    gap: 7px;
+    font-size: 15px;
+  }
+
+  body[data-page="instructor-profile"] .brand-mark {
+    width: 35px;
+    height: 35px;
+    font-size: 18px;
+  }
+
+  body[data-page="instructor-profile"] .brand small {
+    font-size: 8px;
+  }
+
+  body[data-page="instructor-profile"] .nav-actions {
+    gap: 8px;
+  }
+
+  body[data-page="instructor-profile"] .nav-actions .btn {
+    display: none;
+  }
+
+  body[data-page="instructor-profile"] .nav-actions .login-link {
+    font-size: 10px;
+  }
+
+  body[data-page="instructor-profile"] .mobile-toggle {
+    width: 37px;
+    height: 37px;
+  }
+
+  body[data-page="instructor-profile"] .profile-card {
+    padding-inline: 14px;
+  }
+
+  body[data-page="instructor-profile"] .course-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  body[data-page="instructor-profile"] .course-art {
+    height: 190px;
+  }
+
+  body[data-page="instructor-profile"] .course-bottom {
+    align-items: center;
+    flex-direction: row;
+  }
+
+  body[data-page="instructor-profile"] .footer-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  body[data-page="instructor-profile"] .footer-about {
+    grid-column: auto;
+  }
+}
+
+/* ---------- LTR ---------- */
+
+html[dir="ltr"] body[data-page="instructor-profile"] .detail-stat {
+  border-left: 0;
+  border-right: 1px solid var(--ip-border);
+}
+
+html[dir="ltr"] body[data-page="instructor-profile"] .detail-stat:first-child {
+  padding-left: 0;
+  padding-right: 5px;
+  border-right: 0;
+}
+
+html[dir="ltr"] body[data-page="instructor-profile"] .detail-stat:last-child {
+  border-right: 0;
+}
+
+html[dir="ltr"] body[data-page="instructor-profile"] .profile-online-indicator {
+  right: auto;
+  left: 12px;
+}
+
+html[dir="ltr"] body[data-page="instructor-profile"] .course-brand {
+  right: auto;
+  left: 12px;
+}
+
+html[dir="ltr"] body[data-page="instructor-profile"] .course-level {
+  right: 12px;
+  left: auto;
+}
+
+html[dir="ltr"] body[data-page="instructor-profile"] .main-nav {
+  direction: ltr;
+}
+
+@media (max-width: 850px) {
+  html[dir="ltr"] body[data-page="instructor-profile"] .main-nav {
+    right: 0;
+    left: 0;
+  }
+}
+
+/* ---------- Accessibility ---------- */
+
+body[data-page="instructor-profile"] a:focus-visible,
+body[data-page="instructor-profile"] button:focus-visible,
+body[data-page="instructor-profile"] select:focus-visible {
+  outline: 3px solid rgba(8, 119, 185, 0.35);
+  outline-offset: 3px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  body[data-page="instructor-profile"] *,
+  body[data-page="instructor-profile"] *::before,
+  body[data-page="instructor-profile"] *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

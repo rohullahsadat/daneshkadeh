@@ -1,0 +1,1 @@
+document.addEventListener("DOMContentLoaded",()=>{const i=document.querySelector(".help-search");i?.addEventListener("input",()=>{let q=i.value.trim().toLowerCase();document.querySelectorAll(".faq-list details").forEach(d=>d.hidden=!d.textContent.toLowerCase().includes(q))})});

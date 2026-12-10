@@ -1,0 +1,12 @@
+{
+  "name": "دانشکده | Daneshkadeh",
+  "short_name": "دانشکده",
+  "description": "بازار جامع یادگیری، آموزش و رشد مهارت‌ها",
+  "lang": "fa-AF",
+  "dir": "rtl",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#0077B6"
+}

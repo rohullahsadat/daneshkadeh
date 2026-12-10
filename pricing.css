@@ -1,0 +1,1315 @@
+
+/* =========================================================
+   DANESHKADEH — PRICING PAGE
+   Fluid responsive | FA / PS / EN
+========================================================= */
+
+body[data-page="pricing"] {
+  --navy: #102a43;
+  --navy-dark: #0a1e32;
+  --blue: #1677d2;
+  --blue-dark: #0e63b5;
+  --cyan: #36c5e8;
+  --text: #243b53;
+  --muted: #8293a5;
+  --border: #e4ebf2;
+  --surface: #ffffff;
+  --background: #f5f8fc;
+
+  width: 100%;
+  max-width: 100%;
+  min-width: 0;
+  min-height: 100vh;
+  overflow-x: clip;
+  overscroll-behavior-x: none;
+  background: var(--background);
+  color: var(--text);
+  font-family: "Vazirmatn", sans-serif;
+}
+
+body[data-page="pricing"] *,
+body[data-page="pricing"] *::before,
+body[data-page="pricing"] *::after {
+  box-sizing: border-box;
+}
+
+body[data-page="pricing"] img,
+body[data-page="pricing"] svg {
+  max-width: 100%;
+}
+
+body[data-page="pricing"] a {
+  text-decoration: none;
+}
+
+body[data-page="pricing"] button,
+body[data-page="pricing"] input,
+body[data-page="pricing"] select {
+  max-width: 100%;
+  font: inherit;
+}
+
+body[data-page="pricing"] .container {
+  width: min(100% - 48px, 1240px);
+  margin-inline: auto;
+  min-width: 0;
+}
+
+/* =========================================================
+   HEADER
+========================================================= */
+
+body[data-page="pricing"] .site-header {
+  position: relative;
+  z-index: 20;
+  width: 100%;
+  background: rgba(255, 255, 255, 0.97);
+  border-bottom: 1px solid rgba(16, 42, 67, 0.07);
+  box-shadow: 0 3px 18px rgba(16, 42, 67, 0.035);
+}
+
+body[data-page="pricing"] .header-inner {
+  min-height: 76px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: clamp(10px, 2vw, 25px);
+}
+
+body[data-page="pricing"] .brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  flex: 0 0 auto;
+  color: var(--navy);
+  font-size: clamp(15px, 1.4vw, 19px);
+  font-weight: 900;
+  line-height: 1.4;
+}
+
+body[data-page="pricing"] .brand > span:last-child {
+  display: flex;
+  flex-direction: column;
+}
+
+body[data-page="pricing"] .brand small {
+  margin-top: 2px;
+  color: #8192a5;
+  font-size: clamp(8px, 0.75vw, 10px);
+  font-weight: 500;
+}
+
+body[data-page="pricing"] .brand-mark {
+  width: clamp(36px, 3.5vw, 43px);
+  aspect-ratio: 1;
+  display: grid;
+  place-items: center;
+  border-radius: 13px;
+  background: linear-gradient(145deg, #1677d2, #0d4f91);
+  color: #fff;
+  font-size: clamp(20px, 2vw, 24px);
+  font-weight: 900;
+  box-shadow: 0 5px 13px rgba(22, 119, 210, 0.2);
+}
+
+body[data-page="pricing"] .main-nav {
+  min-width: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: clamp(12px, 2vw, 26px);
+}
+
+body[data-page="pricing"] .main-nav a {
+  color: #52677b;
+  font-size: clamp(11px, 1vw, 13px);
+  font-weight: 600;
+  white-space: nowrap;
+  transition: color 0.2s ease;
+}
+
+body[data-page="pricing"] .main-nav a:hover,
+body[data-page="pricing"] .main-nav a[aria-current="page"] {
+  color: var(--blue);
+}
+
+body[data-page="pricing"] .nav-actions {
+  display: flex;
+  align-items: center;
+  gap: clamp(7px, 1vw, 12px);
+  flex: 0 0 auto;
+}
+
+body[data-page="pricing"] .login-link {
+  color: var(--blue);
+  font-size: 13px;
+  font-weight: 800;
+  white-space: nowrap;
+}
+
+body[data-page="pricing"] .btn {
+  min-height: 44px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  padding: 10px 19px;
+  border: 1px solid transparent;
+  border-radius: 11px;
+  cursor: pointer;
+  font-size: 13px;
+  font-weight: 800;
+  text-align: center;
+  transition:
+    background 0.2s ease,
+    border-color 0.2s ease,
+    color 0.2s ease,
+    transform 0.2s ease,
+    box-shadow 0.2s ease;
+}
+
+body[data-page="pricing"] .btn-primary {
+  background: linear-gradient(135deg, #1677d2, #0e63b5);
+  color: #fff;
+  box-shadow: 0 5px 13px rgba(22, 119, 210, 0.17);
+}
+
+body[data-page="pricing"] .btn-primary:hover {
+  background: linear-gradient(135deg, #0e68bd, #0b559e);
+  box-shadow: 0 8px 18px rgba(22, 119, 210, 0.23);
+  transform: translateY(-2px);
+}
+
+body[data-page="pricing"] .btn-sm {
+  min-height: 38px;
+  padding: 8px 14px;
+  border-radius: 9px;
+  font-size: 11px;
+}
+
+body[data-page="pricing"] .mobile-toggle {
+  display: none;
+}
+
+body[data-page="pricing"] .header-language-control,
+body[data-page="pricing"] #header-language {
+  max-width: 110px;
+  min-height: 37px;
+  padding: 5px 9px;
+  border: 1px solid var(--border);
+  border-radius: 9px;
+  background: #fff;
+  color: var(--text);
+  font-size: 12px;
+}
+
+/* =========================================================
+   HERO
+========================================================= */
+
+body[data-page="pricing"] .pricing-hero {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  padding-block: clamp(55px, 8vw, 100px);
+  background:
+    radial-gradient(
+      circle at 10% 20%,
+      rgba(54, 197, 232, 0.15),
+      transparent 30%
+    ),
+    radial-gradient(
+      circle at 90% 85%,
+      rgba(22, 119, 210, 0.16),
+      transparent 35%
+    ),
+    linear-gradient(135deg, #102a43, #123d61 65%, #0c2b49);
+  color: #fff;
+}
+
+body[data-page="pricing"] .pricing-hero::before {
+  position: absolute;
+  z-index: -1;
+  inset: 0;
+  content: "";
+  opacity: 0.14;
+  background-image:
+    linear-gradient(rgba(255, 255, 255, 0.08) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255, 255, 255, 0.08) 1px, transparent 1px);
+  background-size: 48px 48px;
+  mask-image: linear-gradient(to left, black, transparent 85%);
+}
+
+body[data-page="pricing"] .pricing-hero-inner {
+  display: grid;
+  grid-template-columns: minmax(0, 1.2fr) minmax(250px, 0.8fr);
+  align-items: center;
+  gap: clamp(25px, 6vw, 80px);
+}
+
+body[data-page="pricing"] .pricing-hero-content {
+  min-width: 0;
+  max-width: 720px;
+}
+
+body[data-page="pricing"] .eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  margin-bottom: 18px;
+  padding: 8px 13px;
+  border: 1px solid rgba(125, 226, 245, 0.25);
+  border-radius: 30px;
+  background: rgba(54, 197, 232, 0.1);
+  color: #8ce5f6;
+  font-size: 11px;
+  font-weight: 800;
+}
+
+body[data-page="pricing"] .eyebrow::before {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  content: "";
+  background: #65d8ef;
+  box-shadow: 0 0 12px rgba(101, 216, 239, 0.8);
+}
+
+body[data-page="pricing"] .pricing-hero h1 {
+  max-width: 720px;
+  margin: 0 0 19px;
+  color: #fff;
+  font-size: clamp(29px, 4vw, 49px);
+  font-weight: 900;
+  line-height: 1.65;
+  text-wrap: balance;
+}
+
+body[data-page="pricing"] .pricing-hero-content > p {
+  max-width: 620px;
+  margin: 0;
+  color: rgba(255, 255, 255, 0.74);
+  font-size: clamp(13px, 1.2vw, 15px);
+  line-height: 2.2;
+}
+
+body[data-page="pricing"] .hero-actions {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 18px;
+  margin-top: 30px;
+}
+
+body[data-page="pricing"] .hero-actions .btn {
+  min-height: 48px;
+  padding-inline: 23px;
+}
+
+body[data-page="pricing"] .hero-secondary-link {
+  color: rgba(255, 255, 255, 0.85);
+  font-size: 12px;
+  font-weight: 700;
+  transition: color 0.2s ease;
+}
+
+body[data-page="pricing"] .hero-secondary-link:hover {
+  color: #8ce5f6;
+}
+
+/* Hero visual */
+
+body[data-page="pricing"] .pricing-hero-visual {
+  position: relative;
+  width: 100%;
+  max-width: 400px;
+  aspect-ratio: 1;
+  margin-inline: auto;
+  display: grid;
+  place-items: center;
+}
+
+body[data-page="pricing"] .visual-orbit {
+  position: absolute;
+  width: 76%;
+  aspect-ratio: 1;
+  border: 1px solid rgba(125, 226, 245, 0.22);
+  border-radius: 50%;
+}
+
+body[data-page="pricing"] .orbit-one {
+  transform: rotate(25deg) scaleX(0.75);
+}
+
+body[data-page="pricing"] .orbit-two {
+  width: 92%;
+  transform: rotate(-35deg) scaleX(0.75);
+  border-color: rgba(255, 255, 255, 0.12);
+}
+
+body[data-page="pricing"] .visual-center {
+  position: relative;
+  z-index: 2;
+  width: 47%;
+  aspect-ratio: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  border: 1px solid rgba(255, 255, 255, 0.24);
+  border-radius: 30%;
+  background: linear-gradient(145deg, rgba(255, 255, 255, 0.17), rgba(255, 255, 255, 0.06));
+  box-shadow: 0 20px 55px rgba(0, 0, 0, 0.2);
+  backdrop-filter: blur(12px);
+}
+
+body[data-page="pricing"] .visual-symbol {
+  width: 52px;
+  height: 52px;
+  margin-bottom: 8px;
+  display: grid;
+  place-items: center;
+  border-radius: 15px;
+  background: linear-gradient(145deg, #36c5e8, #1677d2);
+  color: #fff;
+  font-size: 29px;
+  font-weight: 900;
+}
+
+body[data-page="pricing"] .visual-center strong {
+  color: #fff;
+  font-size: clamp(14px, 1.5vw, 19px);
+  font-weight: 900;
+}
+
+body[data-page="pricing"] .visual-center small {
+  margin-top: 5px;
+  color: rgba(255, 255, 255, 0.65);
+  font-size: clamp(8px, 0.9vw, 10px);
+}
+
+body[data-page="pricing"] .visual-floating {
+  position: absolute;
+  z-index: 3;
+  padding: 9px 16px;
+  border: 1px solid rgba(255, 255, 255, 0.19);
+  border-radius: 30px;
+  background: rgba(255, 255, 255, 0.12);
+  color: #fff;
+  font-size: clamp(10px, 1vw, 12px);
+  font-weight: 800;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+  backdrop-filter: blur(10px);
+}
+
+body[data-page="pricing"] .floating-one {
+  top: 12%;
+  inset-inline-start: 4%;
+}
+
+body[data-page="pricing"] .floating-two {
+  top: 44%;
+  inset-inline-end: 0;
+}
+
+body[data-page="pricing"] .floating-three {
+  bottom: 12%;
+  inset-inline-start: 12%;
+}
+
+/* =========================================================
+   PRICING SECTION
+========================================================= */
+
+body[data-page="pricing"] .pricing-section {
+  padding-block: clamp(55px, 7vw, 90px);
+  background: var(--background);
+}
+
+body[data-page="pricing"] .section-heading {
+  max-width: 700px;
+  margin: 0 auto clamp(35px, 5vw, 55px);
+  text-align: center;
+}
+
+body[data-page="pricing"] .section-eyebrow {
+  display: inline-block;
+  margin-bottom: 12px;
+  color: var(--blue);
+  font-size: 12px;
+  font-weight: 900;
+}
+
+body[data-page="pricing"] .section-heading h2 {
+  margin: 0 0 12px;
+  color: var(--navy);
+  font-size: clamp(24px, 3vw, 34px);
+  font-weight: 900;
+  line-height: 1.6;
+  text-wrap: balance;
+}
+
+body[data-page="pricing"] .section-heading p {
+  max-width: 620px;
+  margin: 0 auto;
+  color: #7d8fa2;
+  font-size: clamp(12px, 1.1vw, 14px);
+  line-height: 2.1;
+}
+
+/* Fluid pricing cards */
+
+body[data-page="pricing"] .pricing-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  align-items: stretch;
+  gap: clamp(16px, 2.2vw, 28px);
+}
+
+body[data-page="pricing"] .price-card {
+  position: relative;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  padding: clamp(22px, 2.7vw, 34px);
+  border: 1px solid #e7edf4;
+  border-radius: 19px;
+  background: #fff;
+  box-shadow: 0 8px 28px rgba(16, 42, 67, 0.045);
+  transition:
+    transform 0.25s ease,
+    box-shadow 0.25s ease,
+    border-color 0.25s ease;
+}
+
+body[data-page="pricing"] .price-card:hover {
+  transform: translateY(-6px);
+  border-color: #c8dff3;
+  box-shadow: 0 18px 38px rgba(16, 42, 67, 0.09);
+}
+
+body[data-page="pricing"] .plan-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  margin-bottom: 22px;
+}
+
+body[data-page="pricing"] .plan-icon {
+  width: 49px;
+  height: 49px;
+  flex: 0 0 49px;
+  display: grid;
+  place-items: center;
+  border-radius: 14px;
+}
+
+body[data-page="pricing"] .plan-icon svg {
+  width: 25px;
+  height: 25px;
+}
+
+body[data-page="pricing"] .plan-icon-free {
+  background: #eaf5ff;
+  color: #1677d2;
+}
+
+body[data-page="pricing"] .plan-icon-course {
+  background: #e8f8fc;
+  color: #1596b9;
+}
+
+body[data-page="pricing"] .plan-icon-premium {
+  background: #fff5e5;
+  color: #d99522;
+}
+
+body[data-page="pricing"] .plan-badge {
+  max-width: 70%;
+  padding: 7px 11px;
+  border-radius: 30px;
+  background: #edf6ff;
+  color: #1677d2;
+  font-size: 10px;
+  font-weight: 800;
+  text-align: center;
+}
+
+body[data-page="pricing"] .coming-badge {
+  background: #fff5e5;
+  color: #b77c1b;
+}
+
+body[data-page="pricing"] .price-card h3 {
+  margin: 0 0 9px;
+  color: var(--navy);
+  font-size: clamp(19px, 1.8vw, 23px);
+  font-weight: 900;
+}
+
+body[data-page="pricing"] .plan-description {
+  min-height: 55px;
+  margin: 0;
+  color: #8191a2;
+  font-size: 12px;
+  line-height: 2;
+}
+
+body[data-page="pricing"] .price-value {
+  min-height: 65px;
+  margin-top: 23px;
+  display: flex;
+  align-items: baseline;
+  gap: 9px;
+  flex-wrap: wrap;
+  color: var(--navy);
+}
+
+body[data-page="pricing"] .price-value strong {
+  font-size: clamp(31px, 3vw, 40px);
+  font-weight: 900;
+  line-height: 1.3;
+}
+
+body[data-page="pricing"] .price-value > span {
+  color: #7e90a2;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+body[data-page="pricing"] .variable-price strong {
+  font-size: clamp(24px, 2.5vw, 32px);
+}
+
+body[data-page="pricing"] .upcoming-price strong {
+  color: #bd882e;
+  font-size: clamp(23px, 2.3vw, 29px);
+}
+
+body[data-page="pricing"] .plan-period {
+  display: block;
+  min-height: 24px;
+  color: #9aa8b6;
+  font-size: 10px;
+  line-height: 1.8;
+}
+
+body[data-page="pricing"] .plan-divider {
+  height: 1px;
+  margin-block: 21px;
+  background: #edf1f5;
+}
+
+body[data-page="pricing"] .price-card h4 {
+  margin: 0 0 16px;
+  color: #40576d;
+  font-size: 12px;
+  font-weight: 900;
+}
+
+body[data-page="pricing"] .plan-features {
+  min-width: 0;
+  display: grid;
+  gap: 15px;
+  margin: 0 0 27px;
+  padding: 0;
+  list-style: none;
+}
+
+body[data-page="pricing"] .plan-features li {
+  min-width: 0;
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  color: #63788d;
+  font-size: 11px;
+  line-height: 1.9;
+}
+
+body[data-page="pricing"] .feature-check,
+body[data-page="pricing"] .feature-pending {
+  width: 19px;
+  height: 19px;
+  flex: 0 0 19px;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  background: #eaf7f0;
+  color: #22965c;
+  font-size: 11px;
+  font-weight: 900;
+}
+
+body[data-page="pricing"] .feature-pending {
+  background: #fff5e5;
+  color: #c38a2c;
+}
+
+body[data-page="pricing"] .plan-button {
+  width: 100%;
+  min-height: 48px;
+  margin-top: auto;
+  font-size: 12px;
+}
+
+body[data-page="pricing"] .btn-outline {
+  border-color: #d8e5f0;
+  background: #fff;
+  color: #315d83;
+}
+
+body[data-page="pricing"] .btn-outline:hover:not(:disabled) {
+  border-color: var(--blue);
+  background: #f3f9ff;
+  color: var(--blue);
+  transform: translateY(-2px);
+}
+
+body[data-page="pricing"] .plan-button:disabled {
+  border-color: #e9edf2;
+  background: #f4f6f8;
+  color: #a3afba;
+  cursor: not-allowed;
+  box-shadow: none;
+}
+
+body[data-page="pricing"] .plan-footnote {
+  display: block;
+  margin-top: 13px;
+  color: #a0adba;
+  font-size: 10px;
+  text-align: center;
+}
+
+/* Featured card */
+
+body[data-page="pricing"] .featured-price {
+  z-index: 1;
+  border: 2px solid #2687dc;
+  box-shadow: 0 15px 40px rgba(22, 119, 210, 0.1);
+}
+
+body[data-page="pricing"] .featured-price:hover {
+  border-color: #1677d2;
+  box-shadow: 0 20px 45px rgba(22, 119, 210, 0.16);
+}
+
+body[data-page="pricing"] .featured-price .plan-badge {
+  background: #e6f4ff;
+  color: #126dc2;
+}
+
+body[data-page="pricing"] .featured-ribbon {
+  position: absolute;
+  top: -13px;
+  inset-inline-start: 50%;
+  transform: translateX(50%);
+  padding: 6px 17px;
+  border-radius: 30px;
+  background: linear-gradient(135deg, #1677d2, #0e63b5);
+  color: #fff;
+  font-size: 10px;
+  font-weight: 900;
+  white-space: nowrap;
+}
+
+body[data-page="pricing"][dir="ltr"] .featured-ribbon {
+  transform: translateX(-50%);
+}
+
+/* =========================================================
+   NOTICE
+========================================================= */
+
+body[data-page="pricing"] .pricing-notice {
+  max-width: 850px;
+  margin: clamp(30px, 4vw, 45px) auto 0;
+  padding: 17px 20px;
+  display: flex;
+  align-items: flex-start;
+  gap: 13px;
+  border: 1px solid #dceaf7;
+  border-radius: 13px;
+  background: #f0f7fd;
+}
+
+body[data-page="pricing"] .notice-icon {
+  width: 25px;
+  height: 25px;
+  flex: 0 0 25px;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  background: #dceeff;
+  color: #1677d2;
+  font-size: 13px;
+  font-weight: 900;
+}
+
+body[data-page="pricing"] .pricing-notice strong {
+  display: block;
+  margin-bottom: 5px;
+  color: #315d83;
+  font-size: 12px;
+  font-weight: 900;
+}
+
+body[data-page="pricing"] .pricing-notice p {
+  margin: 0;
+  color: #6d8499;
+  font-size: 11px;
+  line-height: 2;
+}
+
+/* =========================================================
+   CTA
+========================================================= */
+
+body[data-page="pricing"] .pricing-cta {
+  position: relative;
+  overflow: hidden;
+  padding-block: clamp(35px, 5vw, 55px);
+  background:
+    radial-gradient(circle at 90% 10%, rgba(54, 197, 232, 0.15), transparent 30%),
+    linear-gradient(120deg, #102a43, #164d75);
+}
+
+body[data-page="pricing"] .pricing-cta-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 25px;
+}
+
+body[data-page="pricing"] .pricing-cta-inner > div {
+  min-width: 0;
+}
+
+body[data-page="pricing"] .cta-eyebrow {
+  display: inline-block;
+  margin-bottom: 9px;
+  color: #78dff2;
+  font-size: 11px;
+  font-weight: 800;
+}
+
+body[data-page="pricing"] .pricing-cta h2 {
+  margin: 0 0 8px;
+  color: #fff;
+  font-size: clamp(22px, 3vw, 31px);
+  font-weight: 900;
+  line-height: 1.6;
+}
+
+body[data-page="pricing"] .pricing-cta p {
+  margin: 0;
+  color: rgba(255, 255, 255, 0.7);
+  font-size: 12px;
+  line-height: 2;
+}
+
+body[data-page="pricing"] .cta-button {
+  flex: 0 0 auto;
+  min-height: 47px;
+  padding-inline: 22px;
+  background: #fff;
+  color: #1268b5;
+}
+
+body[data-page="pricing"] .cta-button:hover {
+  background: #e9f7ff;
+  transform: translateY(-2px);
+}
+
+/* =========================================================
+   FOOTER
+========================================================= */
+
+body[data-page="pricing"] .site-footer {
+  width: 100%;
+  padding-top: clamp(35px, 5vw, 55px);
+  background: #0d2238;
+  color: rgba(255, 255, 255, 0.72);
+}
+
+body[data-page="pricing"] .footer-grid {
+  display: grid;
+  grid-template-columns:
+    minmax(0, 1.5fr)
+    repeat(3, minmax(0, 1fr));
+  gap: clamp(20px, 4vw, 45px);
+  padding-bottom: 40px;
+}
+
+body[data-page="pricing"] .brand-light {
+  color: #fff;
+}
+
+body[data-page="pricing"] .brand-light small {
+  color: rgba(255, 255, 255, 0.55);
+}
+
+body[data-page="pricing"] .footer-about {
+  min-width: 0;
+}
+
+body[data-page="pricing"] .footer-about p {
+  max-width: 280px;
+  margin: 18px 0 0;
+  color: rgba(255, 255, 255, 0.55);
+  font-size: 12px;
+  line-height: 2.1;
+}
+
+body[data-page="pricing"] .footer-column {
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 13px;
+}
+
+body[data-page="pricing"] .footer-column h4 {
+  margin: 0 0 7px;
+  color: #fff;
+  font-size: 13px;
+  font-weight: 800;
+}
+
+body[data-page="pricing"] .footer-column a {
+  color: rgba(255, 255, 255, 0.58);
+  font-size: 11px;
+  transition: color 0.2s ease;
+}
+
+body[data-page="pricing"] .footer-column a:hover,
+body[data-page="pricing"] .footer-bottom a:hover {
+  color: #69d6f0;
+}
+
+body[data-page="pricing"] .footer-bottom {
+  min-height: 70px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 15px;
+  padding-block: 12px;
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+  color: rgba(255, 255, 255, 0.48);
+  font-size: 10px;
+}
+
+body[data-page="pricing"] .footer-bottom-links {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: clamp(10px, 2vw, 20px);
+}
+
+body[data-page="pricing"] .footer-bottom a {
+  color: rgba(255, 255, 255, 0.58);
+  transition: color 0.2s ease;
+}
+
+body[data-page="pricing"] #footer-language {
+  max-width: 120px;
+  min-height: 34px;
+  padding: 5px 9px;
+  border: 1px solid rgba(255, 255, 255, 0.17);
+  border-radius: 8px;
+  outline: none;
+  background: #142e49;
+  color: #fff;
+  font-size: 11px;
+}
+
+/* =========================================================
+   RESPONSIVE — MEDIUM DESKTOP
+========================================================= */
+
+@media (max-width: 1080px) {
+  body[data-page="pricing"] .main-nav {
+    gap: clamp(9px, 1.3vw, 15px);
+  }
+
+  body[data-page="pricing"] .main-nav a {
+    font-size: 11px;
+  }
+
+  body[data-page="pricing"] .pricing-grid {
+    gap: 16px;
+  }
+
+  body[data-page="pricing"] .price-card {
+    padding: 23px 20px;
+  }
+}
+
+/* =========================================================
+   RESPONSIVE — TABLET / COMPACT LAPTOP
+========================================================= */
+
+@media (max-width: 900px) {
+  body[data-page="pricing"] .header-inner {
+    min-height: 70px;
+  }
+
+  body[data-page="pricing"] .mobile-toggle {
+    width: 40px;
+    height: 40px;
+    display: grid;
+    place-items: center;
+    order: 3;
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    background: #fff;
+    color: var(--navy);
+    cursor: pointer;
+    font-size: 20px;
+  }
+
+  body[data-page="pricing"] .main-nav {
+    position: absolute;
+    top: 100%;
+    inset-inline: 0;
+    z-index: 30;
+    display: none;
+    align-items: stretch;
+    flex-direction: column;
+    gap: 0;
+    padding: 10px 24px 18px;
+    border-bottom: 1px solid var(--border);
+    background: #fff;
+    box-shadow: 0 12px 20px rgba(16, 42, 67, 0.08);
+  }
+
+  body[data-page="pricing"] .main-nav.is-open {
+    display: flex;
+  }
+
+  body[data-page="pricing"] .main-nav a {
+    padding: 12px 5px;
+    border-bottom: 1px solid #f0f3f6;
+    font-size: 13px;
+  }
+
+  body[data-page="pricing"] .nav-actions {
+    margin-inline-start: auto;
+  }
+
+  body[data-page="pricing"] .pricing-hero-inner {
+    grid-template-columns: minmax(0, 1fr) minmax(210px, 0.65fr);
+    gap: 25px;
+  }
+
+  body[data-page="pricing"] .pricing-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    align-items: stretch;
+  }
+
+  body[data-page="pricing"] .price-card {
+    padding: clamp(21px, 3vw, 30px);
+  }
+
+  body[data-page="pricing"] .featured-price {
+    grid-column: auto;
+  }
+
+  body[data-page="pricing"] .footer-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+/* =========================================================
+   RESPONSIVE — SMALL TABLET
+========================================================= */
+
+@media (max-width: 680px) {
+  body[data-page="pricing"] .container {
+    width: calc(100% - 32px);
+  }
+
+  body[data-page="pricing"] .pricing-hero {
+    padding-block: 45px;
+  }
+
+  body[data-page="pricing"] .pricing-hero-inner {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 15px;
+  }
+
+  body[data-page="pricing"] .pricing-hero-content {
+    max-width: 620px;
+  }
+
+  body[data-page="pricing"] .pricing-hero h1 {
+    max-width: 600px;
+    font-size: clamp(27px, 5vw, 36px);
+  }
+
+  body[data-page="pricing"] .pricing-hero-visual {
+    width: min(70%, 300px);
+    margin: 5px auto 0;
+  }
+
+  body[data-page="pricing"] .pricing-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 14px;
+  }
+
+  body[data-page="pricing"] .price-card {
+    padding: 20px 17px;
+  }
+
+  body[data-page="pricing"] .plan-top {
+    align-items: flex-start;
+    flex-wrap: wrap;
+  }
+
+  body[data-page="pricing"] .plan-description {
+    min-height: 70px;
+  }
+
+  body[data-page="pricing"] .pricing-cta-inner {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+}
+
+/* =========================================================
+   RESPONSIVE — MOBILE
+========================================================= */
+
+@media (max-width: 520px) {
+  body[data-page="pricing"] .container {
+    width: calc(100% - 28px);
+  }
+
+  body[data-page="pricing"] .header-inner {
+    gap: 8px;
+  }
+
+  body[data-page="pricing"] .brand {
+    gap: 7px;
+  }
+
+  body[data-page="pricing"] .brand-mark {
+    border-radius: 10px;
+  }
+
+  body[data-page="pricing"] .nav-actions {
+    gap: 8px;
+  }
+
+  body[data-page="pricing"] .nav-actions .btn-sm {
+    min-height: 34px;
+    padding: 7px 9px;
+    font-size: 10px;
+  }
+
+  body[data-page="pricing"] .login-link {
+    font-size: 11px;
+  }
+
+  body[data-page="pricing"] .mobile-toggle {
+    width: 36px;
+    height: 36px;
+    font-size: 18px;
+  }
+
+  body[data-page="pricing"] .pricing-hero {
+    padding-block: 38px;
+  }
+
+  body[data-page="pricing"] .pricing-hero h1 {
+    font-size: clamp(25px, 7vw, 32px);
+    line-height: 1.7;
+  }
+
+  body[data-page="pricing"] .pricing-hero-content > p {
+    font-size: 12px;
+  }
+
+  body[data-page="pricing"] .hero-actions {
+    gap: 14px;
+    margin-top: 22px;
+  }
+
+  body[data-page="pricing"] .hero-actions .btn {
+    min-height: 43px;
+    padding-inline: 17px;
+    font-size: 11px;
+  }
+
+  body[data-page="pricing"] .pricing-hero-visual {
+    width: min(76%, 260px);
+  }
+
+  body[data-page="pricing"] .pricing-section {
+    padding-block: 42px;
+  }
+
+  body[data-page="pricing"] .section-heading {
+    margin-bottom: 28px;
+  }
+
+  body[data-page="pricing"] .section-heading h2 {
+    font-size: 23px;
+  }
+
+  body[data-page="pricing"] .pricing-grid {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 19px;
+    max-width: 420px;
+    margin-inline: auto;
+  }
+
+  body[data-page="pricing"] .price-card {
+    padding: 25px;
+  }
+
+  body[data-page="pricing"] .plan-description {
+    min-height: 0;
+  }
+
+  body[data-page="pricing"] .plan-features {
+    gap: 13px;
+  }
+
+  body[data-page="pricing"] .pricing-notice {
+    padding: 14px;
+  }
+
+  body[data-page="pricing"] .pricing-cta {
+    padding-block: 35px;
+  }
+
+  body[data-page="pricing"] .pricing-cta h2 {
+    font-size: 23px;
+  }
+
+  body[data-page="pricing"] .footer-grid {
+    gap: 26px 18px;
+  }
+
+  body[data-page="pricing"] .footer-bottom {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+}
+
+/* =========================================================
+   RESPONSIVE — VERY SMALL MOBILE
+========================================================= */
+
+@media (max-width: 360px) {
+  body[data-page="pricing"] .container {
+    width: calc(100% - 22px);
+  }
+
+  body[data-page="pricing"] .header-inner {
+    gap: 6px;
+  }
+
+  body[data-page="pricing"] .brand {
+    font-size: 13px;
+  }
+
+  body[data-page="pricing"] .brand small {
+    font-size: 8px;
+  }
+
+  body[data-page="pricing"] .brand-mark {
+    width: 33px;
+  }
+
+  body[data-page="pricing"] .nav-actions {
+    gap: 6px;
+  }
+
+  body[data-page="pricing"] .nav-actions .btn-sm {
+    padding-inline: 7px;
+    font-size: 9px;
+  }
+
+  body[data-page="pricing"] .pricing-hero h1 {
+    font-size: 25px;
+  }
+
+  body[data-page="pricing"] .pricing-hero-visual {
+    width: min(82%, 235px);
+  }
+
+  body[data-page="pricing"] .price-card {
+    padding: 21px 18px;
+  }
+
+  body[data-page="pricing"] .pricing-notice {
+    gap: 9px;
+  }
+
+  body[data-page="pricing"] .footer-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 23px 12px;
+  }
+
+  body[data-page="pricing"] .footer-bottom-links {
+    gap: 10px;
+  }
+}
+
+/* =========================================================
+   LANGUAGE DIRECTION
+========================================================= */
+
+body[data-page="pricing"][dir="rtl"] .pricing-hero-content,
+body[data-page="pricing"][dir="rtl"] .section-heading,
+body[data-page="pricing"][dir="rtl"] .price-card,
+body[data-page="pricing"][dir="rtl"] .pricing-notice,
+body[data-page="pricing"][dir="rtl"] .pricing-cta-inner,
+body[data-page="pricing"][dir="rtl"] .footer-about,
+body[data-page="pricing"][dir="rtl"] .footer-column {
+  text-align: right;
+}
+
+body[data-page="pricing"][dir="ltr"] .pricing-hero-content,
+body[data-page="pricing"][dir="ltr"] .section-heading,
+body[data-page="pricing"][dir="ltr"] .price-card,
+body[data-page="pricing"][dir="ltr"] .pricing-notice,
+body[data-page="pricing"][dir="ltr"] .pricing-cta-inner,
+body[data-page="pricing"][dir="ltr"] .footer-about,
+body[data-page="pricing"][dir="ltr"] .footer-column {
+  text-align: left;
+}
+
+body[data-page="pricing"][dir="ltr"] .plan-features li {
+  flex-direction: row;
+}
+
+body[data-page="pricing"][dir="ltr"] .featured-ribbon {
+  transform: translateX(-50%);
+}
+
+/* =========================================================
+   ACCESSIBILITY
+========================================================= */
+
+body[data-page="pricing"] a:focus-visible,
+body[data-page="pricing"] button:focus-visible,
+body[data-page="pricing"] select:focus-visible {
+  outline: 3px solid rgba(54, 197, 232, 0.65);
+  outline-offset: 3px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  body[data-page="pricing"] *,
+  body[data-page="pricing"] *::before,
+  body[data-page="pricing"] *::after {
+    scroll-behavior: auto !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

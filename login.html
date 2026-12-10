@@ -1,0 +1,229 @@
+﻿
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+
+  <meta name="description"
+        data-i18n-content="meta.description"
+        content="به حساب کاربری دانشکده وارد شو و به دوره‌ها، مسیر یادگیری و امکانات حساب خود دسترسی پیدا کن.">
+
+  <meta name="theme-color" content="#102a43">
+  <meta name="color-scheme" content="light">
+
+  <meta property="og:site_name" content="دانشکده | Daneshkadeh">
+  <meta property="og:type" content="website">
+
+  <meta property="og:title"
+        data-i18n-content="meta.title"
+        content="ورود به حساب کاربری | دانشکده">
+
+  <meta property="og:description"
+        data-i18n-content="meta.description"
+        content="به حساب کاربری دانشکده وارد شو و به دوره‌ها، مسیر یادگیری و امکانات حساب خود دسترسی پیدا کن.">
+
+  <meta name="twitter:card" content="summary_large_image">
+
+  <title data-i18n="meta.title">ورود به حساب کاربری | دانشکده</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="assets/css/global.css">
+  <link rel="stylesheet" href="login.css">
+  <link rel="manifest" href="manifest.webmanifest">
+
+  <script src="assets/js/course-data.js" defer></script>
+  <script src="assets/js/core/i18n.js" defer></script>
+  <script src="assets/js/core/app-config.js" defer></script>
+  <script src="assets/js/core/api-client.js" defer></script>
+  <script src="assets/js/core/storage.js" defer></script>
+  <script src="assets/js/core/course-service.js" defer></script>
+  <script src="assets/js/global.js" defer></script>
+
+  <link rel="stylesheet" href="assets/css/header.css">
+
+  <script src="assets/js/components.js" defer></script>
+  <script src="assets/js/header.js" defer></script>
+
+  <link rel="stylesheet" href="assets/css/footer.css">
+  <link rel="stylesheet" href="assets/css/dark-mode.css">
+</head>
+
+<body data-page="login">
+
+  <a class="skip-link" href="#main" data-i18n="accessibility.skip">
+    رفتن به محتوای اصلی
+  </a>
+
+  <!-- Header -->
+  <div data-component="header"></div>
+
+  <!-- Main -->
+  <main id="main">
+
+    <section class="auth-section">
+
+      <div class="auth-aside">
+        <div class="auth-aside-content">
+
+          <span class="auth-mark" aria-hidden="true">د</span>
+
+          <span class="auth-eyebrow" data-i18n="intro.eyebrow">
+            به جامعه دانشکده خوش آمدی
+          </span>
+
+          <h2 data-i18n="intro.title">
+            به مسیر یادگیری‌ات برگرد.
+          </h2>
+
+          <p data-i18n="intro.description">
+            با ورود به حساب خود، دوره‌ها، فعالیت‌ها و پیشرفت آموزشی‌ات را
+            در یک فضای یکپارچه دنبال کن.
+          </p>
+
+          <div class="auth-benefits">
+
+            <div class="auth-benefit">
+              <span class="benefit-icon" aria-hidden="true">✓</span>
+              <span data-i18n="intro.benefitCourses">
+                دسترسی به دوره‌های ثبت‌نام‌شده
+              </span>
+            </div>
+
+            <div class="auth-benefit">
+              <span class="benefit-icon" aria-hidden="true">✓</span>
+              <span data-i18n="intro.benefitProgress">
+                پیگیری پیشرفت و مسیر یادگیری
+              </span>
+            </div>
+
+            <div class="auth-benefit">
+              <span class="benefit-icon" aria-hidden="true">✓</span>
+              <span data-i18n="intro.benefitCommunity">
+                ارتباط با مدرس‌ها و جامعه آموزشی
+              </span>
+            </div>
+
+          </div>
+        </div>
+
+        <div class="auth-decoration auth-decoration-one" aria-hidden="true">✦</div>
+        <div class="auth-decoration auth-decoration-two" aria-hidden="true">✧</div>
+        <div class="auth-pattern" aria-hidden="true"></div>
+      </div>
+
+      <div class="auth-main">
+
+        <form class="auth-card demo-form" id="login-form">
+
+          <a class="text-link back-link" href="index.html">
+            <span aria-hidden="true">←</span>
+            <span data-i18n="form.backHome">بازگشت به خانه</span>
+          </a>
+
+          <div class="auth-heading">
+
+            <span class="auth-heading-label" data-i18n="form.eyebrow">
+              ورود به حساب کاربری
+            </span>
+
+            <h1 data-i18n="form.title">
+              به دانشکده خوش آمدید!
+            </h1>
+
+            <p data-i18n="form.description">
+              برای ادامه یادگیری، اطلاعات حساب خود را وارد کن.
+            </p>
+
+          </div>
+
+          <label class="form-field">
+            <span data-i18n="fields.email">آدرس ایمیل</span>
+
+            <input
+              type="email"
+              name="email"
+              placeholder="name@example.com"
+              autocomplete="email"
+              inputmode="email"
+              required
+            >
+          </label>
+
+          <label class="form-field">
+            <span data-i18n="fields.password">گذرواژه</span>
+
+            <input
+              type="password"
+              name="password"
+              placeholder="گذرواژه خود را وارد کن"
+              data-i18n-placeholder="fields.passwordPlaceholder"
+              autocomplete="current-password"
+              minlength="6"
+              required
+            >
+          </label>
+
+          <div class="auth-options">
+
+            <label class="check-row">
+              <input
+                type="checkbox"
+                name="remember"
+                value="true"
+              >
+              <span data-i18n="fields.remember">
+                مرا به خاطر بسپار
+              </span>
+            </label>
+
+            <a class="forgot-link" href="#" data-i18n="fields.forgot">
+              فراموشی گذرواژه؟
+            </a>
+
+          </div>
+
+          <button class="btn btn-primary btn-block login-submit" type="submit">
+            <span data-i18n="form.submit">ورود به حساب</span>
+            <span aria-hidden="true">←</span>
+          </button>
+
+          <p class="form-feedback" aria-live="polite" role="status"></p>
+
+          <div class="auth-divider">
+            <span data-i18n="form.divider">
+              هنوز عضو دانشکده نیستی؟
+            </span>
+          </div>
+
+          <div class="auth-switch">
+            <span data-i18n="form.noAccount">حساب کاربری نداری؟</span>
+            <a href="register.html" data-i18n="form.register">
+              همین حالا ثبت‌نام کن
+            </a>
+          </div>
+
+          <div class="demo-notice">
+            <span aria-hidden="true">ⓘ</span>
+            <small data-i18n="form.demoNotice">
+              این نسخه نمایشی است؛ احراز هویت واقعی هنوز فعال نیست.
+            </small>
+          </div>
+
+        </form>
+
+      </div>
+
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <div data-component="footer"></div>
+
+</body>
+</html>

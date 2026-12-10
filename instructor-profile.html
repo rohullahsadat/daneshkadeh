@@ -1,0 +1,398 @@
+﻿<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+
+  <meta
+    name="description"
+    content="سوابق آموزشی، تخصص‌ها و دوره‌های مدرس را در پروفایل اختصاصی دانشکده بررسی کن."
+    data-i18n-content="instructor_profile.meta_description"
+  >
+  <meta name="theme-color" content="#102a43">
+  <meta name="color-scheme" content="light">
+
+  <meta property="og:site_name" content="دانشکده | Daneshkadeh">
+  <meta property="og:type" content="profile">
+  <meta
+    property="og:title"
+    content="پروفایل مدرس | دانشکده"
+    data-i18n-content="instructor_profile.meta_title"
+  >
+  <meta
+    property="og:description"
+    content="سوابق آموزشی، تخصص‌ها و دوره‌های مدرس را در پروفایل اختصاصی دانشکده بررسی کن."
+    data-i18n-content="instructor_profile.meta_description"
+  >
+
+  <meta name="twitter:card" content="summary_large_image">
+
+  <title data-i18n="instructor_profile.page_title">پروفایل مدرس | دانشکده</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="assets/css/global.css">
+  <link rel="stylesheet" href="instructor-profile.css">
+  <link rel="manifest" href="manifest.webmanifest">
+
+  <script src="assets/js/course-data.js" defer></script>
+  <script src="assets/js/core/i18n.js" defer></script>
+  <script src="assets/js/core/app-config.js" defer></script>
+  <script src="assets/js/core/api-client.js" defer></script>
+  <script src="assets/js/core/storage.js" defer></script>
+  <script src="assets/js/core/course-service.js" defer></script>
+  <script src="assets/js/global.js" defer></script>
+  <script src="instructor-profile.js" defer></script>
+
+  <link rel="stylesheet" href="assets/css/header.css">
+  <script src="assets/js/components.js" defer></script>
+  <script src="assets/js/header.js" defer></script>
+  <link rel="stylesheet" href="assets/css/footer.css">
+  <link rel="stylesheet" href="assets/css/dark-mode.css">
+</head>
+
+<body data-page="instructor-profile">
+
+  <a
+    class="skip-link"
+    href="#main"
+    data-i18n="instructor_profile.skip_to_main"
+  >رفتن به محتوای اصلی</a>
+
+  <!-- Header -->
+  <div data-component="header"></div>
+
+  <!-- Main Content -->
+  <main id="main">
+
+    <section class="profile-section">
+      <div class="container">
+
+        <!-- Instructor Profile -->
+        <article class="profile-card">
+
+          <div class="profile-avatar-wrap">
+            <img
+              class="profile-avatar"
+              loading="lazy"
+              src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=480&h=480&q=85"
+              alt="تصویر مدرس احمد کریمی"
+              data-i18n-alt="instructor_profile.avatar_alt"
+            >
+            <span
+              class="profile-online-indicator"
+              aria-label="مدرس فعال"
+              data-i18n-aria-label="instructor_profile.online"
+            ></span>
+          </div>
+
+          <div class="profile-content">
+
+            <div class="profile-labels">
+              <span class="pill" data-i18n="instructor_profile.verified">مدرس تأییدشده نمایشی</span>
+              <span class="profile-specialty" data-i18n="instructor_profile.specialty">برنامه‌نویسی و فناوری</span>
+            </div>
+
+            <h1 data-i18n="instructor_profile.name">احمد کریمی</h1>
+
+            <p class="profile-subtitle" data-i18n="instructor_profile.subtitle">
+              توسعه‌دهنده نرم‌افزار و مدرس برنامه‌نویسی
+            </p>
+
+            <div
+              class="detail-stats"
+              aria-label="آمار مدرس"
+              data-i18n-aria-label="instructor_profile.stats_label"
+            >
+
+              <div class="detail-stat">
+                <strong>۴.۹</strong>
+                <span>★ <span data-i18n="instructor_profile.rating_label">امتیاز مدرس</span></span>
+              </div>
+
+              <div class="detail-stat">
+                <strong>۲٬۴۸۰</strong>
+                <span data-i18n="instructor_profile.students">دانشجو</span>
+              </div>
+
+              <div class="detail-stat">
+                <strong>۱۲</strong>
+                <span data-i18n="instructor_profile.courses">دوره آموزشی</span>
+              </div>
+
+            </div>
+
+            <p class="profile-description" data-i18n="instructor_profile.description">
+              تمرکز من بر آموزش مفاهیم فنی به زبان ساده و همراه با پروژه‌های واقعی است. تلاش می‌کنم مسیر یادگیری را برای دانشجویان کاربردی، قابل فهم و نتیجه‌محور بسازم.
+            </p>
+
+            <div class="profile-actions">
+              <a
+                class="btn btn-primary"
+                href="#instructor-courses"
+                data-i18n="instructor_profile.view_courses"
+              >مشاهده دوره‌های مدرس</a>
+
+              <a
+                class="profile-secondary-link"
+                href="contact.html"
+                data-i18n="instructor_profile.contact"
+              >ارتباط با دانشکده</a>
+            </div>
+
+          </div>
+        </article>
+
+        <!-- Instructor Courses -->
+        <section class="instructor-courses" id="instructor-courses">
+
+          <div class="section-heading">
+            <div>
+              <span class="section-eyebrow" data-i18n="instructor_profile.learning_path">مسیر یادگیری</span>
+              <h2 class="section-title" data-i18n="instructor_profile.section_title">دوره‌های این مدرس</h2>
+              <p data-i18n="instructor_profile.section_description">با دوره‌های آموزشی این مدرس مهارت‌های تازه‌ای یاد بگیر.</p>
+            </div>
+
+            <a class="view-all-link" href="courses.html">
+              <span data-i18n="instructor_profile.view_all">مشاهده همه دوره‌ها</span>
+              <span aria-hidden="true">←</span>
+            </a>
+          </div>
+
+          <div class="course-grid">
+
+            <!-- Course 1 -->
+            <article
+              class="course-card"
+              data-category="برنامه‌نویسی"
+              data-title="توسعه وب از صفر تا ساخت پروژه"
+            >
+              <div class="course-art">
+                <img
+                  loading="lazy"
+                  src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=480&h=480&q=85"
+                  alt="محیط کار برنامه‌نویسی و توسعه وب"
+                  data-i18n-alt="instructor_profile.course1_alt"
+                >
+                <span class="course-brand" data-i18n="instructor_profile.brand">دانشکده</span>
+                <span class="course-level" data-i18n="instructor_profile.level_beginner_advanced">مقدماتی تا پیشرفته</span>
+              </div>
+
+              <div class="course-body">
+                <div class="course-meta">
+                  <span>★ ۴.۹</span>
+                  <span data-i18n="instructor_profile.course1_lessons">۳۲ درس</span>
+                </div>
+
+                <h3>
+                  <a href="course-details.html" data-i18n="instructor_profile.course1_title">توسعه وب از صفر تا ساخت پروژه</a>
+                </h3>
+
+                <p class="muted">
+                  <span data-i18n="instructor_profile.instructor">مدرس:</span>
+                  <span data-i18n="instructor_profile.name">احمد کریمی</span>
+                </p>
+
+                <div class="course-bottom">
+                  <strong data-i18n="instructor_profile.free">رایگان</strong>
+                  <span data-i18n="instructor_profile.course1_students">۲٬۴۸۰ دانشجو</span>
+                </div>
+              </div>
+            </article>
+
+            <!-- Course 2 -->
+            <article
+              class="course-card"
+              data-category="برنامه‌نویسی"
+              data-title="پایتون کاربردی برای همه"
+            >
+              <div class="course-art">
+                <img
+                  loading="lazy"
+                  src="https://images.unsplash.com/photo-1526379095098-d400fd0bf935?auto=format&fit=crop&w=700&q=80"
+                  alt="آموزش برنامه‌نویسی پایتون"
+                  data-i18n-alt="instructor_profile.course2_alt"
+                >
+                <span class="course-brand" data-i18n="instructor_profile.brand">دانشکده</span>
+                <span class="course-level" data-i18n="instructor_profile.level_beginner">مقدماتی</span>
+              </div>
+
+              <div class="course-body">
+                <div class="course-meta">
+                  <span>★ ۴.۸</span>
+                  <span data-i18n="instructor_profile.course2_lessons">۲۸ درس</span>
+                </div>
+
+                <h3>
+                  <a href="course-details.html" data-i18n="instructor_profile.course2_title">پایتون کاربردی برای همه</a>
+                </h3>
+
+                <p class="muted" data-i18n="instructor_profile.course2_instructor">مدرس: سارا محمدی</p>
+
+                <div class="course-bottom">
+                  <strong data-i18n="instructor_profile.course2_price">۴۵۰ افغانی</strong>
+                  <span data-i18n="instructor_profile.course2_students">۱٬۹۲۰ دانشجو</span>
+                </div>
+              </div>
+            </article>
+
+            <!-- Course 3 -->
+            <article
+              class="course-card"
+              data-category="هوش مصنوعی"
+              data-title="مبانی هوش مصنوعی و یادگیری ماشین"
+            >
+              <div class="course-art">
+                <img
+                  loading="lazy"
+                  src="https://images.unsplash.com/photo-1677442136019-21780ecad995?auto=format&fit=crop&w=700&q=80"
+                  alt="مفاهیم هوش مصنوعی و یادگیری ماشین"
+                  data-i18n-alt="instructor_profile.course3_alt"
+                >
+                <span class="course-brand" data-i18n="instructor_profile.brand">دانشکده</span>
+                <span class="course-level" data-i18n="instructor_profile.level_intermediate">متوسط</span>
+              </div>
+
+              <div class="course-body">
+                <div class="course-meta">
+                  <span>★ ۴.۹</span>
+                  <span data-i18n="instructor_profile.course3_lessons">۴۱ درس</span>
+                </div>
+
+                <h3>
+                  <a href="course-details.html" data-i18n="instructor_profile.course3_title">مبانی هوش مصنوعی و یادگیری ماشین</a>
+                </h3>
+
+                <p class="muted" data-i18n="instructor_profile.course3_instructor">مدرس: علی رضایی</p>
+
+                <div class="course-bottom">
+                  <strong data-i18n="instructor_profile.course3_price">۷۵۰ افغانی</strong>
+                  <span data-i18n="instructor_profile.course3_students">۱٬۳۱۰ دانشجو</span>
+                </div>
+              </div>
+            </article>
+
+            <!-- Course 4 -->
+            <article
+              class="course-card"
+              data-category="طراحی گرافیک"
+              data-title="طراحی گرافیک با اصول حرفه‌ای"
+            >
+              <div class="course-art">
+                <img
+                  loading="lazy"
+                  src="https://images.unsplash.com/photo-1561070791-2526d30994b5?auto=format&fit=crop&w=700&q=80"
+                  alt="ابزارها و طرح‌های طراحی گرافیک"
+                  data-i18n-alt="instructor_profile.course4_alt"
+                >
+                <span class="course-brand" data-i18n="instructor_profile.brand">دانشکده</span>
+                <span class="course-level" data-i18n="instructor_profile.level_beginner_intermediate">مقدماتی تا متوسط</span>
+              </div>
+
+              <div class="course-body">
+                <div class="course-meta">
+                  <span>★ ۴.۷</span>
+                  <span data-i18n="instructor_profile.course4_lessons">۲۲ درس</span>
+                </div>
+
+                <h3>
+                  <a href="course-details.html" data-i18n="instructor_profile.course4_title">طراحی گرافیک با اصول حرفه‌ای</a>
+                </h3>
+
+                <p class="muted" data-i18n="instructor_profile.course4_instructor">مدرس: مریم احمدی</p>
+
+                <div class="course-bottom">
+                  <strong data-i18n="instructor_profile.course4_price">۳۵۰ افغانی</strong>
+                  <span data-i18n="instructor_profile.course4_students">۹۸۰ دانشجو</span>
+                </div>
+              </div>
+            </article>
+
+            <!-- Course 5 -->
+            <article
+              class="course-card"
+              data-category="زبان‌ها"
+              data-title="زبان انگلیسی؛ مکالمه روزمره"
+            >
+              <div class="course-art">
+                <img
+                  loading="lazy"
+                  src="https://images.unsplash.com/photo-1455390582262-044cdead277a?auto=format&fit=crop&w=700&q=80"
+                  alt="یادگیری زبان انگلیسی و تمرین نوشتن"
+                  data-i18n-alt="instructor_profile.course5_alt"
+                >
+                <span class="course-brand" data-i18n="instructor_profile.brand">دانشکده</span>
+                <span class="course-level" data-i18n="instructor_profile.level_all">همه سطوح</span>
+              </div>
+
+              <div class="course-body">
+                <div class="course-meta">
+                  <span>★ ۴.۸</span>
+                  <span data-i18n="instructor_profile.course5_lessons">۳۶ درس</span>
+                </div>
+
+                <h3>
+                  <a href="course-details.html" data-i18n="instructor_profile.course5_title">زبان انگلیسی؛ مکالمه روزمره</a>
+                </h3>
+
+                <p class="muted" data-i18n="instructor_profile.course5_instructor">مدرس: فاطمه نوری</p>
+
+                <div class="course-bottom">
+                  <strong data-i18n="instructor_profile.free">رایگان</strong>
+                  <span data-i18n="instructor_profile.course5_students">۳٬۱۰۰ دانشجو</span>
+                </div>
+              </div>
+            </article>
+
+            <!-- Course 6 -->
+            <article
+              class="course-card"
+              data-category="کسب‌وکار"
+              data-title="مهارت‌های اکسل برای کسب‌وکار"
+            >
+              <div class="course-art">
+                <img
+                  loading="lazy"
+                  src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=700&q=80"
+                  alt="تحلیل داده و گزارش‌های کسب‌وکار"
+                  data-i18n-alt="instructor_profile.course6_alt"
+                >
+                <span class="course-brand" data-i18n="instructor_profile.brand">دانشکده</span>
+                <span class="course-level" data-i18n="instructor_profile.level_beginner_advanced">مقدماتی تا پیشرفته</span>
+              </div>
+
+              <div class="course-body">
+                <div class="course-meta">
+                  <span>★ ۴.۶</span>
+                  <span data-i18n="instructor_profile.course6_lessons">۱۹ درس</span>
+                </div>
+
+                <h3>
+                  <a href="course-details.html" data-i18n="instructor_profile.course6_title">مهارت‌های اکسل برای کسب‌وکار</a>
+                </h3>
+
+                <p class="muted" data-i18n="instructor_profile.course6_instructor">مدرس: وحید حبیبی</p>
+
+                <div class="course-bottom">
+                  <strong data-i18n="instructor_profile.course6_price">۲۵۰ افغانی</strong>
+                  <span data-i18n="instructor_profile.course6_students">۸۷۰ دانشجو</span>
+                </div>
+              </div>
+            </article>
+
+          </div>
+        </section>
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <div data-component="footer"></div>
+
+</body>
+</html>
+ 

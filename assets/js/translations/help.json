@@ -1,0 +1,81 @@
+
+{
+  "fa": {
+    "help": {
+      "meta_title": "مرکز راهنما و پرسش‌های متداول | دانشکده",
+      "meta_description": "پاسخ پرسش‌های متداول درباره حساب کاربری، دوره‌ها، یادگیری و استفاده از پلتفرم دانشکده را در مرکز راهنما پیدا کن.",
+      "skip_to_main": "رفتن به محتوای اصلی",
+      "eyebrow": "مرکز راهنما",
+      "page_title": "پاسخ پرسش‌هایت را پیدا کن",
+      "intro": "راهنمای شروع، یادگیری، تدریس و مدیریت حساب.",
+      "search_placeholder": "جستجو در پرسش‌های متداول...",
+      "search_aria": "جستجو در پرسش‌های متداول",
+      "faq_title": "پرسش‌های متداول",
+      "question_1": "چطور یادگیری را شروع کنم؟",
+      "answer_1": "از صفحه دوره‌ها یا دسته‌بندی‌ها موضوع مورد علاقه‌ات را پیدا کن. برای پیگیری پیشرفت، می‌توانی یک حساب کاربری بسازی.",
+      "question_2": "آیا همه دوره‌ها پولی هستند؟",
+      "answer_2": "خیر؛ امکان ارائه دوره‌های رایگان و پولی در نظر گرفته شده است. شرایط هر دوره در صفحه جزئیات آن نمایش داده می‌شود.",
+      "question_3": "چطور مدرس شوم؟",
+      "answer_3": "به صفحه «مدرس شوید» برو و فرم درخواست را تکمیل کن. اطلاعات و نمونه‌کارها برای بررسی اولیه استفاده می‌شوند.",
+      "question_4": "گواهی پایان دوره چه اعتباری دارد؟",
+      "answer_4": "گواهی صادرشده توسط پلتفرم، نشان‌دهنده تکمیل دوره است و لزوماً معادل مدرک دانشگاهی یا صلاحیت حرفه‌ای رسمی نیست.",
+      "question_5": "آیا پرداخت آنلاین فعال است؟",
+      "answer_5": "در این نسخه پرداخت واقعی فعال نیست. رابط کاربری برای اتصال آینده به روش‌های پرداخت آماده شده است.",
+      "contact_title": "هنوز پاسخ را پیدا نکردی؟",
+      "contact_description": "از طریق صفحه تماس با ما پرسشت را ارسال کن.",
+      "contact_button": "تماس با پشتیبانی"
+    }
+  },
+  "ps": {
+    "help": {
+      "meta_title": "د لارښود مرکز او عامې پوښتنې | دانشکده",
+      "meta_description": "د کارن حساب، کورسونو، زده‌کړې او د دانشکده پلاتفورم د کارولو په اړه د عامو پوښتنو ځوابونه د لارښود په مرکز کې ومومئ.",
+      "skip_to_main": "اصلي منځپانګې ته تګ",
+      "eyebrow": "د لارښود مرکز",
+      "page_title": "د خپلو پوښتنو ځوابونه ومومئ",
+      "intro": "د پیل، زده‌کړې، تدریس او حساب مدیریت لارښود.",
+      "search_placeholder": "په عامو پوښتنو کې لټون...",
+      "search_aria": "په عامو پوښتنو کې لټون",
+      "faq_title": "عامې پوښتنې",
+      "question_1": "څنګه زده‌کړه پیل کړم؟",
+      "answer_1": "د کورسونو یا کټګوریو له پاڼې څخه خپله د خوښې موضوع ومومئ. د خپل پرمختګ د څارلو لپاره کارن حساب جوړولی شئ.",
+      "question_2": "ایا ټول کورسونه پیسې لري؟",
+      "answer_2": "نه؛ د وړیا او پیسو لرونکو کورسونو د وړاندې کولو امکان شته. د هر کورس شرایط د هغه په تفصیلي پاڼه کې ښودل کېږي.",
+      "question_3": "څنګه ښوونکی شم؟",
+      "answer_3": "د «ښوونکی شئ» پاڼې ته لاړ شئ او د غوښتنلیک فورمه ډکه کړئ. معلومات او کاري بېلګې د لومړنۍ ارزونې لپاره کارول کېږي.",
+      "question_4": "د کورس د بشپړولو سند څومره اعتبار لري؟",
+      "answer_4": "د پلاتفورم له خوا صادر شوی سند د کورس بشپړېدل ښيي او لازماً د پوهنتون له سند یا رسمي مسلکي وړتیا سره برابر نه دی.",
+      "question_5": "ایا آنلاین تادیه فعاله ده؟",
+      "answer_5": "په دې نسخه کې ریښتینې تادیه فعاله نه ده. کارن‌مخ د راتلونکي لپاره د تادیې له لارو سره د نښلولو لپاره چمتو شوی دی.",
+      "contact_title": "لا هم مو ځواب پیدا نه کړ؟",
+      "contact_description": "د اړیکې پاڼې له لارې خپله پوښتنه راولېږئ.",
+      "contact_button": "له ملاتړ سره اړیکه"
+    }
+  },
+  "en": {
+    "help": {
+      "meta_title": "Help Center & Frequently Asked Questions | Daneshkadeh",
+      "meta_description": "Find answers to frequently asked questions about user accounts, courses, learning, and using the Daneshkadeh platform in our Help Center.",
+      "skip_to_main": "Skip to main content",
+      "eyebrow": "Help Center",
+      "page_title": "Find answers to your questions",
+      "intro": "Guides to getting started, learning, teaching, and managing your account.",
+      "search_placeholder": "Search frequently asked questions...",
+      "search_aria": "Search frequently asked questions",
+      "faq_title": "Frequently Asked Questions",
+      "question_1": "How do I get started with learning?",
+      "answer_1": "Find a topic you're interested in through the courses page or categories. You can create an account to track your progress.",
+      "question_2": "Are all courses paid?",
+      "answer_2": "No. Both free and paid courses are supported. The details of each course are displayed on its information page.",
+      "question_3": "How can I become an instructor?",
+      "answer_3": "Visit the Become an Instructor page and complete the application form. Your information and portfolio will be used for an initial review.",
+      "question_4": "How valuable is a course completion certificate?",
+      "answer_4": "A certificate issued by the platform confirms course completion. It is not necessarily equivalent to a university degree or formal professional qualification.",
+      "question_5": "Is online payment available?",
+      "answer_5": "Real online payments are not active in this version. The interface is prepared for future integration with payment methods.",
+      "contact_title": "Still haven't found your answer?",
+      "contact_description": "Send us your question through the Contact Us page.",
+      "contact_button": "Contact Support"
+    }
+  }
+}

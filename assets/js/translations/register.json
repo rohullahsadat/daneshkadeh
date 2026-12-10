@@ -1,0 +1,135 @@
+
+{
+  "fa": {
+    "meta": {
+      "title": "ایجاد حساب کاربری | ثبت‌نام در دانشکده",
+      "description": "در دانشکده حساب کاربری بساز و یادگیری دوره‌ها و توسعه مهارت‌های خود را آغاز کن."
+    },
+    "accessibility": {
+      "skip": "رفتن به محتوای اصلی"
+    },
+    "intro": {
+      "eyebrow": "به خانواده دانشکده بپیوندید",
+      "title": "شروع یک مسیر تازه، از همین‌جا.",
+      "description": "حساب بساز، مهارت‌های تازه یاد بگیر و قدم‌به‌قدم آینده‌ای روشن‌تر برای خودت بساز.",
+      "benefitCourses": "دسترسی به دوره‌های آموزشی متنوع",
+      "benefitProgress": "پیگیری مسیر و پیشرفت یادگیری",
+      "benefitCommunity": "ارتباط با مدرسان و جامعه یادگیری"
+    },
+    "form": {
+      "backHome": "بازگشت به خانه",
+      "eyebrow": "ثبت‌نام رایگان",
+      "title": "ساخت حساب کاربری",
+      "description": "برای شروع یادگیری، اطلاعات زیر را وارد کن.",
+      "submit": "ایجاد حساب آزمایشی",
+      "haveAccount": "قبلاً حساب ساخته‌ای؟",
+      "login": "وارد شو",
+      "demoNotice": "ثبت‌نام واقعی پس از اتصال به سرور فعال می‌شود."
+    },
+    "fields": {
+      "fullName": "نام کامل",
+      "fullNamePlaceholder": "نام و نام خانوادگی",
+      "email": "ایمیل",
+      "password": "گذرواژه",
+      "passwordPlaceholder": "حداقل ۶ نویسه",
+      "role": "نقش موردنظر",
+      "learner": "یادگیرنده",
+      "learnerInstructor": "یادگیرنده و مدرس"
+    },
+    "terms": {
+      "agree": "با",
+      "termsLink": "شرایط استفاده",
+      "and": "و",
+      "privacyLink": "حریم خصوصی",
+      "suffix": "موافقم."
+    }
+  },
+  "ps": {
+    "meta": {
+      "title": "د کارن حساب جوړول | په دانشکده کې نوم‌لیکنه",
+      "description": "په دانشکده کې خپل کارن حساب جوړ کړئ او د کورسونو زده‌کړه او د خپلو مهارتونو پراختیا پیل کړئ."
+    },
+    "accessibility": {
+      "skip": "اصلي منځپانګې ته لاړ شئ"
+    },
+    "intro": {
+      "eyebrow": "د دانشکده له کورنۍ سره یوځای شئ",
+      "title": "یو نوی سفر، له همدې ځایه پیلېږي.",
+      "description": "خپل حساب جوړ کړئ، نوي مهارتونه زده کړئ او ګام په ګام د ځان لپاره روښانه راتلونکی جوړ کړئ.",
+      "benefitCourses": "بېلابېلو روزنیزو کورسونو ته لاسرسی",
+      "benefitProgress": "د زده‌کړې د بهیر او پرمختګ څارنه",
+      "benefitCommunity": "له ښوونکو او د زده‌کړې له ټولنې سره اړیکه"
+    },
+    "form": {
+      "backHome": "کورپاڼې ته بېرته ستنېدل",
+      "eyebrow": "وړیا نوم‌لیکنه",
+      "title": "د کارن حساب جوړول",
+      "description": "د زده‌کړې د پیل لپاره لاندې معلومات ولیکئ.",
+      "submit": "ازمایښتي حساب جوړول",
+      "haveAccount": "مخکې مو حساب جوړ کړی دی؟",
+      "login": "ننوتل",
+      "demoNotice": "اصلي نوم‌لیکنه به له سرور سره تر نښلېدو وروسته فعاله شي."
+    },
+    "fields": {
+      "fullName": "بشپړ نوم",
+      "fullNamePlaceholder": "نوم او تخلص",
+      "email": "برېښنالیک",
+      "password": "پټنوم",
+      "passwordPlaceholder": "لږ تر لږه ۶ توري",
+      "role": "غوښتل شوی رول",
+      "learner": "زده‌کوونکی",
+      "learnerInstructor": "زده‌کوونکی او ښوونکی"
+    },
+    "terms": {
+      "agree": "زه له",
+      "termsLink": "د کارولو شرایطو",
+      "and": "او",
+      "privacyLink": "د محرمیت تګلارې",
+      "suffix": "سره موافق یم."
+    }
+  },
+  "en": {
+    "meta": {
+      "title": "Create an Account | Sign Up for Daneshkadeh",
+      "description": "Create your Daneshkadeh account and start learning courses and developing your skills."
+    },
+    "accessibility": {
+      "skip": "Skip to main content"
+    },
+    "intro": {
+      "eyebrow": "Join the Daneshkadeh Community",
+      "title": "A New Journey Starts Right Here.",
+      "description": "Create an account, learn new skills, and build a brighter future for yourself, one step at a time.",
+      "benefitCourses": "Access to a wide range of learning courses",
+      "benefitProgress": "Track your learning journey and progress",
+      "benefitCommunity": "Connect with instructors and the learning community"
+    },
+    "form": {
+      "backHome": "Back to Home",
+      "eyebrow": "Free Registration",
+      "title": "Create Your Account",
+      "description": "Enter the following information to start learning.",
+      "submit": "Create Demo Account",
+      "haveAccount": "Already have an account?",
+      "login": "Log in",
+      "demoNotice": "Real registration will be available once the server is connected."
+    },
+    "fields": {
+      "fullName": "Full Name",
+      "fullNamePlaceholder": "First and last name",
+      "email": "Email",
+      "password": "Password",
+      "passwordPlaceholder": "At least 6 characters",
+      "role": "Preferred Role",
+      "learner": "Learner",
+      "learnerInstructor": "Learner and Instructor"
+    },
+    "terms": {
+      "agree": "I agree to the",
+      "termsLink": "Terms of Use",
+      "and": "and",
+      "privacyLink": "Privacy Policy",
+      "suffix": "."
+    }
+  }
+}

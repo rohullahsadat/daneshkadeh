@@ -1,0 +1,368 @@
+﻿
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+
+  <meta name="description"
+        content="با مدرسان دانشکده آشنا شو و دوره‌های آموزشی آن‌ها را در حوزه‌های تخصصی مختلف بررسی کن."
+        data-i18n-content="meta.description">
+
+  <meta name="theme-color" content="#102a43">
+  <meta name="color-scheme" content="light">
+
+  <meta property="og:site_name" content="دانشکده | Daneshkadeh">
+  <meta property="og:type" content="website">
+  <meta property="og:title"
+        content="مدرسان و استادان | دانشکده"
+        data-i18n-content="meta.title">
+  <meta property="og:description"
+        content="با مدرسان دانشکده آشنا شو و دوره‌های آموزشی آن‌ها را در حوزه‌های تخصصی مختلف بررسی کن."
+        data-i18n-content="meta.description">
+
+  <meta name="twitter:card" content="summary_large_image">
+
+  <title data-i18n="meta.title">مدرسان و استادان | دانشکده</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="assets/css/global.css">
+  <link rel="stylesheet" href="instructors.css">
+  <link rel="manifest" href="manifest.webmanifest">
+
+  <script src="assets/js/course-data.js" defer></script>
+  <script src="assets/js/core/i18n.js" defer></script>
+  <script src="assets/js/core/app-config.js" defer></script>
+  <script src="assets/js/core/api-client.js" defer></script>
+  <script src="assets/js/core/storage.js" defer></script>
+  <script src="assets/js/core/course-service.js" defer></script>
+  <script src="assets/js/global.js" defer></script>
+  <script src="instructors.js" defer></script>
+
+  <link rel="stylesheet" href="assets/css/header.css">
+  <script src="assets/js/components.js" defer></script>
+  <script src="assets/js/header.js" defer></script>
+
+  <link rel="stylesheet" href="assets/css/footer.css">
+  <link rel="stylesheet" href="assets/css/dark-mode.css">
+</head>
+
+<body data-page="instructors">
+
+  <a class="skip-link" href="#main" data-i18n="accessibility.skip">
+    رفتن به محتوای اصلی
+  </a>
+
+  <!-- Header -->
+  <div data-component="header"></div>
+
+  <!-- Main -->
+  <main id="main">
+
+    <!-- Hero -->
+    <section class="page-hero">
+      <div class="container hero-content">
+
+        <span class="eyebrow">
+          <span class="eyebrow-dot"></span>
+          <span data-i18n="hero.eyebrow">جامعه مدرسان دانشکده</span>
+        </span>
+
+        <h1>
+          <span data-i18n="hero.title.first">از تجربه متخصصان</span>
+          <span data-i18n="hero.title.second">یاد بگیر و رشد کن</span>
+        </h1>
+
+        <p data-i18n="hero.description">
+          با استادان، متخصصان و افراد باتجربه در حوزه‌های مختلف آشنا شو.
+          دانش و تجربه آن‌ها می‌تواند مسیر یادگیری و پیشرفت تو را کوتاه‌تر کند.
+        </p>
+
+        <div class="instructor-search-wrap">
+          <span class="search-icon" aria-hidden="true">⌕</span>
+
+          <input
+            class="instructor-search"
+            id="instructor-search"
+            type="search"
+            name="instructor-search"
+            placeholder="جستجوی نام مدرس یا تخصص..."
+            aria-label="جستجوی نام مدرس یا تخصص"
+            data-i18n-placeholder="search.placeholder"
+            data-i18n-aria-label="search.label"
+            autocomplete="off"
+          >
+
+          <span class="search-hint" data-i18n="search.hint">جستجو</span>
+        </div>
+
+        <div class="hero-highlights">
+          <span>
+            <strong data-i18n="highlights.specialists">متخصصان</strong>
+            <span data-i18n="highlights.fields">حوزه‌های گوناگون</span>
+          </span>
+
+          <span>
+            <strong data-i18n="highlights.education">آموزش</strong>
+            <span data-i18n="highlights.projectBased">پروژه‌محور</span>
+          </span>
+
+          <span>
+            <strong data-i18n="highlights.learning">یادگیری</strong>
+            <span data-i18n="highlights.forEveryone">برای همه</span>
+          </span>
+        </div>
+
+      </div>
+
+      <div class="hero-decoration hero-decoration-one"></div>
+      <div class="hero-decoration hero-decoration-two"></div>
+    </section>
+
+    <!-- Instructor Listing -->
+    <section class="instructors-section">
+      <div class="container">
+
+        <div class="section-heading">
+          <div>
+            <span class="section-eyebrow" data-i18n="section.eyebrow">
+              آموزش با راهنمایی متخصصان
+            </span>
+
+            <h2 data-i18n="section.title">مدرسان و استادان ما</h2>
+
+            <p data-i18n="section.description">
+              مدرس موردنظرت را پیدا کن و با دوره‌های آموزشی او آشنا شو.
+            </p>
+          </div>
+
+          <span class="instructor-count">
+            <strong>۴</strong>
+            <span data-i18n="section.count">مدرس معرفی‌شده</span>
+          </span>
+        </div>
+
+        <div class="instructor-grid instructor-grid-page">
+
+          <!-- Instructor 1 -->
+          <a
+            class="instructor-card"
+            href="instructor-profile.html?id=ahmad-karimi"
+            data-instructor-id="ahmad-karimi"
+          >
+            <div class="instructor-image-wrap">
+              <img
+                class="instructor-avatar"
+                loading="lazy"
+                src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=480&h=480&q=85"
+                alt="تصویر مدرس احمد کریمی"
+                data-i18n-alt="instructor.01.alt"
+              >
+              <span class="instructor-status" data-i18n="instructor.status">مدرس</span>
+            </div>
+
+            <div class="instructor-card-content">
+              <span class="instructor-specialty" data-i18n="instructor.01.specialty">
+                فناوری و برنامه‌نویسی
+              </span>
+
+              <h3 data-i18n="instructor.01.name">احمد کریمی</h3>
+
+              <p data-i18n="instructor.01.role">توسعه‌دهنده نرم‌افزار</p>
+
+              <div class="instructor-stats">
+                <span>★ ۴.۹</span>
+                <span data-i18n="instructor.01.courses">۱۲ دوره</span>
+                <span data-i18n="instructor.01.students">۲٬۴۰۰ دانشجو</span>
+              </div>
+
+              <span class="instructor-profile-link">
+                <span data-i18n="instructor.01.profile">مشاهده پروفایل</span>
+                <span aria-hidden="true">←</span>
+              </span>
+            </div>
+          </a>
+
+          <!-- Instructor 2 -->
+          <a
+            class="instructor-card"
+            href="instructor-profile.html?id=sara-mohammadi"
+            data-instructor-id="sara-mohammadi"
+          >
+            <div class="instructor-image-wrap">
+              <img
+                class="instructor-avatar"
+                loading="lazy"
+                src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=480&h=480&q=85"
+                alt="تصویر مدرس سارا محمدی"
+                data-i18n-alt="instructor.02.alt"
+              >
+              <span class="instructor-status" data-i18n="instructor.status">مدرس</span>
+            </div>
+
+            <div class="instructor-card-content">
+              <span class="instructor-specialty" data-i18n="instructor.02.specialty">
+                علوم داده و فناوری
+              </span>
+
+              <h3 data-i18n="instructor.02.name">سارا محمدی</h3>
+
+              <p data-i18n="instructor.02.role">متخصص داده و پایتون</p>
+
+              <div class="instructor-stats">
+                <span>★ ۴.۸</span>
+                <span data-i18n="instructor.02.courses">۹ دوره</span>
+                <span data-i18n="instructor.02.students">۱٬۹۲۰ دانشجو</span>
+              </div>
+
+              <span class="instructor-profile-link">
+                <span data-i18n="instructor.02.profile">مشاهده پروفایل</span>
+                <span aria-hidden="true">←</span>
+              </span>
+            </div>
+          </a>
+
+          <!-- Instructor 3 -->
+          <a
+            class="instructor-card"
+            href="instructor-profile.html?id=maryam-ahmadi"
+            data-instructor-id="maryam-ahmadi"
+          >
+            <div class="instructor-image-wrap">
+              <img
+                class="instructor-avatar"
+                loading="lazy"
+                src="https://images.unsplash.com/photo-1531123897727-8f129e1688ce?auto=format&fit=crop&w=480&h=480&q=85"
+                alt="تصویر مدرس مریم احمدی"
+                data-i18n-alt="instructor.03.alt"
+              >
+              <span class="instructor-status" data-i18n="instructor.status">مدرس</span>
+            </div>
+
+            <div class="instructor-card-content">
+              <span class="instructor-specialty" data-i18n="instructor.03.specialty">
+                هنر و طراحی
+              </span>
+
+              <h3 data-i18n="instructor.03.name">مریم احمدی</h3>
+
+              <p data-i18n="instructor.03.role">طراح گرافیک</p>
+
+              <div class="instructor-stats">
+                <span>★ ۴.۷</span>
+                <span data-i18n="instructor.03.courses">۷ دوره</span>
+                <span data-i18n="instructor.03.students">۹۸۰ دانشجو</span>
+              </div>
+
+              <span class="instructor-profile-link">
+                <span data-i18n="instructor.03.profile">مشاهده پروفایل</span>
+                <span aria-hidden="true">←</span>
+              </span>
+            </div>
+          </a>
+
+          <!-- Instructor 4 -->
+          <a
+            class="instructor-card"
+            href="instructor-profile.html?id=ali-rezaei"
+            data-instructor-id="ali-rezaei"
+          >
+            <div class="instructor-image-wrap">
+              <img
+                class="instructor-avatar"
+                loading="lazy"
+                src="https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?auto=format&fit=crop&w=480&h=480&q=85"
+                alt="تصویر مدرس علی رضایی"
+                data-i18n-alt="instructor.04.alt"
+              >
+              <span class="instructor-status" data-i18n="instructor.status">مدرس</span>
+            </div>
+
+            <div class="instructor-card-content">
+              <span class="instructor-specialty" data-i18n="instructor.04.specialty">
+                هوش مصنوعی و فناوری
+              </span>
+
+              <h3 data-i18n="instructor.04.name">علی رضایی</h3>
+
+              <p data-i18n="instructor.04.role">پژوهشگر هوش مصنوعی</p>
+
+              <div class="instructor-stats">
+                <span>★ ۴.۹</span>
+                <span data-i18n="instructor.04.courses">۶ دوره</span>
+                <span data-i18n="instructor.04.students">۱٬۳۱۰ دانشجو</span>
+              </div>
+
+              <span class="instructor-profile-link">
+                <span data-i18n="instructor.04.profile">مشاهده پروفایل</span>
+                <span aria-hidden="true">←</span>
+              </span>
+            </div>
+          </a>
+
+        </div>
+
+        <!-- Empty State -->
+        <div class="instructors-empty" id="instructors-empty" hidden>
+          <span class="empty-icon">⌕</span>
+
+          <h3 data-i18n="empty.title">مدرسی پیدا نشد</h3>
+
+          <p data-i18n="empty.description">
+            نام یا تخصص دیگری را جستجو کن.
+          </p>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- Become Instructor CTA -->
+    <section class="instructor-cta-section">
+      <div class="container">
+        <div class="instructor-cta">
+
+          <div class="cta-content">
+            <span class="cta-eyebrow" data-i18n="cta.eyebrow">
+              به جمع مدرسان دانشکده بپیوند
+            </span>
+
+            <h2 data-i18n="cta.title">دانشت را به فرصت تبدیل کن</h2>
+
+            <p data-i18n="cta.description">
+              اگر در زمینه‌ای تخصص و تجربه داری، دانش خود را با دیگران
+              به اشتراک بگذار و در رشد جامعه آموزشی سهیم شو.
+            </p>
+
+            <a class="btn btn-light" href="become-instructor.html">
+              <span data-i18n="cta.button">
+                درخواست همکاری به‌عنوان مدرس
+              </span>
+              <span aria-hidden="true">←</span>
+            </a>
+          </div>
+
+          <div class="cta-visual" aria-hidden="true">
+            <div class="cta-circle">
+              <span>د</span>
+            </div>
+
+            <div class="cta-floating-card">
+              <strong data-i18n="cta.teach">آموزش بده</strong>
+              <span data-i18n="cta.impact">تأثیر بگذار</span>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <div data-component="footer"></div>
+
+</body>
+</html>

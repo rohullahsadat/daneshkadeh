@@ -1,0 +1,1782 @@
+﻿/* =========================================================
+   DANESHKadeh — GLOBAL DARK MODE
+   Loaded after all page stylesheets.
+========================================================= */
+
+html[data-theme="dark"] {
+  color-scheme: dark;
+
+  --navy: #dce9f5;
+  --blue: #39a9ed;
+  --teal: #42cabb;
+  --ink: #e5edf5;
+  --muted: #a4b4c5;
+  --line: #2b3d51;
+  --soft: #152437;
+  --white: #111f30;
+
+  --dk-bg: #0b1421;
+  --dk-surface: #111f30;
+  --dk-surface-raised: #17283b;
+  --dk-text: #e5edf5;
+  --dk-muted: #a4b4c5;
+  --dk-border: #2b3d51;
+}
+
+/* About page and Become Instructor page: root-level tokens */
+html[data-theme="dark"] {
+  --about-text: #e5edf5;
+  --about-muted: #a4b4c5;
+  --about-border: #2b3d51;
+  --about-soft: #152437;
+  --about-white: #111f30;
+  --about-navy: #dce9f5;
+  --about-navy-light: #c2d5e7;
+  --about-primary-light: #17364d;
+
+  --instructor-text: #e5edf5;
+  --instructor-muted: #a4b4c5;
+  --instructor-border: #2b3d51;
+  --instructor-surface: #111f30;
+  --instructor-soft: #152437;
+  --instructor-navy: #dce9f5;
+  --instructor-primary-light: #17364d;
+}
+
+/* Categories */
+html[data-theme="dark"] body[data-page="categories"] {
+  --cat-navy: #dce9f5;
+  --cat-text: #e5edf5;
+  --cat-muted: #a4b4c5;
+  --cat-background: #0b1421;
+  --cat-surface: #111f30;
+  --cat-border: #2b3d51;
+  --cat-primary-light: #17364d;
+}
+
+/* Contact */
+html[data-theme="dark"] body[data-page="contact"] {
+  --contact-navy: #dce9f5;
+  --contact-text: #e5edf5;
+  --contact-muted: #a4b4c5;
+  --contact-background: #0b1421;
+  --contact-surface: #111f30;
+  --contact-border: #2b3d51;
+}
+
+/* Course details */
+html[data-theme="dark"] body[data-page="course-details"] {
+  --detail-navy: #dce9f5;
+  --detail-navy-light: #c2d5e7;
+  --detail-text: #e5edf5;
+  --detail-muted: #a4b4c5;
+  --detail-background: #0b1421;
+  --detail-white: #111f30;
+  --detail-border: #2b3d51;
+}
+
+/* Courses catalog */
+html[data-theme="dark"] body[data-page="courses"] {
+  --courses-navy: #dce9f5;
+  --courses-navy-light: #c2d5e7;
+  --courses-text: #e5edf5;
+  --courses-muted: #a4b4c5;
+  --courses-background: #0b1421;
+  --courses-white: #111f30;
+  --courses-border: #2b3d51;
+}
+
+/* Dashboard */
+html[data-theme="dark"] body[data-page="dashboard"] {
+  --dash-navy: #dce9f5;
+  --dash-navy-light: #c2d5e7;
+  --dash-ink: #e5edf5;
+  --dash-muted: #a4b4c5;
+  --dash-line: #2b3d51;
+  --dash-bg: #0b1421;
+  --dash-white: #111f30;
+  --dash-soft-blue: #17364d;
+}
+
+/* Help center */
+html[data-theme="dark"] body[data-page="help"] {
+  --help-navy: #dce9f5;
+  --help-ink: #e5edf5;
+  --help-muted: #a4b4c5;
+  --help-line: #2b3d51;
+  --help-bg: #0b1421;
+  --help-white: #111f30;
+}
+
+/* Home page */
+html[data-theme="dark"] body[data-page="index"] {
+  --home-navy: #dce9f5;
+  --home-ink: #e5edf5;
+  --home-muted: #a4b4c5;
+  --home-soft: #152437;
+  --home-line: #2b3d51;
+  --home-white: #111f30;
+}
+
+/* Instructor profile */
+html[data-theme="dark"] body[data-page="instructor-profile"] {
+  --ip-navy: #dce9f5;
+  --ip-text: #e5edf5;
+  --ip-muted: #a4b4c5;
+  --ip-bg: #0b1421;
+  --ip-white: #111f30;
+  --ip-border: #2b3d51;
+}
+
+/* Instructors directory */
+html[data-theme="dark"] body[data-page="instructors"] {
+  --ins-navy: #dce9f5;
+  --ins-text: #e5edf5;
+  --ins-muted: #a4b4c5;
+  --ins-bg: #0b1421;
+  --ins-white: #111f30;
+  --ins-border: #2b3d51;
+}
+
+/* Login and pricing */
+html[data-theme="dark"] body[data-page="login"],
+html[data-theme="dark"] body[data-page="pricing"] {
+  --navy: #dce9f5;
+  --navy-dark: #c2d5e7;
+  --text: #e5edf5;
+  --muted: #a4b4c5;
+  --border: #2b3d51;
+  --surface: #111f30;
+  --background: #0b1421;
+}
+
+/* Global page base */
+html[data-theme="dark"],
+html[data-theme="dark"] body {
+  background-color: #0b1421;
+  color: #e5edf5;
+}
+
+html[data-theme="dark"] body {
+  color-scheme: dark;
+}
+
+/* Common form controls */
+html[data-theme="dark"] input:not([type="checkbox"]):not([type="radio"]),
+html[data-theme="dark"] textarea,
+html[data-theme="dark"] select {
+  color: #e5edf5;
+  background-color: #111f30;
+  border-color: #34495f;
+}
+
+html[data-theme="dark"] input::placeholder,
+html[data-theme="dark"] textarea::placeholder {
+  color: #8fa3b8;
+}
+
+html[data-theme="dark"] option {
+  color: #e5edf5;
+  background-color: #111f30;
+}
+
+/* Common surfaces — keep branded gradient sections unchanged */
+html[data-theme="dark"] .dk-card,
+html[data-theme="dark"] .card,
+html[data-theme="dark"] .course-card,
+html[data-theme="dark"] .instructor-card,
+html[data-theme="dark"] .category-card,
+html[data-theme="dark"] .contact-card,
+html[data-theme="dark"] .dashboard-card,
+html[data-theme="dark"] .pricing-card,
+html[data-theme="dark"] .help-card {
+  background-color: #111f30;
+  border-color: #2b3d51;
+}
+
+/* Text helpers */
+html[data-theme="dark"] .text-muted,
+html[data-theme="dark"] .muted {
+  color: #a4b4c5;
+}
+
+/* Native browser controls */
+html[data-theme="dark"] {
+  accent-color: #39a9ed;
+  scrollbar-color: #34495f #0b1421;
+}
+
+/* =========================================================
+   INDEX PAGE — HERO & TRUST STRIP DARK MODE
+========================================================= */
+
+html[data-theme="dark"] body[data-page="index"] .hero-section {
+  background:
+    radial-gradient(circle at 8% 15%, rgba(19, 151, 213, 0.10), transparent 28%),
+    radial-gradient(circle at 88% 85%, rgba(22, 177, 166, 0.08), transparent 27%),
+    linear-gradient(135deg, #0d1928 0%, #122438 55%, #0d1928 100%);
+}
+
+html[data-theme="dark"] body[data-page="index"] .hero-copy > p {
+  color: #b0c0d0;
+}
+
+html[data-theme="dark"] body[data-page="index"] .hero-search {
+  background: #17283b;
+  border-color: #34495f;
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.22);
+}
+
+html[data-theme="dark"] body[data-page="index"] .hero-search input {
+  color: #e5edf5;
+  background: transparent;
+}
+
+html[data-theme="dark"] body[data-page="index"] .hero-search input::placeholder {
+  color: #91a4b8;
+}
+
+html[data-theme="dark"] body[data-page="index"] .hero-proof strong {
+  color: #e5edf5;
+}
+
+html[data-theme="dark"] body[data-page="index"] .hero-proof small {
+  color: #a4b4c5;
+}
+
+html[data-theme="dark"] body[data-page="index"] .proof-divider {
+  background: #34495f;
+}
+
+html[data-theme="dark"] body[data-page="index"] .trust-strip {
+  background: #111f30;
+  border-top-color: #2b3d51;
+  border-bottom-color: #2b3d51;
+}
+
+html[data-theme="dark"] body[data-page="index"] .trust-inner > span {
+  color: #e5edf5;
+}
+
+html[data-theme="dark"] body[data-page="index"] .trust-inner > b {
+  color: #b5c5d5;
+}
+
+
+/* =========================================================
+   DANESHKADEH — INDEX PAGE COMPLETE DARK MODE PATCH
+========================================================= */
+
+/* General sections */
+html[data-theme="dark"] body[data-page="index"] .section-soft {
+  background: #101e2e;
+}
+
+html[data-theme="dark"] body[data-page="index"] .section-heading h2,
+html[data-theme="dark"] body[data-page="index"] .feature-grid > div:first-child h2 {
+  color: #e5edf5;
+}
+
+html[data-theme="dark"] body[data-page="index"] .section-heading p,
+html[data-theme="dark"] body[data-page="index"] .feature-grid > div:first-child p {
+  color: #a4b4c5;
+}
+
+/* Category cards */
+html[data-theme="dark"] body[data-page="index"] .category-card {
+  background: #142438;
+  border-color: #2b4056;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.18);
+}
+
+html[data-theme="dark"] body[data-page="index"] .category-card:hover {
+  background: #192d43;
+  border-color: #287eaa;
+}
+
+html[data-theme="dark"] body[data-page="index"] .category-photo-wrap {
+  background: #1c344b;
+}
+
+html[data-theme="dark"] body[data-page="index"] .category-card > span:nth-child(2),
+html[data-theme="dark"] body[data-page="index"] .category-card b {
+  color: #e5edf5;
+}
+
+html[data-theme="dark"] body[data-page="index"] .category-card small {
+  color: #a4b4c5;
+}
+
+/* Course cards */
+html[data-theme="dark"] body[data-page="index"] .course-card {
+  background: #142438;
+  border-color: #2b4056;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.18);
+}
+
+html[data-theme="dark"] body[data-page="index"] .course-card:hover {
+  border-color: #287eaa;
+}
+
+html[data-theme="dark"] body[data-page="index"] .course-body {
+  background: #142438;
+}
+
+html[data-theme="dark"] body[data-page="index"] .course-body h3,
+html[data-theme="dark"] body[data-page="index"] .course-body h3 a {
+  color: #e5edf5;
+}
+
+html[data-theme="dark"] body[data-page="index"] .course-meta,
+html[data-theme="dark"] body[data-page="index"] .course-body .muted,
+html[data-theme="dark"] body[data-page="index"] .course-bottom span {
+  color: #a4b4c5;
+}
+
+html[data-theme="dark"] body[data-page="index"] .save-course {
+  color: #e5edf5;
+  background: rgba(17, 31, 48, 0.92);
+  border-color: #52677d;
+}
+
+/* Instructor cards */
+html[data-theme="dark"] body[data-page="index"] .instructor-card {
+  background: #142438;
+  border-color: #2b4056;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.18);
+}
+
+html[data-theme="dark"] body[data-page="index"] .instructor-card h3 {
+  color: #e5edf5;
+}
+
+html[data-theme="dark"] body[data-page="index"] .instructor-card p {
+  color: #a4b4c5;
+}
+
+html[data-theme="dark"] body[data-page="index"] .instructor-avatar {
+  border-color: #29445d;
+}
+
+/* Bento feature cards */
+html[data-theme="dark"] body[data-page="index"] .bento-tile:not(.tile-large) {
+  background: #142438;
+  border-color: #2b4056;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.18);
+}
+
+html[data-theme="dark"] body[data-page="index"] .bento-tile:not(.tile-large) h3 {
+  color: #e5edf5;
+}
+
+html[data-theme="dark"] body[data-page="index"] .bento-tile:not(.tile-large) p {
+  color: #a4b4c5;
+}
+
+html[data-theme="dark"] body[data-page="index"] .bento-tile:not(.tile-large) > span {
+  color: #55b8e8;
+}
+
+/* Keep branded gradient panels readable */
+html[data-theme="dark"] body[data-page="index"] .bento-tile.tile-large,
+html[data-theme="dark"] body[data-page="index"] .cta-panel {
+  color: #ffffff;
+}
+
+/* Hero search and proof */
+html[data-theme="dark"] body[data-page="index"] .hero-search {
+  background: #17283b;
+  border-color: #34495f;
+}
+
+html[data-theme="dark"] body[data-page="index"] .hero-search input {
+  color: #e5edf5;
+}
+
+html[data-theme="dark"] body[data-page="index"] .hero-proof strong {
+  color: #e5edf5;
+}
+
+html[data-theme="dark"] body[data-page="index"] .hero-proof small {
+  color: #a4b4c5;
+}
+
+/* Trust strip */
+html[data-theme="dark"] body[data-page="index"] .trust-strip {
+  background: #111f30;
+  border-color: #2b3d51;
+}
+
+html[data-theme="dark"] body[data-page="index"] .trust-inner > span,
+html[data-theme="dark"] body[data-page="index"] .trust-inner b {
+  color: #b5c5d5;
+}
+
+/* Footer language control */
+html[data-theme="dark"] body[data-page="index"] #footer-language {
+  color: #e5edf5;
+  background: #183b58;
+  border-color: #40566c;
+}
+
+
+/* =========================================================
+   CONTACT PAGE — DARK MODE FIX
+========================================================= */
+
+html[data-theme="dark"] body[data-page="contact"] {
+  --contact-text: #e6edf5;
+  --contact-muted: #a7b8c9;
+  --contact-background: #0b1420;
+  --contact-surface: #142233;
+  --contact-border: #293d52;
+  --contact-navy: #eaf2fa;
+  --contact-primary-light: #203b52;
+
+  background: #0b1420;
+  color: #e6edf5;
+}
+
+/* Form card */
+html[data-theme="dark"] body[data-page="contact"] .form-card {
+  background: #142233;
+  border-color: #293d52;
+  box-shadow: 0 14px 35px rgba(0, 0, 0, 0.25);
+}
+
+/* Form labels */
+html[data-theme="dark"] body[data-page="contact"] .form-card label {
+  color: #e6edf5;
+}
+
+/* Inputs, select and textarea */
+html[data-theme="dark"] body[data-page="contact"] .form-card input,
+html[data-theme="dark"] body[data-page="contact"] .form-card select,
+html[data-theme="dark"] body[data-page="contact"] .form-card textarea {
+  color: #e6edf5;
+  background: #0e1b2a;
+  border-color: #344b61;
+  color-scheme: dark;
+}
+
+/* Dropdown options */
+html[data-theme="dark"] body[data-page="contact"] .form-card select option {
+  color: #e6edf5;
+  background: #142233;
+}
+
+/* Placeholder */
+html[data-theme="dark"] body[data-page="contact"] .form-card input::placeholder,
+html[data-theme="dark"] body[data-page="contact"] .form-card textarea::placeholder {
+  color: #8299ae;
+}
+
+/* Hover */
+html[data-theme="dark"] body[data-page="contact"] .form-card input:hover,
+html[data-theme="dark"] body[data-page="contact"] .form-card select:hover,
+html[data-theme="dark"] body[data-page="contact"] .form-card textarea:hover {
+  background: #192b3e;
+  border-color: #47718f;
+}
+
+/* Focus */
+html[data-theme="dark"] body[data-page="contact"] .form-card input:focus,
+html[data-theme="dark"] body[data-page="contact"] .form-card select:focus,
+html[data-theme="dark"] body[data-page="contact"] .form-card textarea:focus {
+  color: #ffffff;
+  background: #192b3e;
+  border-color: #168ac4;
+  box-shadow: 0 0 0 4px rgba(8, 119, 185, 0.18);
+}
+
+/* Feedback */
+html[data-theme="dark"] body[data-page="contact"] .form-feedback {
+  color: #a7b8c9;
+}
+
+/* Footer language dropdown */
+html[data-theme="dark"] body[data-page="contact"] #footer-language option {
+  color: #e6edf5;
+  background: #142233;
+}
+
+
+/* =========================================================
+   COURSES PAGE — DARK MODE FILTER PANEL
+   ========================================================= */
+
+html[data-theme="dark"] body[data-page="courses"] .filter-panel {
+  background: #142233;
+  border-color: #293d52;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.18);
+}
+
+html[data-theme="dark"] body[data-page="courses"] .filter-panel h3 {
+  color: #e6edf5;
+}
+
+html[data-theme="dark"] body[data-page="courses"] .filter-panel > label {
+  color: #c4d2df;
+}
+
+html[data-theme="dark"] body[data-page="courses"] .filter-panel select {
+  color: #e6edf5;
+  background-color: #0e1b2a;
+  border-color: #344b61;
+  color-scheme: dark;
+}
+
+html[data-theme="dark"] body[data-page="courses"] .filter-panel select option {
+  color: #e6edf5;
+  background-color: #142233;
+}
+
+html[data-theme="dark"] body[data-page="courses"] .filter-panel select:hover {
+  background-color: #192b3e;
+  border-color: #47718f;
+}
+
+html[data-theme="dark"] body[data-page="courses"] .filter-panel select:focus {
+  color: #ffffff;
+  background-color: #192b3e;
+  border-color: #168ac4;
+  box-shadow: 0 0 0 3px rgba(22, 138, 196, 0.18);
+  outline: none;
+}
+
+html[data-theme="dark"] body[data-page="courses"] .filter-panel #reset-filters {
+  color: #dceaf5;
+  border-color: #47718f;
+  background-color: transparent;
+}
+
+html[data-theme="dark"] body[data-page="courses"] .filter-panel #reset-filters:hover {
+  color: #ffffff;
+  background-color: #203b52;
+  border-color: #168ac4;
+}
+
+
+/* =========================================================
+   HELP PAGE — DARK MODE
+   ========================================================= */
+
+html[data-theme="dark"] body[data-page="help"] {
+  background: #0b1420;
+  color: #e6edf5;
+}
+
+/* FAQ section */
+html[data-theme="dark"] body[data-page="help"] .help-layout {
+  color: #e6edf5;
+}
+
+html[data-theme="dark"] body[data-page="help"] .help-layout > div > h2 {
+  color: #e6edf5;
+}
+
+/* Search field */
+html[data-theme="dark"] body[data-page="help"] .help-search {
+  color: #e6edf5;
+  background: #142233;
+  border-color: #344b61;
+  color-scheme: dark;
+}
+
+html[data-theme="dark"] body[data-page="help"] .help-search::placeholder {
+  color: #91a5b9;
+}
+
+html[data-theme="dark"] body[data-page="help"] .help-search:focus {
+  background: #192b3e;
+  border-color: #168ac4;
+  box-shadow: 0 0 0 4px rgba(22, 138, 196, 0.18);
+}
+
+/* FAQ cards */
+html[data-theme="dark"] body[data-page="help"] .faq-list details {
+  background: #142233;
+  border-color: #293d52;
+  box-shadow: 0 5px 18px rgba(0, 0, 0, 0.16);
+}
+
+html[data-theme="dark"] body[data-page="help"] .faq-list details:hover {
+  background: #17283a;
+  border-color: #47718f;
+}
+
+html[data-theme="dark"] body[data-page="help"] .faq-list details[open] {
+  background: #17283a;
+  border-color: #168ac4;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.2);
+}
+
+/* Questions */
+html[data-theme="dark"] body[data-page="help"] .faq-list summary {
+  color: #e6edf5;
+}
+
+html[data-theme="dark"] body[data-page="help"] .faq-list details[open] summary {
+  color: #65c5f2;
+}
+
+html[data-theme="dark"] body[data-page="help"] .faq-list summary::after {
+  color: #8ed5fa;
+  background: #203b52;
+}
+
+html[data-theme="dark"] body[data-page="help"] .faq-list details[open] summary::after {
+  color: #ffffff;
+  background: #0877b9;
+}
+
+/* Answers */
+html[data-theme="dark"] body[data-page="help"] .faq-list details p {
+  color: #afc0d0;
+}
+
+/* Contact support card */
+html[data-theme="dark"] body[data-page="help"] .help-contact {
+  border-color: #344b61;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.2);
+}
+
+html[data-theme="dark"] body[data-page="help"] .help-contact h3 {
+  color: #ffffff;
+}
+
+html[data-theme="dark"] body[data-page="help"] .help-contact p {
+  color: #c1d0dd;
+}
+
+html[data-theme="dark"] body[data-page="help"] .help-contact .btn {
+  color: #ffffff;
+  background: #0877b9;
+  border-color: #168ac4;
+}
+
+html[data-theme="dark"] body[data-page="help"] .help-contact .btn:hover {
+  background: #09699f;
+  border-color: #4ab6e8;
+}
+
+
+/* =========================================================
+   DASHBOARD PAGE — DARK MODE
+   ========================================================= */
+
+html[data-theme="dark"] body[data-page="dashboard"] {
+  --dash-ink: #e6edf5;
+  --dash-muted: #a7b8c9;
+  --dash-line: #293d52;
+  --dash-bg: #0b1420;
+  --dash-white: #142233;
+  --dash-soft-blue: #203b52;
+  --dash-navy: #e6edf5;
+  --dash-navy-light: #c5d8e8;
+
+  color: #e6edf5;
+  background: #0b1420;
+}
+
+/* Welcome section */
+html[data-theme="dark"] body[data-page="dashboard"] .dashboard-welcome {
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.25);
+}
+
+/* Statistics cards */
+html[data-theme="dark"] body[data-page="dashboard"] .dashboard-stats article {
+  background: #142233;
+  border-color: #293d52;
+  box-shadow: 0 5px 18px rgba(0, 0, 0, 0.18);
+}
+
+html[data-theme="dark"] body[data-page="dashboard"] .dashboard-stats article:hover {
+  background: #192b3e;
+  border-color: #47718f;
+}
+
+html[data-theme="dark"] body[data-page="dashboard"] .dashboard-stats article b {
+  color: #e6edf5;
+}
+
+html[data-theme="dark"] body[data-page="dashboard"] .dashboard-stats article small {
+  color: #a7b8c9;
+}
+
+/* Main content cards */
+html[data-theme="dark"] body[data-page="dashboard"] .content-card {
+  background: #142233;
+  border-color: #293d52;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.18);
+}
+
+html[data-theme="dark"] body[data-page="dashboard"] .content-card h2 {
+  color: #e6edf5;
+}
+
+html[data-theme="dark"] body[data-page="dashboard"] .section-heading > a {
+  color: #65c5f2;
+}
+
+html[data-theme="dark"] body[data-page="dashboard"] .section-heading > a:hover {
+  color: #9cddff;
+}
+
+/* Learning rows */
+html[data-theme="dark"] body[data-page="dashboard"] .learning-row {
+  border-bottom-color: #293d52;
+}
+
+html[data-theme="dark"] body[data-page="dashboard"] .learning-row b {
+  color: #e6edf5;
+}
+
+html[data-theme="dark"] body[data-page="dashboard"] .learning-row small {
+  color: #a7b8c9;
+}
+
+html[data-theme="dark"] body[data-page="dashboard"] .learning-row > strong {
+  color: #65c5f2;
+}
+
+html[data-theme="dark"] body[data-page="dashboard"] .learning-icon {
+  background: linear-gradient(145deg, #203b52, #1a3045);
+}
+
+html[data-theme="dark"] body[data-page="dashboard"] .progress-line {
+  background: #293d52;
+}
+
+/* Quick links */
+html[data-theme="dark"] body[data-page="dashboard"] .quick-link {
+  color: #d3e0eb;
+  background: #0e1b2a;
+  border-color: #293d52;
+}
+
+html[data-theme="dark"] body[data-page="dashboard"] .quick-link:hover {
+  color: #8ed5fa;
+  background: #192f43;
+  border-color: #47718f;
+}
+
+/* Sample data notice */
+html[data-theme="dark"] body[data-page="dashboard"] .notice {
+  color: #b7c8d6;
+  background: #172b3e;
+  border-color: #344b61;
+}
+
+html[data-theme="dark"] body[data-page="dashboard"] .notice::before {
+  color: #65c5f2;
+}
+
+/* Dashboard footer language */
+html[data-theme="dark"] body[data-page="dashboard"] #footer-language {
+  color: #e6edf5;
+  background: #142233;
+  border-color: #476078;
+}
+
+html[data-theme="dark"] body[data-page="dashboard"] #footer-language option {
+  color: #e6edf5;
+  background: #142233;
+}
+
+/* Dashboard accessibility */
+html[data-theme="dark"] body[data-page="dashboard"] a:focus-visible,
+html[data-theme="dark"] body[data-page="dashboard"] button:focus-visible,
+html[data-theme="dark"] body[data-page="dashboard"] select:focus-visible {
+  outline-color: rgba(101, 197, 242, 0.55);
+}
+
+
+/* Dashboard — Find New Course Button */
+html[data-theme='dark'] body[data-page='dashboard'] .dashboard-welcome .btn {
+  color: #e6edf5;
+  background: #203b52;
+  border: 1px solid #47718f;
+  box-shadow: 0 7px 18px rgba(0, 0, 0, 0.2);
+}
+
+html[data-theme='dark'] body[data-page='dashboard'] .dashboard-welcome .btn:hover {
+  color: #ffffff;
+  background: #28516f;
+  border-color: #65c5f2;
+}
+
+/* =========================================================
+   BECOME INSTRUCTOR — DARK MODE
+   ========================================================= */
+
+html[data-theme="dark"] body[data-page="become-instructor"] {
+  --instructor-primary-light: #203b52;
+  --instructor-navy: #e6edf5;
+  --instructor-text: #d3e0eb;
+  --instructor-muted: #a7b8c9;
+  --instructor-border: #344b61;
+  --instructor-surface: #142233;
+  --instructor-soft: #0e1b2a;
+
+  color: #e6edf5;
+  background: #0b1420;
+}
+
+/* Benefits section */
+html[data-theme="dark"] body[data-page="become-instructor"] .feature-grid h2 {
+  color: #e6edf5;
+}
+
+html[data-theme="dark"] body[data-page="become-instructor"] .feature-grid > div:first-child > p {
+  color: #afc0d0;
+}
+
+html[data-theme="dark"] body[data-page="become-instructor"] .check-list li {
+  color: #d3e0eb;
+}
+
+html[data-theme="dark"] body[data-page="become-instructor"] .check-list li::before {
+  background: #173d36;
+  color: #66d6a5;
+}
+
+/* Bento tile */
+html[data-theme="dark"] body[data-page="become-instructor"] .bento-tile {
+  background:
+    radial-gradient(circle at 90% 10%, rgba(8, 119, 185, 0.18), transparent 40%),
+    linear-gradient(145deg, #172f44, #142638);
+  border-color: #344b61;
+  box-shadow: 0 12px 35px rgba(0, 0, 0, 0.2);
+}
+
+html[data-theme="dark"] body[data-page="become-instructor"] .bento-tile > span {
+  background: #203b52;
+  box-shadow: 0 8px 22px rgba(0, 0, 0, 0.2);
+}
+
+html[data-theme="dark"] body[data-page="become-instructor"] .bento-tile h3 {
+  color: #e6edf5;
+}
+
+html[data-theme="dark"] body[data-page="become-instructor"] .bento-tile p {
+  color: #afc0d0;
+}
+
+html[data-theme="dark"] body[data-page="become-instructor"] .bento-tile::after {
+  border-color: rgba(101, 197, 242, 0.08);
+}
+
+/* Application section */
+html[data-theme="dark"] body[data-page="become-instructor"] .section-soft {
+  background: #0e1b2a;
+}
+
+html[data-theme="dark"] body[data-page="become-instructor"] .section-heading .eyebrow {
+  color: #65c5f2;
+}
+
+html[data-theme="dark"] body[data-page="become-instructor"] .section-heading h2 {
+  color: #e6edf5;
+}
+
+html[data-theme="dark"] body[data-page="become-instructor"] .section-heading p {
+  color: #afc0d0;
+}
+
+/* Form card */
+html[data-theme="dark"] body[data-page="become-instructor"] .form-card {
+  background: #142233;
+  border-color: #293d52;
+  box-shadow: 0 12px 35px rgba(0, 0, 0, 0.2);
+}
+
+html[data-theme="dark"] body[data-page="become-instructor"] .form-card > h3 {
+  color: #e6edf5;
+  border-bottom-color: #344b61;
+}
+
+html[data-theme="dark"] body[data-page="become-instructor"] .form-card > h3::after {
+  background: #168ac4;
+}
+
+html[data-theme="dark"] body[data-page="become-instructor"] .form-card > p:not(.form-feedback) {
+  color: #afc0d0;
+}
+
+/* Form labels */
+html[data-theme="dark"] body[data-page="become-instructor"] .form-grid label {
+  color: #dce7f0;
+}
+
+/* Text inputs, selects and textareas */
+html[data-theme="dark"] body[data-page="become-instructor"] .form-grid input:not([type="file"]),
+html[data-theme="dark"] body[data-page="become-instructor"] .form-grid select,
+html[data-theme="dark"] body[data-page="become-instructor"] .form-grid textarea {
+  color: #e6edf5;
+  background: #0e1b2a;
+  border-color: #344b61;
+  color-scheme: dark;
+}
+
+html[data-theme="dark"] body[data-page="become-instructor"] .form-grid input::placeholder,
+html[data-theme="dark"] body[data-page="become-instructor"] .form-grid textarea::placeholder {
+  color: #8299ae;
+}
+
+html[data-theme="dark"] body[data-page="become-instructor"] .form-grid select option {
+  color: #e6edf5;
+  background: #142233;
+}
+
+html[data-theme="dark"] body[data-page="become-instructor"] .form-grid input:not([type="file"]):hover,
+html[data-theme="dark"] body[data-page="become-instructor"] .form-grid select:hover,
+html[data-theme="dark"] body[data-page="become-instructor"] .form-grid textarea:hover {
+  background: #17283a;
+  border-color: #47718f;
+}
+
+html[data-theme="dark"] body[data-page="become-instructor"] .form-grid input:not([type="file"]):focus,
+html[data-theme="dark"] body[data-page="become-instructor"] .form-grid select:focus,
+html[data-theme="dark"] body[data-page="become-instructor"] .form-grid textarea:focus {
+  color: #ffffff;
+  background: #192b3e;
+  border-color: #168ac4;
+  box-shadow: 0 0 0 4px rgba(22, 138, 196, 0.18);
+}
+
+/* Disabled fields */
+html[data-theme="dark"] body[data-page="become-instructor"] .form-grid input:disabled,
+html[data-theme="dark"] body[data-page="become-instructor"] .form-grid select:disabled,
+html[data-theme="dark"] body[data-page="become-instructor"] .form-grid textarea:disabled {
+  opacity: 0.45;
+}
+
+/* File upload fields */
+html[data-theme="dark"] body[data-page="become-instructor"] .form-grid input[type="file"] {
+  color: #b7c8d6;
+  background: #0e1b2a;
+  border-color: #476078;
+  color-scheme: dark;
+}
+
+html[data-theme="dark"] body[data-page="become-instructor"] .form-grid input[type="file"]:hover {
+  background: #192b3e;
+  border-color: #65c5f2;
+}
+
+html[data-theme="dark"] body[data-page="become-instructor"] .form-grid input[type="file"]::file-selector-button {
+  color: #9cddff;
+  background: #203b52;
+}
+
+html[data-theme="dark"] body[data-page="become-instructor"] .form-grid input[type="file"]::file-selector-button:hover {
+  background: #28516f;
+}
+
+html[data-theme="dark"] body[data-page="become-instructor"] .form-grid label small {
+  color: #91a5b9;
+}
+
+/* Privacy notice */
+html[data-theme="dark"] body[data-page="become-instructor"] .form-notice {
+  background: #172b3e;
+  border-color: #344b61;
+  border-inline-start-color: #168ac4;
+}
+
+html[data-theme="dark"] body[data-page="become-instructor"] .form-notice p {
+  color: #c1d0dd;
+}
+
+/* Submit button */
+html[data-theme="dark"] body[data-page="become-instructor"] .form-card > button[type="submit"] {
+  color: #ffffff;
+  background: linear-gradient(135deg, #0877b9, #075b91);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.22);
+}
+
+html[data-theme="dark"] body[data-page="become-instructor"] .form-card > button[type="submit"]:hover {
+  background: linear-gradient(135deg, #168ac4, #0877b9);
+}
+
+/* Form feedback */
+html[data-theme="dark"] body[data-page="become-instructor"] .form-feedback {
+  color: #afc0d0;
+}
+
+/* Accessibility */
+html[data-theme="dark"] body[data-page="become-instructor"] .form-grid input:focus-visible,
+html[data-theme="dark"] body[data-page="become-instructor"] .form-grid select:focus-visible,
+html[data-theme="dark"] body[data-page="become-instructor"] .form-grid textarea:focus-visible,
+html[data-theme="dark"] body[data-page="become-instructor"] .form-card button:focus-visible {
+  outline-color: rgba(101, 197, 242, 0.55);
+}
+
+
+/* Become Instructor — Hero CTA dark mode */
+html[data-theme="dark"] body[data-page="become-instructor"] .page-hero .btn {
+  color: #e6edf5;
+  background: #203b52;
+  border: 1px solid #65c5f2;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.25);
+}
+
+html[data-theme="dark"] body[data-page="become-instructor"] .page-hero .btn:hover {
+  color: #ffffff;
+  background: #28516f;
+  border-color: #9cddff;
+}
+
+
+/* =========================================================
+   PRICING PAGE — COMPLETE DARK MODE
+========================================================= */
+
+html[data-theme="dark"] body[data-page="pricing"] {
+  --navy: #e6edf5;
+  --navy-dark: #d3e0eb;
+  --blue: #45a9ed;
+  --blue-dark: #238bd0;
+  --cyan: #36c5e8;
+  --text: #d3e0eb;
+  --muted: #a7b8c9;
+  --border: #344b61;
+  --surface: #142233;
+  --background: #0b1420;
+
+  background: #0b1420;
+  color: #e6edf5;
+}
+
+/* Header */
+html[data-theme="dark"] body[data-page="pricing"] .site-header {
+  background: #111f2e;
+  border-bottom-color: #293d52;
+  box-shadow: 0 3px 18px rgba(0, 0, 0, 0.2);
+}
+
+html[data-theme="dark"] body[data-page="pricing"] .brand {
+  color: #e6edf5;
+}
+
+html[data-theme="dark"] body[data-page="pricing"] .brand small {
+  color: #9fb2c5;
+}
+
+html[data-theme="dark"] body[data-page="pricing"] .main-nav a {
+  color: #b6c6d5;
+}
+
+html[data-theme="dark"] body[data-page="pricing"] .main-nav a:hover,
+html[data-theme="dark"] body[data-page="pricing"] .main-nav a[aria-current="page"] {
+  color: #65c5f2;
+}
+
+html[data-theme="dark"] body[data-page="pricing"] .login-link {
+  color: #65c5f2;
+}
+
+html[data-theme="dark"] body[data-page="pricing"] .header-language-control,
+html[data-theme="dark"] body[data-page="pricing"] #header-language {
+  background: #142233;
+  color: #e6edf5;
+  border-color: #344b61;
+  color-scheme: dark;
+}
+
+html[data-theme="dark"] body[data-page="pricing"] .header-language-control option,
+html[data-theme="dark"] body[data-page="pricing"] #header-language option {
+  background: #142233;
+  color: #e6edf5;
+}
+
+html[data-theme="dark"] body[data-page="pricing"] .mobile-toggle {
+  background: #203b52;
+  color: #e6edf5;
+  border-color: #344b61;
+}
+
+html[data-theme="dark"] body[data-page="pricing"] .main-nav {
+  background: #142233;
+  border-bottom-color: #344b61;
+  box-shadow: 0 12px 20px rgba(0, 0, 0, 0.25);
+}
+
+html[data-theme="dark"] body[data-page="pricing"] .main-nav a {
+  border-bottom-color: #293d52;
+}
+
+/* Hero */
+html[data-theme="dark"] body[data-page="pricing"] .pricing-hero {
+  background:
+    radial-gradient(circle at 10% 20%, rgba(54, 197, 232, 0.12), transparent 30%),
+    radial-gradient(circle at 90% 85%, rgba(22, 119, 210, 0.18), transparent 35%),
+    linear-gradient(135deg, #0b1b2b, #123653 65%, #102a43);
+}
+
+html[data-theme="dark"] body[data-page="pricing"] .pricing-hero h1 {
+  color: #f0f6fc;
+}
+
+html[data-theme="dark"] body[data-page="pricing"] .pricing-hero-content > p {
+  color: #c0d0df;
+}
+
+html[data-theme="dark"] body[data-page="pricing"] .hero-secondary-link {
+  color: #d3e0eb;
+}
+
+html[data-theme="dark"] body[data-page="pricing"] .hero-secondary-link:hover {
+  color: #8ce5f6;
+}
+
+html[data-theme="dark"] body[data-page="pricing"] .visual-center {
+  background: linear-gradient(145deg, rgba(255,255,255,0.13), rgba(255,255,255,0.04));
+  border-color: rgba(255,255,255,0.2);
+}
+
+/* Pricing section */
+html[data-theme="dark"] body[data-page="pricing"] .pricing-section {
+  background: #0b1420;
+}
+
+html[data-theme="dark"] body[data-page="pricing"] .section-eyebrow {
+  color: #65c5f2;
+}
+
+html[data-theme="dark"] body[data-page="pricing"] .section-heading h2 {
+  color: #e6edf5;
+}
+
+html[data-theme="dark"] body[data-page="pricing"] .section-heading p {
+  color: #a7b8c9;
+}
+
+/* Pricing cards */
+html[data-theme="dark"] body[data-page="pricing"] .price-card {
+  background: #142233;
+  border-color: #293d52;
+  box-shadow: 0 8px 28px rgba(0, 0, 0, 0.2);
+}
+
+html[data-theme="dark"] body[data-page="pricing"] .price-card:hover {
+  border-color: #47718f;
+  box-shadow: 0 18px 38px rgba(0, 0, 0, 0.3);
+}
+
+html[data-theme="dark"] body[data-page="pricing"] .price-card h3 {
+  color: #e6edf5;
+}
+
+html[data-theme="dark"] body[data-page="pricing"] .plan-description {
+  color: #a7b8c9;
+}
+
+html[data-theme="dark"] body[data-page="pricing"] .price-value {
+  color: #e6edf5;
+}
+
+html[data-theme="dark"] body[data-page="pricing"] .price-value > span {
+  color: #a7b8c9;
+}
+
+html[data-theme="dark"] body[data-page="pricing"] .upcoming-price strong {
+  color: #f0c477;
+}
+
+html[data-theme="dark"] body[data-page="pricing"] .plan-period {
+  color: #91a5b9;
+}
+
+html[data-theme="dark"] body[data-page="pricing"] .plan-divider {
+  background: #344b61;
+}
+
+html[data-theme="dark"] body[data-page="pricing"] .price-card h4 {
+  color: #d3e0eb;
+}
+
+html[data-theme="dark"] body[data-page="pricing"] .plan-features li {
+  color: #b7c8d6;
+}
+
+/* Plan icons and badges */
+html[data-theme="dark"] body[data-page="pricing"] .plan-icon-free {
+  background: #1b3853;
+  color: #65baff;
+}
+
+html[data-theme="dark"] body[data-page="pricing"] .plan-icon-course {
+  background: #173c49;
+  color: #65d6e8;
+}
+
+html[data-theme="dark"] body[data-page="pricing"] .plan-icon-premium {
+  background: #49391f;
+  color: #f0c477;
+}
+
+html[data-theme="dark"] body[data-page="pricing"] .plan-badge {
+  background: #203b52;
+  color: #9cddff;
+}
+
+html[data-theme="dark"] body[data-page="pricing"] .coming-badge {
+  background: #49391f;
+  color: #f0c477;
+}
+
+html[data-theme="dark"] body[data-page="pricing"] .featured-price .plan-badge {
+  background: #1c4565;
+  color: #9cddff;
+}
+
+/* Feature indicators */
+html[data-theme="dark"] body[data-page="pricing"] .feature-check {
+  background: #173d36;
+  color: #66d6a5;
+}
+
+html[data-theme="dark"] body[data-page="pricing"] .feature-pending {
+  background: #49391f;
+  color: #f0c477;
+}
+
+/* Plan buttons */
+html[data-theme="dark"] body[data-page="pricing"] .btn-outline {
+  background: #1b3045;
+  color: #b9dfff;
+  border-color: #45627d;
+}
+
+html[data-theme="dark"] body[data-page="pricing"] .btn-outline:hover:not(:disabled) {
+  background: #23435e;
+  color: #ffffff;
+  border-color: #65c5f2;
+}
+
+html[data-theme="dark"] body[data-page="pricing"] .plan-button:disabled {
+  background: #1b2938;
+  border-color: #344454;
+  color: #8295a8;
+}
+
+html[data-theme="dark"] body[data-page="pricing"] .plan-footnote {
+  color: #91a5b9;
+}
+
+/* Featured plan */
+html[data-theme="dark"] body[data-page="pricing"] .featured-price {
+  background: #162a3e;
+  border-color: #2687dc;
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.25);
+}
+
+html[data-theme="dark"] body[data-page="pricing"] .featured-price:hover {
+  border-color: #65c5f2;
+  box-shadow: 0 20px 45px rgba(0, 0, 0, 0.32);
+}
+
+/* Payment notice */
+html[data-theme="dark"] body[data-page="pricing"] .pricing-notice {
+  background: #172b3e;
+  border-color: #344b61;
+}
+
+html[data-theme="dark"] body[data-page="pricing"] .notice-icon {
+  background: #203e59;
+  color: #65c5f2;
+}
+
+html[data-theme="dark"] body[data-page="pricing"] .pricing-notice strong {
+  color: #c5e5f8;
+}
+
+html[data-theme="dark"] body[data-page="pricing"] .pricing-notice p {
+  color: #afc0d0;
+}
+
+/* Bottom CTA */
+html[data-theme="dark"] body[data-page="pricing"] .pricing-cta {
+  background:
+    radial-gradient(circle at 90% 10%, rgba(54, 197, 232, 0.12), transparent 30%),
+    linear-gradient(120deg, #0b1b2b, #123653);
+}
+
+html[data-theme="dark"] body[data-page="pricing"] .pricing-cta h2 {
+  color: #f0f6fc;
+}
+
+html[data-theme="dark"] body[data-page="pricing"] .pricing-cta p {
+  color: #c0d0df;
+}
+
+html[data-theme="dark"] body[data-page="pricing"] .cta-button {
+  background: #203b52;
+  color: #e6edf5;
+  border: 1px solid #65c5f2;
+}
+
+html[data-theme="dark"] body[data-page="pricing"] .cta-button:hover {
+  background: #28516f;
+  color: #ffffff;
+}
+
+/* Footer language selector */
+html[data-theme="dark"] body[data-page="pricing"] #footer-language {
+  background: #142e49;
+  color: #e6edf5;
+  border-color: #45627d;
+  color-scheme: dark;
+}
+
+html[data-theme="dark"] body[data-page="pricing"] #footer-language option {
+  background: #142233;
+  color: #e6edf5;
+}
+
+/* Accessibility focus */
+html[data-theme="dark"] body[data-page="pricing"] a:focus-visible,
+html[data-theme="dark"] body[data-page="pricing"] button:focus-visible,
+html[data-theme="dark"] body[data-page="pricing"] select:focus-visible {
+  outline-color: #65c5f2;
+}
+
+
+/* =========================================================
+   LOGIN PAGE — DARK MODE
+========================================================= */
+
+html[data-theme="dark"] body[data-page="login"] {
+  --navy: #e6edf5;
+  --navy-dark: #d7e5f2;
+  --blue: #59b8f2;
+  --blue-dark: #80ccfa;
+  --cyan: #55cbe8;
+  --text: #e6edf5;
+  --muted: #a7b8c9;
+  --border: #293d52;
+  --surface: #142233;
+  --background: #0b1420;
+
+  background: #0b1420;
+  color: #e6edf5;
+}
+
+/* Main authentication container */
+html[data-theme="dark"] body[data-page="login"] .auth-section {
+  background: #142233;
+  border-color: #293d52;
+  box-shadow: 0 20px 65px rgba(0, 0, 0, 0.28);
+}
+
+/* Form panel */
+html[data-theme="dark"] body[data-page="login"] .auth-main {
+  background: #142233;
+}
+
+html[data-theme="dark"] body[data-page="login"] .auth-card {
+  background: transparent;
+}
+
+/* Headings and text */
+html[data-theme="dark"] body[data-page="login"] .auth-heading h1 {
+  color: #eaf2fa;
+}
+
+html[data-theme="dark"] body[data-page="login"] .auth-heading p {
+  color: #a7b8c9;
+}
+
+html[data-theme="dark"] body[data-page="login"] .back-link {
+  color: #a7b8c9;
+}
+
+html[data-theme="dark"] body[data-page="login"] .back-link:hover {
+  color: #59b8f2;
+}
+
+html[data-theme="dark"] body[data-page="login"] .form-field > span {
+  color: #dce7f1;
+}
+
+/* Email and password inputs */
+html[data-theme="dark"] body[data-page="login"] .form-field input {
+  color: #e6edf5;
+  background: #0e1b2a;
+  border-color: #344b61;
+  color-scheme: dark;
+}
+
+html[data-theme="dark"] body[data-page="login"] .form-field input::placeholder {
+  color: #8299ae;
+}
+
+html[data-theme="dark"] body[data-page="login"] .form-field input:hover {
+  background: #172a3d;
+  border-color: #47718f;
+}
+
+html[data-theme="dark"] body[data-page="login"] .form-field input:focus {
+  color: #ffffff;
+  background: #172a3d;
+  border-color: #59b8f2;
+  box-shadow: 0 0 0 4px rgba(89, 184, 242, 0.12);
+}
+
+/* Remember me and forgot password */
+html[data-theme="dark"] body[data-page="login"] .check-row {
+  color: #b7c7d6;
+}
+
+html[data-theme="dark"] body[data-page="login"] .check-row input {
+  accent-color: #59b8f2;
+}
+
+html[data-theme="dark"] body[data-page="login"] .forgot-link {
+  color: #69c5fa;
+}
+
+html[data-theme="dark"] body[data-page="login"] .forgot-link:hover {
+  color: #a0ddff;
+}
+
+/* Login button */
+html[data-theme="dark"] body[data-page="login"] .login-submit {
+  color: #ffffff;
+  background: linear-gradient(135deg, #1677d2, #0e63b5);
+  border-color: #318bd0;
+}
+
+html[data-theme="dark"] body[data-page="login"] .login-submit:hover {
+  background: linear-gradient(135deg, #2388df, #126fbd);
+}
+
+/* Feedback and divider */
+html[data-theme="dark"] body[data-page="login"] .form-feedback {
+  color: #ff8585;
+}
+
+html[data-theme="dark"] body[data-page="login"] .auth-divider {
+  color: #8fa4b8;
+}
+
+html[data-theme="dark"] body[data-page="login"] .auth-divider::before,
+html[data-theme="dark"] body[data-page="login"] .auth-divider::after {
+  background: #293d52;
+}
+
+html[data-theme="dark"] body[data-page="login"] .auth-switch {
+  color: #b0c0cf;
+}
+
+html[data-theme="dark"] body[data-page="login"] .auth-switch a {
+  color: #69c5fa;
+}
+
+html[data-theme="dark"] body[data-page="login"] .auth-switch a:hover {
+  color: #a0ddff;
+}
+
+/* Demo notice */
+html[data-theme="dark"] body[data-page="login"] .demo-notice {
+  background: #192d40;
+  border-color: #344b61;
+  color: #b0c2d2;
+}
+
+html[data-theme="dark"] body[data-page="login"] .demo-notice > span {
+  color: #69c5fa;
+}
+
+/* Header */
+html[data-theme="dark"] body[data-page="login"] .site-header {
+  background: rgba(15, 29, 45, 0.97);
+  border-bottom-color: #293d52;
+  box-shadow: 0 3px 18px rgba(0, 0, 0, 0.2);
+}
+
+html[data-theme="dark"] body[data-page="login"] .brand {
+  color: #e6edf5;
+}
+
+html[data-theme="dark"] body[data-page="login"] .brand small {
+  color: #9aafc2;
+}
+
+html[data-theme="dark"] body[data-page="login"] .main-nav a {
+  color: #b6c6d5;
+}
+
+html[data-theme="dark"] body[data-page="login"] .main-nav a:hover {
+  color: #69c5fa;
+}
+
+html[data-theme="dark"] body[data-page="login"] .login-link {
+  color: #69c5fa;
+}
+
+html[data-theme="dark"] body[data-page="login"] .mobile-toggle {
+  background: #192d40;
+  border-color: #344b61;
+  color: #e6edf5;
+}
+
+html[data-theme="dark"] body[data-page="login"] .main-nav {
+  background: #142233;
+  border-bottom-color: #293d52;
+  box-shadow: 0 12px 20px rgba(0, 0, 0, 0.25);
+}
+
+html[data-theme="dark"] body[data-page="login"] .main-nav a {
+  border-bottom-color: #293d52;
+}
+
+html[data-theme="dark"] body[data-page="login"] .header-language-control,
+html[data-theme="dark"] body[data-page="login"] #header-language {
+  background: #192d40;
+  color: #e6edf5;
+  border-color: #344b61;
+  color-scheme: dark;
+}
+
+html[data-theme="dark"] body[data-page="login"] #header-language option {
+  background: #142233;
+  color: #e6edf5;
+}
+
+/* Footer language options */
+html[data-theme="dark"] body[data-page="login"] #footer-language {
+  background: #142e49;
+  color: #ffffff;
+  border-color: #466079;
+  color-scheme: dark;
+}
+
+html[data-theme="dark"] body[data-page="login"] #footer-language option {
+  background: #142233;
+  color: #e6edf5;
+}
+
+/* Focus visibility */
+html[data-theme="dark"] body[data-page="login"] a:focus-visible,
+html[data-theme="dark"] body[data-page="login"] button:focus-visible,
+html[data-theme="dark"] body[data-page="login"] select:focus-visible,
+html[data-theme="dark"] body[data-page="login"] input:focus-visible {
+  outline-color: #59b8f2;
+}
+
+
+/* =========================================================
+   REGISTER PAGE — DARK MODE
+========================================================= */
+
+html[data-theme="dark"] body[data-page="register"] {
+  background: #0b1420;
+  color: #e6edf5;
+}
+
+/* Main authentication container */
+html[data-theme="dark"] body[data-page="register"] .auth-section {
+  background: #142233;
+  border-color: #293d52;
+  box-shadow: 0 18px 55px rgba(0, 0, 0, 0.28);
+}
+
+/* Form panel */
+html[data-theme="dark"] body[data-page="register"] .auth-main {
+  background: #142233;
+}
+
+html[data-theme="dark"] body[data-page="register"] .auth-card {
+  color: #e6edf5;
+}
+
+/* Back link */
+html[data-theme="dark"] body[data-page="register"] .text-link {
+  color: #a7b8c9;
+}
+
+html[data-theme="dark"] body[data-page="register"] .text-link:hover {
+  color: #69c5fa;
+}
+
+/* Form heading */
+html[data-theme="dark"] body[data-page="register"] .auth-heading h1 {
+  color: #eaf2fa;
+}
+
+html[data-theme="dark"] body[data-page="register"] .auth-heading p {
+  color: #a7b8c9;
+}
+
+html[data-theme="dark"] body[data-page="register"] .form-eyebrow {
+  color: #55cbbd;
+}
+
+/* Labels */
+html[data-theme="dark"] body[data-page="register"] .form-field {
+  color: #dce7f1;
+}
+
+/* Inputs and role selector */
+html[data-theme="dark"] body[data-page="register"] .form-field input,
+html[data-theme="dark"] body[data-page="register"] .form-field select {
+  color: #e6edf5;
+  background: #0e1b2a;
+  border-color: #344b61;
+  color-scheme: dark;
+}
+
+html[data-theme="dark"] body[data-page="register"] .form-field input::placeholder {
+  color: #8299ae;
+}
+
+html[data-theme="dark"] body[data-page="register"] .form-field input:focus,
+html[data-theme="dark"] body[data-page="register"] .form-field select:focus {
+  color: #ffffff;
+  background: #192b3e;
+  border-color: #59b8f2;
+  box-shadow: 0 0 0 3px rgba(89, 184, 242, 0.13);
+}
+
+html[data-theme="dark"] body[data-page="register"] .form-field select option {
+  color: #e6edf5;
+  background: #142233;
+}
+
+/* Terms and privacy checkbox */
+html[data-theme="dark"] body[data-page="register"] .check-row {
+  color: #b7c7d6;
+}
+
+html[data-theme="dark"] body[data-page="register"] .check-row input {
+  accent-color: #59b8f2;
+}
+
+html[data-theme="dark"] body[data-page="register"] .inline-link {
+  color: #69c5fa;
+}
+
+html[data-theme="dark"] body[data-page="register"] .inline-link:hover {
+  color: #a0ddff;
+}
+
+/* Register button */
+html[data-theme="dark"] body[data-page="register"] .register-submit {
+  color: #ffffff;
+  background: linear-gradient(135deg, #1677d2, #0e63b5);
+  border-color: #318bd0;
+}
+
+html[data-theme="dark"] body[data-page="register"] .register-submit:hover {
+  background: linear-gradient(135deg, #2388df, #126fbd);
+}
+
+/* Feedback */
+html[data-theme="dark"] body[data-page="register"] .form-feedback {
+  color: #65d6b3;
+}
+
+/* Login link */
+html[data-theme="dark"] body[data-page="register"] .auth-switch {
+  color: #b0c0cf;
+}
+
+html[data-theme="dark"] body[data-page="register"] .auth-switch a {
+  color: #69c5fa;
+}
+
+html[data-theme="dark"] body[data-page="register"] .auth-switch a:hover {
+  color: #a0ddff;
+}
+
+/* Demo notice */
+html[data-theme="dark"] body[data-page="register"] .demo-notice {
+  color: #b0c2d2;
+  background: #192d40;
+  border-color: #344b61;
+}
+
+html[data-theme="dark"] body[data-page="register"] .notice-icon {
+  color: #69c5fa;
+  border-color: #47718f;
+}
+
+/* Header */
+html[data-theme="dark"] body[data-page="register"] .site-header {
+  background: rgba(15, 29, 45, 0.97);
+  border-bottom-color: #293d52;
+  box-shadow: 0 3px 18px rgba(0, 0, 0, 0.2);
+}
+
+html[data-theme="dark"] body[data-page="register"] .brand {
+  color: #e6edf5;
+}
+
+html[data-theme="dark"] body[data-page="register"] .brand small {
+  color: #9aafc2;
+}
+
+html[data-theme="dark"] body[data-page="register"] .main-nav a {
+  color: #b6c6d5;
+}
+
+html[data-theme="dark"] body[data-page="register"] .main-nav a:hover {
+  color: #69c5fa;
+}
+
+html[data-theme="dark"] body[data-page="register"] .login-link {
+  color: #69c5fa;
+}
+
+html[data-theme="dark"] body[data-page="register"] .mobile-toggle {
+  color: #e6edf5;
+  background: #192d40;
+  border-color: #344b61;
+}
+
+html[data-theme="dark"] body[data-page="register"] .main-nav {
+  border-top-color: #293d52;
+}
+
+html[data-theme="dark"] body[data-page="register"] .main-nav a:hover {
+  background: #192d40;
+}
+
+/* Header language selector */
+html[data-theme="dark"] body[data-page="register"] .header-language-control select,
+html[data-theme="dark"] body[data-page="register"] .nav-actions select {
+  color: #e6edf5;
+  background: #192d40;
+  border-color: #344b61;
+  color-scheme: dark;
+}
+
+html[data-theme="dark"] body[data-page="register"] #header-language option {
+  color: #e6edf5;
+  background: #142233;
+}
+
+/* Footer language selector */
+html[data-theme="dark"] body[data-page="register"] .footer-bottom select {
+  color: #e6edf5;
+  background: #142e49;
+  border-color: #466079;
+  color-scheme: dark;
+}
+
+html[data-theme="dark"] body[data-page="register"] .footer-bottom select option {
+  color: #e6edf5;
+  background: #142233;
+}
+
+/* Accessibility focus */
+html[data-theme="dark"] body[data-page="register"] a:focus-visible,
+html[data-theme="dark"] body[data-page="register"] button:focus-visible,
+html[data-theme="dark"] body[data-page="register"] input:focus-visible,
+html[data-theme="dark"] body[data-page="register"] select:focus-visible {
+  outline-color: #59b8f2;
+}
+

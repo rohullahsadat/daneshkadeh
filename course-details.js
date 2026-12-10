@@ -239,22 +239,24 @@ document.addEventListener('DOMContentLoaded', () => {
     return new Intl.NumberFormat(language()).format(number);
   }
 
-  function getImageUrl(course) {
-    const image =
-      course.thumbnail_url ||
-      course.thumbnail ||
-      course.image_url ||
-      course.image ||
-      '';
+function getImageUrl(course) {
+  const image =
+    course.thumbnail_url ||
+    course.thumbnail ||
+    course.image_url ||
+    course.image ||
+    '';
 
-    if (!image) return '';
+  if (!image) return '';
 
-    if (/^https?:\/\//i.test(image) || image.startsWith('/')) {
-      return image;
-    }
-
-    return `https://images.unsplash.com/${image}?auto=format&fit=crop&w=1000&q=85`;
+  // آدرس‌های کامل و مسیرهای محلی قبلی حفظ شوند.
+  if (/^https?:\/\//i.test(image) || image.startsWith('/')) {
+    return image;
   }
+
+  // تصاویر دوره از پوشه محلی بارگذاری شوند.
+  return `assets/images/unsplash/${encodeURIComponent(image)}.jpg`;
+}
 
   function showStatus(message, retry = false) {
     const box = elements.status;

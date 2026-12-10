@@ -1174,15 +1174,14 @@
       const students = getStudents(course);
 
       const imageSource =
-        course.thumbnail ||
-        course.thumbnail_url ||
-        course.image_url ||
-        (
-          course.image
-            ? `https://images.unsplash.com/${course.image}?auto=format&fit=crop&w=700&q=80`
-            : ''
-        );
-
+  course.thumbnail ||
+  course.thumbnail_url ||
+  course.image_url ||
+  (
+    course.image
+      ? `assets/images/unsplash/${encodeURIComponent(course.image)}.jpg`
+      : ''
+  );
       const image = imageSource
         ? `<img loading="lazy" src="${escapeHtml(imageSource)}" alt="${escapeHtml(title)}">`
         : '';

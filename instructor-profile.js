@@ -58,6 +58,25 @@ document.addEventListener("DOMContentLoaded", async () => {
     return new Intl.NumberFormat(locale).format(number);
   }
 
+  // ساخت مسیر تصاویر محلی
+  function getLocalImage(image) {
+    if (!image) return "";
+
+    const value = String(image).trim();
+
+    // حفظ مسیرهای کامل و مسیرهای محلی موجود
+    if (/^https?:\/\//i.test(value) || value.startsWith("/")) {
+      return value;
+    }
+
+    // حذف پارامترها و پسوند احتمالی
+    const imageName = value
+      .split("?")[0]
+      .replace(/\.jpg$/i, "");
+
+    return `assets/images/unsplash/${encodeURIComponent(imageName)}.jpg`;
+  }
+
   // دریافت ترجمه‌های اختصاصی این صفحه
   try {
     const response = await fetch(
@@ -86,7 +105,7 @@ document.addEventListener("DOMContentLoaded", async () => {
       rating: 4.9,
       students: 2400,
       image:
-        "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=480&h=480&q=85"
+        "assets/images/unsplash/photo-1534528741775-53994a69daeb.jpg"
     },
 
     "sara-mohammadi": {
@@ -99,7 +118,7 @@ document.addEventListener("DOMContentLoaded", async () => {
       rating: 4.8,
       students: 1920,
       image:
-        "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=480&h=480&q=85"
+        "assets/images/unsplash/photo-1500648767791-00dcc994a43e.jpg"
     },
 
     "maryam-ahmadi": {
@@ -112,7 +131,7 @@ document.addEventListener("DOMContentLoaded", async () => {
       rating: 4.7,
       students: 980,
       image:
-        "https://images.unsplash.com/photo-1531123897727-8f129e1688ce?auto=format&fit=crop&w=480&h=480&q=85"
+        "assets/images/unsplash/photo-1531123897727-8f129e1688ce.jpg"
     },
 
     "ali-rezaei": {
@@ -125,7 +144,7 @@ document.addEventListener("DOMContentLoaded", async () => {
       rating: 4.9,
       students: 1310,
       image:
-        "https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?auto=format&fit=crop&w=480&h=480&q=85"
+        "assets/images/unsplash/photo-1506794778202-cad84cf45f1d.jpg"
     }
   };
 
@@ -308,7 +327,6 @@ document.addEventListener("DOMContentLoaded", async () => {
       return t("price_not_set", "Price not set");
     }
 
-    // اگر قیمت از قبل همراه واحد پول یا متن ترجمه‌شده است
     if (
       typeof price === "string" &&
       /[^\d.,٬٫\s]/u.test(price)
@@ -348,10 +366,12 @@ document.addEventListener("DOMContentLoaded", async () => {
       t("course_image_alt", "Course image")
     );
 
-    if (course.image) {
-      image.src =
-        `https://images.unsplash.com/${course.image}?auto=format&fit=crop&w=700&q=80`;
-    }
+    image.src = getLocalImage(
+      course.thumbnail_url ||
+      course.thumbnail ||
+      course.image_url ||
+      course.image
+    );
 
     const brand = createElement(
       "span",

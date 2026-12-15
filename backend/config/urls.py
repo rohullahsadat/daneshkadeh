@@ -6,4 +6,8 @@ urlpatterns = [
         "api/v1/organizations/",
         include("core.organizations.api.urls"),
     ),
+    path(
+        "api/v1/profiles/",
+        include("core.profiles.api.urls"),
+    ),
 ]

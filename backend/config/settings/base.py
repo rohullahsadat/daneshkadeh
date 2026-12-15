@@ -1,4 +1,4 @@
-﻿from pathlib import Path
+from pathlib import Path
 import environ
 BASE_DIR = Path(__file__).resolve().parents[2]
 env = environ.Env()
@@ -14,6 +14,7 @@ INSTALLED_APPS = [
     "django.contrib.messages",
     "django.contrib.staticfiles",
  "core.accounts.apps.AccountsConfig",
+    "core.profiles.apps.ProfilesConfig",
  "core.organizations.apps.OrganizationsConfig",
 "core.storage.apps.StorageConfig",
 "modules.courses.apps.CoursesConfig",

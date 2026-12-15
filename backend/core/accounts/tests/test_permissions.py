@@ -87,8 +87,10 @@ class PermissionServiceTests(TestCase):
         self.assertFalse(
             has_permission(self.user, "courses.view")
         )
+        
+    def test_superuser_rejects_invalid_permission_code(self):
 
-    def test_superuser_has_permission(self):
+    
         self.assertTrue(
             has_permission(self.admin, "any_module.any_action")
         )
@@ -142,6 +144,33 @@ class PermissionServiceTests(TestCase):
             has_permission(self.user, "courses.view.edit")
         )
 
+    def test_permission_code_with_uppercase_is_rejected(self):
+        self.assertFalse(
+            has_permission(self.user, "Courses.view")
+        )
+    def test_permission_code_with_invalid_characters_is_rejected(self):
+        self.assertFalse(
+            has_permission(self.user, "courses.view-all")
+        )
+        self.assertFalse(
+            has_permission(self.user, "courses view")
+        )
+    def test_non_string_permission_code_is_rejected(self):
+        self.assertFalse(has_permission(self.user, None))
+        self.assertFalse(has_permission(self.user, 123))
+    def test_permission_list_with_invalid_code(self):
+        self.assertFalse(
+            has_all_permissions(
+                self.user,
+                ["courses.view", None],
+            )
+        )
+        self.assertTrue(
+            has_any_permission(
+                self.user,
+                ["courses.view", None],
+            )
+        )
     def test_has_all_permissions(self):
         self.assertTrue(
             has_all_permissions(
@@ -296,6 +325,19 @@ class ProtectionServiceTests(TestCase):
                 permission_id=self.permission.pk,
                 actor=self.admin,
             )
+            
+    
+        self.assertFalse(
+            has_permission(self.admin, "Courses.view")
+        )
+
+        self.assertFalse(
+            has_permission(self.admin, "invalid-code.view")
+        )
+
+        self.assertFalse(
+            has_permission(self.admin, None)
+        )
 
     def test_normal_user_cannot_deactivate_permission(self):
         with self.assertRaises(PermissionDenied):
